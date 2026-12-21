@@ -1,0 +1,21 @@
+{
+  "python": "3.10.8",
+  "gpu": "NVIDIA RTX A6000",
+  "gpu_memory_mib": 49140,
+  "driver_version": "535.216.01",
+  "maximum_physical_gpus": 3,
+  "packages": {
+    "torch": "2.7.0",
+    "transformers": "5.17.0",
+    "optimum-quanto": "0.2.7",
+    "numpy": "2.0.2",
+    "accelerate": "1.10.0",
+    "safetensors": "0.8.0"
+  },
+  "hqq_revision": "d88a488ec8aa2d58362ef2038a52bca862db2e74",
+  "torch_build": {
+    "__version__": "2.7.0+cu126",
+    "cuda": "12.6",
+    "git_version": "134179474539648ba7dee1317959529fbd0e7f89"
+  }
+}

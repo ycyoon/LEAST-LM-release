@@ -1,0 +1,19 @@
+{
+  "date": "2026-09-10",
+  "original_data_and_config_files_byte_identical": 12,
+  "qasper_packets_reconstructed_from_original_archive": 64,
+  "synthetic_records_reconstructed_exactly": true,
+  "quanto_compiled_inputs_match_original_bytes": true,
+  "rolling_inputs_match_original_bytes": true,
+  "qa_permitted_view_hash_and_token_count_matches": 128,
+  "observer_paired_query_token_count_matches": 1728,
+  "qa_and_observer_token_arrays_newly_exported": true,
+  "model_inference_rerun": false,
+  "validation_environment": {
+    "python": "3.10.8",
+    "transformers": "4.51.3",
+    "tokenizers": "0.21.4",
+    "device": "CPU"
+  },
+  "source_reconstruction_and_token_reconstruction_passed": true
+}

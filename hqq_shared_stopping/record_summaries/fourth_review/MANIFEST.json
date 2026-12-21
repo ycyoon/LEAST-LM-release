@@ -1,0 +1,17 @@
+{
+  "COHORTS.json": "d2d59236016c0e482b45dcb8c58d7c10c2b31d1dbb57d9c3c7408442ef3aa664",
+  "COLLECTION_FREEZE.json": "c37647e4d62c376baaaaa387423ca690701c34f94114fedd9decefc764890f5f",
+  "COST_CONFIG.json": "8cc42d1fe466937e9bc6d66bd73c236a59cf420046e5c3f5cffe17e49e773725",
+  "COST_PLANS.json": "a09430a89cb560ecfeff6280bc68c3fa1d628462dc7f43fff663cdbfaadb9950",
+  "COST_RECEIPTS.json": "57672be3bf58af60c72fcfd885fcfdbf2b60c9e9b0d93cffe58f137c95a1dd27",
+  "COST_SUMMARY.json": "d7e35f0c196afb240ef97b6a4158cbb6707552a31161a7c0f3e7982ebbc28d58",
+  "PROTOCOL.txt": "edab59e32cfa27bc5ebb38709f4f2eee01cad875a391bdf6217edc318f4550fa",
+  "README.md": "1c8da8f4199bf7c571af8d4f40b9db10515ff987271a662cf5683e0a6fefbf06",
+  "SMOKE_VALIDATION.json": "ae778b807f8a53c65ce506fcf89b97d64bc5eec3011dfbd86265a28b4f90c646",
+  "actual_cost_records.jsonl": "3fe7afce798fc5b9032cf6078fc8b9de0620d90ed5e92e924a3a53a10577e94e",
+  "analyze_cohorts.py": "20d96aa1d95055d86e90a0c61e873b104d817d4f42357f4010a5e3d8741bf8b0",
+  "analyze_cost.py": "7c84eee092f91cc7a07f0c84a5c721c51940e63e543ef49e99f8bc67de0e7530",
+  "collect_actual_cost.py": "01638cd74d823cf4e36884204b3eeaac4c0e7d5c968f8a7adc52024c921d51fc",
+  "run_cost.py": "572184eed11ad3dbe514b19379fb9cf4e1cd0abe54d5ede88e9ac9c4c5e3bc78",
+  "verify.py": "87117178cc091c56b10b2c46e319a3da5b713022dc891851578ad3e3f1bdc301"
+}

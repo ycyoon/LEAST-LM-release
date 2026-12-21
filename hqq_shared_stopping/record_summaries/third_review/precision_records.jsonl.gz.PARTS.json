@@ -1,0 +1,52 @@
+{
+  "output": "precision_records.jsonl.gz",
+  "bytes": 36204428,
+  "sha256": "beb44acf02cd78d57afb1beb1bd48bc600a64c390040d11ede8e50293108e0f1",
+  "parts": [
+    {
+      "file": "precision_records.jsonl.gz.part000",
+      "bytes": 4194304,
+      "sha256": "020612ffd907997037b1cbc10e1606321a44e9463cdc1684aa4b2e0ae4e2bd7a"
+    },
+    {
+      "file": "precision_records.jsonl.gz.part001",
+      "bytes": 4194304,
+      "sha256": "b8e759a11bb3516e014aba045bc808000c05e293d7cfa9939af01f1aa52750aa"
+    },
+    {
+      "file": "precision_records.jsonl.gz.part002",
+      "bytes": 4194304,
+      "sha256": "cbf6087d1afb81b5808b6a162f67bc591f8ccbd6f5322ebec10ced90a07217bc"
+    },
+    {
+      "file": "precision_records.jsonl.gz.part003",
+      "bytes": 4194304,
+      "sha256": "b39edb0f8a078064161d26faa1e3db35fc78497f5ee1cb3affbfbf09df7eb400"
+    },
+    {
+      "file": "precision_records.jsonl.gz.part004",
+      "bytes": 4194304,
+      "sha256": "cb1d5d94e07c10c9a5e4f8949e5945c3931dd51c526dbb3b49cf4ced0eeb15c1"
+    },
+    {
+      "file": "precision_records.jsonl.gz.part005",
+      "bytes": 4194304,
+      "sha256": "510e16db7d5628c63b9e0b1b86987e9715a84411c24ce610f9f8b585285a62ef"
+    },
+    {
+      "file": "precision_records.jsonl.gz.part006",
+      "bytes": 4194304,
+      "sha256": "8b4f46b3cf44af43d374013a45937f8128ccf984a9cb943dca520893008f09eb"
+    },
+    {
+      "file": "precision_records.jsonl.gz.part007",
+      "bytes": 4194304,
+      "sha256": "63a424465f72106d5baeb2d9c1b4b35bc1e35d6339544fe75313c830bb7508d5"
+    },
+    {
+      "file": "precision_records.jsonl.gz.part008",
+      "bytes": 2649996,
+      "sha256": "9d038a749b5a0405e3b69a6431d2ba7d81bb207e787ade79590ad7cf51b738bd"
+    }
+  ]
+}

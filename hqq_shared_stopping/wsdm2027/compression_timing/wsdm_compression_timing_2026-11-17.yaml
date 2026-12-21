@@ -1,0 +1,19 @@
+# Expanded synthetic KV compression timing for the WSDM short paper (frozen before running).
+study_config: configs/general_integrity_rebatch_2026-09-15.yaml
+base_tensor_config: configs/hqq_active_request_development_2026-09-15.yaml
+output_root: artifacts/wsdm_compression_timing_2026-11-17
+bits: 4
+heads: 8
+head_dim: 128
+requests: [2, 4, 8, 16]
+tokens: [128, 512, 1024, 2048, 4096]
+input_dtypes: [bfloat16, float16]
+distributions: [normal, heterogeneous]
+replicates: 3
+seed_base: 20261117
+methods: [native4, none4, fixed4_steps, fixed20_steps, request_stop4]
+warmups: 2
+repeats: 9
+order_seed: 915816
+gpus: [0, 1, 2, 3]
+torch_threads: 2

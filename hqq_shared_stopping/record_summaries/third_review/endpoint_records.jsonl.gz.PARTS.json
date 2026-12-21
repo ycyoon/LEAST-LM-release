@@ -1,0 +1,17 @@
+{
+  "output": "endpoint_records.jsonl.gz",
+  "bytes": 4822503,
+  "sha256": "fa8c828341e43b2bc29a4e51a32b4a7d59a7721256d5b300dd4c3c37a8d53a39",
+  "parts": [
+    {
+      "file": "endpoint_records.jsonl.gz.part000",
+      "bytes": 4194304,
+      "sha256": "cdcd47a4b71d8a1eea8e3747ab2d9418c2a20c334af3b5abdc630c80173a4f16"
+    },
+    {
+      "file": "endpoint_records.jsonl.gz.part001",
+      "bytes": 628199,
+      "sha256": "426c8de39e3bae88f3b9cf4555043fce295b322ec83b2db7fdc4bdca2614e10b"
+    }
+  ]
+}

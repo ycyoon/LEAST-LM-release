@@ -1,0 +1,29 @@
+{
+  "inference_seed": 919974,
+  "bootstrap_replicates": 10000,
+  "signflip_replicates": 100000,
+  "models": [
+    "llama8b",
+    "qwen8b"
+  ],
+  "datasets": [
+    "gsm8k",
+    "hotpotqa"
+  ],
+  "candidates": [
+    "key4_value0",
+    "append20"
+  ],
+  "baselines": [
+    "uniform0",
+    "uniform2",
+    "uniform4",
+    "uniform8",
+    "uniform20"
+  ],
+  "numpy_rng": "numpy.random.default_rng (PCG64); one continuous stream in the listed nested-loop order",
+  "bootstrap": "Resample n batch-of-four clusters uniformly with replacement, n draws per replicate; same indices for point/lower/upper endpoints; NumPy default linear 0.025/0.975 quantiles.",
+  "signflip": "Primary only, after its bootstrap draws: independent +/-1 sign per batch, mean signed batch delta; one-sided >= observed_mean - 1e-15; add-one numerator/denominator.",
+  "envelope": "At question level lower=candidate verified-correct minus baseline not-known-wrong; upper=candidate not-known-wrong minus baseline verified-correct. Average within batch before resampling; lower 2.5% and upper 97.5% from shared bootstrap indices.",
+  "limits": "One primary test; 39 descriptive unadjusted contrasts. Unresolved is not a known error. No new hypothesis or inference policy."
+}

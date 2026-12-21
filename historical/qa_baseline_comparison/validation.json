@@ -1,0 +1,93 @@
+{
+  "date": "2026-09-10",
+  "new_data_sha256": "56dc153533812f50eda2944a4c8acc69e044a2b9e1d68bf082f64bee6e93d989",
+  "new_test_triples": 64,
+  "unique_test_papers_including_donors": 192,
+  "source_paper_counts": {
+    "train": 81,
+    "dev": 20,
+    "test": 91
+  },
+  "source_archives_sha256": [
+    "a28fdf966db827bcee3d873107d6b6669864fb7ca8fbf73a192f5e39191bdb5a",
+    "72a52a41193e2838b8074f80ac074b94f956b84886c36a61c58a7df4171bdd72"
+  ],
+  "selection_repeated_exactly_from_prior_use_ledger": true,
+  "core_files_unchanged": 55,
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 340913,
+  "primary_contrast": [
+    "partitioned_kivi32",
+    "quanto_per_token64"
+  ],
+  "simultaneous_superiority_test": false,
+  "noninferiority_margin": null,
+  "model_inference_completed": true,
+  "portable_CPU_tests": 17,
+  "torch_triton_reconstruction_checks": 6,
+  "portable_smoke_equal_responses": 22,
+  "original_development_identical_responses": 1024,
+  "original_development_identical_storage_measurements": 1024,
+  "independently_rescored_responses": 5632,
+  "all_response_token_ids_checked": true,
+  "all_candidate_settings_reported": true,
+  "native_same_codec_identical_response_pairs": 1536,
+  "canonical_test_records_per_model": 64,
+  "primary_results": {
+    "qwen": {
+      "f1": {
+        "mean": 0.2176652272317613,
+        "ci95": [
+          0.15351346935031793,
+          0.28726724353220645
+        ]
+      },
+      "KV_MiB": {
+        "mean": 4.1832979917526245,
+        "ci95": [
+          4.056398275494575,
+          4.309062919020652
+        ]
+      },
+      "KV_ratio_of_means": 1.2416134055739831,
+      "wins_ties_losses": [
+        42,
+        18,
+        4
+      ]
+    },
+    "llama3b": {
+      "f1": {
+        "mean": 0.007581826843875844,
+        "ci95": [
+          -0.016541676115740443,
+          0.03399987830265014
+        ]
+      },
+      "KV_MiB": {
+        "mean": 16.431751251220703,
+        "ci95": [
+          15.928919088840484,
+          16.92379638850689
+        ]
+      },
+      "KV_ratio_of_means": 1.2405534619714786,
+      "wins_ties_losses": [
+        10,
+        42,
+        12
+      ]
+    }
+  },
+  "frozen_analysis_code_unchanged": true,
+  "qwen_test_execution_slices": [
+    32,
+    32
+  ],
+  "clean_extraction_data_reconstruction": true,
+  "clean_extraction_all_prompt_hashes_matched": true,
+  "clean_extraction_all_statistics_exact": true,
+  "clean_extraction_test_reselection_exact": true,
+  "clean_extraction_shard_concatenation_exact": true,
+  "external_replication": false
+}

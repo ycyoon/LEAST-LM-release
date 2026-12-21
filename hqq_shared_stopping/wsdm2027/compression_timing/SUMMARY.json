@@ -1,0 +1,41 @@
+{
+ "cases": 240,
+ "expected": 240,
+ "methods": {
+  "native4": {
+   "geomean_ms": 23.22270097404233
+  },
+  "none4": {
+   "geomean_ms": 4.139646378896027,
+   "geomean_ratio_to_native": 0.1782586092601031,
+   "faster_than_native": 240
+  },
+  "fixed4_steps": {
+   "geomean_ms": 9.779021662619972,
+   "geomean_ratio_to_native": 0.42109751460653466,
+   "faster_than_native": 240,
+   "ratio_95ci": [
+    0.40815466994567456,
+    0.4336748755057156
+   ]
+  },
+  "fixed20_steps": {
+   "geomean_ms": 22.006500983783788,
+   "geomean_ratio_to_native": 0.947628831305281,
+   "faster_than_native": 148,
+   "ratio_95ci": [
+    0.9177695158435385,
+    0.9782326734945949
+   ]
+  },
+  "request_stop4": {
+   "geomean_ms": 31.610194011232053,
+   "geomean_ratio_to_native": 1.3611764646397102,
+   "faster_than_native": 37,
+   "ratio_95ci": [
+    1.316156931361785,
+    1.4057186838086904
+   ]
+  }
+ }
+}

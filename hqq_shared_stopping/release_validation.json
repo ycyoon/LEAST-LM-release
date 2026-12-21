@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "revision": "2026-12-21-public",
+  "source_files": 247,
+  "source_manifest_sha256": "01f9a7507166efe95b10709c2f2a4aa04a2c0c8d85aa1c5e718ea588e775a8fc",
+  "restored_archives": 7,
+  "checks": [
+    "python -B restore_records.py",
+    "python -I -S -B core_records/verify.py",
+    "python -I -S -B weight_records/verify.py",
+    "python -I -B record_summaries/reviewer/verify.py",
+    "python -I -S -B record_summaries/second_review/verify.py",
+    "python -I -S -B record_summaries/third_review/verify.py",
+    "python -I -S -B record_summaries/fourth_review/verify.py",
+    "python -I -S -B record_summaries/fourth_review/run_cost.py --check-inputs",
+    "python -I -S -B reproduction/run.py --check-inputs"
+  ],
+  "core_results": {
+    "pairs": 384,
+    "native_final_number_correctness_changes": 8,
+    "intervention_pairs": 170,
+    "bidirectional_transfers": 170,
+    "text_changes": 170
+  },
+  "scope": "Verified the saved records and reproduction inputs in a clean copy of the release. No new model execution."
+}

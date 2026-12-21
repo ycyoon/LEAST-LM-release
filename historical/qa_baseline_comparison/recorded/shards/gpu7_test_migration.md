@@ -1,0 +1,3 @@
+# Execution placement change before new-test inference
+
+A previously occupied H100 (physical GPU 7) became free while the full development sweep was running. The Llama test execution is assigned to that device to reduce shared-device contention. All model, input, quantization, audit, and scoring settings are unchanged. The only config change is an isolated output directory. The original frozen core remains verified. The original Llama process will complete all 64 development cases; any redundant test attempt on GPU 6 will be interrupted and preserved separately. No test response was available when this placement decision was made. No timing comparison is inferred.

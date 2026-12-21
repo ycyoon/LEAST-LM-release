@@ -1,0 +1,16 @@
+\begin{table*}[tp]
+\centering
+\small
+\begin{tabular}{llrrrr}
+\toprule
+Dataset & Model & $N$ & Text $\Delta$ & Pass $\Delta$ & Correct $\Delta$/all \\
+\midrule
+GSM8K & Llama & 128 & 62.50 [53.91, 71.09] & 7.03 [3.12, 11.72] & 4.69 [1.56, 8.59] \\
+GSM8K & Qwen & 128 & 69.53 [61.72, 77.34] & 5.47 [2.34, 10.16] & 1.56 [0.00, 3.91] \\
+HotpotQA & Llama & 64 & 0.00 [0.00, 0.00] & 0.00 [0.00, 0.00] & -- \\
+HotpotQA & Qwen & 64 & 1.56 [0.00, 4.69] & 0.00 [0.00, 0.00] & -- \\
+\bottomrule
+\end{tabular}
+\caption{Observed native four-bit change percentages and descriptive 95\% paired question-cluster bootstrap intervals. Every denominator is all target questions in that row. Resolved correctness changes count only pairs whose final numerical assertions resolve on both sides; unresolved pairs may contain additional changes and are not established negatives. Models share questions. Intervals are unadjusted, and a zero-event interval is not a population upper bound.}
+\label{tab:prospective-rate-intervals}
+\end{table*}

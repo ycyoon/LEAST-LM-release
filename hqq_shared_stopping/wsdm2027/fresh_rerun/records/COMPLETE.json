@@ -1,0 +1,52 @@
+{
+  "utc": "2026-11-14T07:32:43.024476+00:00",
+  "passed_validity_gates": true,
+  "id": "prospective-gsm8k-test:439",
+  "model": "llama8b",
+  "dataset": "gsm8k",
+  "native_text_changed": true,
+  "intervention_performed": true,
+  "comparisons": [
+    {
+      "world": 0,
+      "target_swapped": true,
+      "same_as_own_native": false,
+      "donor_target_cache_events": 256,
+      "matched_raw_target_events": 256,
+      "matched_reconstructed_target_events": 256,
+      "all_donor_target_events_present": true,
+      "exhausted_before_target_end": false
+    },
+    {
+      "world": 1,
+      "target_swapped": true,
+      "same_as_own_native": false,
+      "donor_target_cache_events": 256,
+      "matched_raw_target_events": 256,
+      "matched_reconstructed_target_events": 256,
+      "all_donor_target_events_present": true,
+      "exhausted_before_target_end": false
+    }
+  ],
+  "bidirectional_target_swap": true,
+  "source_sha256": "b84965b6c2d3fce2a9d28d236d262f75d776444ea483e40eee567f62e253bd9c",
+  "files": {
+    "COUNTS.json": "2db198b16ad6e67ebbbfa9a1cdd6b9f6e238f9f2b563298accb85a04861342f3",
+    "INPUT.json": "a2d09592fb953a069331db1bc953153d7e733b4d8e2550f4e232b88446af2dbd",
+    "PLAN.json": "5ad6999027542a2daf487f8da6a802364fb0b0c0357c63560d5dfb7c1d30994b",
+    "cross_A.json": "a48b6785a06a22d4837355cb72eb10bdcbd8d678d0f5c43bd8fb1f40d773008f",
+    "cross_B.json": "ae3f13d4154bf49bc08dea841f079d393bba38e8ac480f1f44b8a1fdd647232c",
+    "fixed4_steps_A.json": "9d2d945dd726137a64a8e04a6e4351cae4f951fef1c16e72dad25fefcbd0006b",
+    "fixed4_steps_B.json": "14653d35d7df818e2d7ff6a7d9c86631eafcbe1b0725f8a771a357cb90c30e2a",
+    "full_A.json": "c3064722d72f6df094921c3a81fa2a95a4c1451c5b2748b137670ec1867bdffa",
+    "full_B.json": "7289fb444f2671ccc526ad2f5fab6fa878728c55e342d3d5cd7d6cb0d3ed0345",
+    "native4_A.json": "d8d91409119400f8625d476fe1a7d7c4acd623323c5f72be1dfc2c9b681254ea",
+    "native4_B.json": "098cc7aea767ae57a3913aebeba51d5a7b7d5480ffd16b35603a2b54ccff497a",
+    "own_A.json": "16a58f54ac1d54a92e9206bc47e2903b38cf3b69e73308676fa735db748506dc",
+    "own_B.json": "912585c5149015b6520702301f0aa687ff8e7ad48594e12c0f4bc0f6f7218983",
+    "restored_A.json": "773bd7d4ecde2fe4a5c4d5d26ff50f4058c0de020349b5e74d7e95f01f8c2e71",
+    "restored_B.json": "0aea7c3ad3fe40ab7bfe8ba46f7831ac5ca0d9036a291c914563dab75bd6c8a0",
+    "trace_A.json": "3155f1308a72c86dfeaaa649ab381e67c8b3f5cb883f1d2498fda1d73b2723c3",
+    "trace_B.json": "d29d767699bed6258f7c7c1056b52c9c1f7d711740ddbdea62a28f2e4324b546"
+  }
+}

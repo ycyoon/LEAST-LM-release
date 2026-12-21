@@ -1,0 +1,22 @@
+{
+  "output": "precision_generation.jsonl.gz",
+  "bytes": 11919023,
+  "sha256": "96eb063d2ba5833a044e1d4e972a135efed2bd466bd118b6e120bb1c259ea93c",
+  "parts": [
+    {
+      "file": "precision_generation.jsonl.gz.part000",
+      "bytes": 4194304,
+      "sha256": "2a8df60c3ee8742569b85294512bf57657d3146287bfe475929aadb7dc7ddbfc"
+    },
+    {
+      "file": "precision_generation.jsonl.gz.part001",
+      "bytes": 4194304,
+      "sha256": "a2bc856c956ec92ed805dc66e3c7c7b09de6eaccc098996581f4648a5f630ecc"
+    },
+    {
+      "file": "precision_generation.jsonl.gz.part002",
+      "bytes": 3530415,
+      "sha256": "16af0e642dd86eeb98c0830a9a2d354b6fd7ff4b85d9a20efb363b9342b40ead"
+    }
+  ]
+}

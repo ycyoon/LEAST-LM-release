@@ -1,0 +1,20 @@
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{lr}
+\toprule
+Method & Time (ms) \\
+\midrule
+Native & 8.3345 \\
+Unoptimized & 1.2849 \\
+Fixed 2 & 2.5221 \\
+Fixed 4 & 3.1205 \\
+Fixed 8 & 4.3243 \\
+Fixed 20 & 7.8219 \\
+Request-local & 12.9050 \\
+Quanto & 0.4933 \\
+\bottomrule
+\end{tabular}
+\caption{Complete 4-bit tensor compression on 36 matched conditions: initialization, optimization, packing, and metadata conversion. Times are geometric means of per-condition medians over nine repetitions, in milliseconds; two warmups are excluded. All methods store 0.28125 times the original tensor bytes.}
+\label{tab:compression}
+\end{table}

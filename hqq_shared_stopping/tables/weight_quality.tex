@@ -1,0 +1,31 @@
+\begin{table}[!ht]
+\centering
+\small
+\begin{tabular}{lrr}
+\toprule
+Method & Final numbers & QA F1 \\
+\midrule
+\multicolumn{3}{l}{Llama} \\
+BF16 & 22/2/0 & 89.44 \\
+Native separate & 20/3/1 & 89.44 \\
+Native joint & 19/5/0 & 89.44 \\
+No optimization & 18/5/1 & 89.44 \\
+Fixed 2 & 18/6/0 & 89.44 \\
+Fixed 4 & 19/2/3 & 89.44 \\
+Fixed 8 & 19/5/0 & 89.44 \\
+Fixed 20 & 20/4/0 & 89.44 \\
+\midrule
+\multicolumn{3}{l}{Qwen} \\
+BF16 & 21/1/2 & 86.67 \\
+Native separate & 22/1/1 & 78.33 \\
+Native joint & 22/1/1 & 78.33 \\
+No optimization & 22/0/2 & 78.33 \\
+Fixed 2 & 21/1/2 & 78.33 \\
+Fixed 4 & 21/1/2 & 78.33 \\
+Fixed 8 & 22/1/1 & 78.33 \\
+Fixed 20 & 22/1/1 & 78.33 \\
+\bottomrule
+\end{tabular}
+\caption{Weight-compression pilot with 24 reused arithmetic and 24 reused QA questions per model. Numbers denote correct/wrong/unresolved final values; QA F1 is a percentage. Inference uses identical BF16 reconstruction, not an int4 runtime.}
+\label{tab:weight-quality}
+\end{table}

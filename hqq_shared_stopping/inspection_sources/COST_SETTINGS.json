@@ -1,0 +1,191 @@
+{
+  "scope": "Scientific settings extracted from original configs. Host paths, GPU IDs and execution assignments are omitted; this is not a launch config.",
+  "tensor_design": {
+    "seed": 20260915,
+    "requests": [
+      2,
+      4,
+      8
+    ],
+    "shapes": [
+      {
+        "name": "residual_128",
+        "heads": 8,
+        "tokens": 128,
+        "head_dim": 128
+      },
+      {
+        "name": "chunk_512",
+        "heads": 8,
+        "tokens": 512,
+        "head_dim": 128
+      },
+      {
+        "name": "prefill_2048",
+        "heads": 8,
+        "tokens": 2048,
+        "head_dim": 128
+      }
+    ],
+    "input_dtypes": [
+      "bfloat16",
+      "float16"
+    ],
+    "bits": [
+      4,
+      2
+    ],
+    "group_size": 64,
+    "distributions": [
+      {
+        "name": "normal",
+        "request_scale_cycle": [
+          1.0
+        ]
+      },
+      {
+        "name": "heterogeneous",
+        "request_scale_cycle": [
+          0.125,
+          0.5,
+          2.0,
+          8.0
+        ],
+        "outlier_stride": 257,
+        "outlier_multiplier": 4.0
+      }
+    ],
+    "optimizer": {
+      "lp_norm": 0.7,
+      "beta": 10.0,
+      "kappa": 1.01,
+      "iters": 20
+    },
+    "initialization": {
+      "small_denominator": 0.0001,
+      "max_inverse_scale": 20000.0
+    }
+  },
+  "source_hashes": {
+    "configs/hqq_active_request_development_2026-09-15.yaml": "6867d760793d41cb04a602dd1b74f17c4850dc2530de7dbda67185d5c902333f",
+    "configs/a6000_chunked_replay_timing_2026-09-17.yaml": "387e714669adb432560669d7fb66cb964f28d0325873c55e3833150ee657d7b3",
+    "configs/a6000_compression_cost_2026-09-17.yaml": "45e5abda963d2ded4a5e8b88a30efa0103fb913eacad4ff84abd92c8edd6ea56",
+    "provenance/hqq_decode_practical_timing_2026-09-20/chain_v4/COMPILER_SELECTION.json": "c0d535a102c8181dba4fcbf3aac48d47569646251cb40a076a10f090675c32c8"
+  },
+  "optimizer_timing": {
+    "warmups": 2,
+    "repeats": 9,
+    "method_order_seed": 915812,
+    "methods": [
+      "serial_native",
+      "request_scheduled",
+      "active_compaction",
+      "fixed20",
+      "chunked2",
+      "chunked4",
+      "chunked8"
+    ]
+  },
+  "complete_compression_timing": {
+    "warmups": 2,
+    "repeats": 9,
+    "method_order_seed": 915816,
+    "bits": 4
+  },
+  "quanto_cache": {
+    "bits": 4,
+    "axis_key": 0,
+    "axis_value": 0,
+    "q_group_size": 64,
+    "residual_length": 128
+  },
+  "hqq_cache": {
+    "bits": 4,
+    "axis_key": 1,
+    "axis_value": 1,
+    "q_group_size": 64,
+    "residual_length": 128
+  },
+  "compiler_selection": {
+    "utc": "2026-09-20T07:30:29.497493+00:00",
+    "selection_valid": true,
+    "mode": "max_autotune_no_cudagraphs",
+    "compiler_mode": "max-autotune-no-cudagraphs",
+    "compiler_options": {
+      "max_autotune": true,
+      "coordinate_descent_tuning": true,
+      "emulate_precision_casts": true
+    },
+    "clone_compiler_outputs": false,
+    "compiler_relative_to_direct": 2.0049941169712886,
+    "summary": "artifacts/hqq_decode_compiler_strengthening_2026-09-20/max_autotune_no_cudagraphs/analysis/SUMMARY.json",
+    "summary_sha256": "af0155cb838b68632421d02bec5263ad59afe5711321b1bb568fea2248abba1e",
+    "all_costs": [
+      {
+        "mode": "default",
+        "compiler_mode": "default",
+        "compiler_options": {
+          "emulate_precision_casts": true
+        },
+        "clone_compiler_outputs": false,
+        "compiler_relative_to_direct": 2.0259465970392383,
+        "summary": "artifacts/hqq_decode_compiler_strengthening_2026-09-20/default/analysis/SUMMARY.json",
+        "summary_sha256": "16c70367b2a68f4c81a9c1e267f95ce6dff09a39f8632692ebab07d0b8aa197e"
+      },
+      {
+        "mode": "max_autotune_no_cudagraphs",
+        "compiler_mode": "max-autotune-no-cudagraphs",
+        "compiler_options": {
+          "max_autotune": true,
+          "coordinate_descent_tuning": true,
+          "emulate_precision_casts": true
+        },
+        "clone_compiler_outputs": false,
+        "compiler_relative_to_direct": 2.0049941169712886,
+        "summary": "artifacts/hqq_decode_compiler_strengthening_2026-09-20/max_autotune_no_cudagraphs/analysis/SUMMARY.json",
+        "summary_sha256": "af0155cb838b68632421d02bec5263ad59afe5711321b1bb568fea2248abba1e"
+      },
+      {
+        "mode": "reduce_overhead_cloned",
+        "compiler_mode": "reduce-overhead",
+        "compiler_options": {
+          "triton.cudagraphs": true,
+          "emulate_precision_casts": true
+        },
+        "clone_compiler_outputs": true,
+        "compiler_relative_to_direct": 2.534794948935227,
+        "summary": "artifacts/hqq_decode_compiler_strengthening_2026-09-20/reduce_overhead_cloned/analysis/SUMMARY.json",
+        "summary_sha256": "33d292a23dc0892e9e27f8702d19b9e4c745486105671cb9b90470940bac8dd6"
+      }
+    ],
+    "qualification_results": {
+      "utc": "2026-09-20T05:52:45.735637+00:00",
+      "results": [
+        {
+          "mode": "default",
+          "exit_code": 0,
+          "timed_out": false,
+          "passed": true,
+          "check_sha256": "aaf41167fe6d7f7a097cd3e1ac6fdc64ca8a7032ec2d9fbc8bde2075fcb1ab3b"
+        },
+        {
+          "mode": "reduce_overhead",
+          "exit_code": 1,
+          "timed_out": false,
+          "passed": false,
+          "check_sha256": null
+        },
+        {
+          "mode": "max_autotune_no_cudagraphs",
+          "exit_code": 0,
+          "timed_out": false,
+          "passed": true,
+          "check_sha256": "9beb42a01830f547517bf3564b7274b7dda117b26bdf709f66819c8a7fe01520"
+        }
+      ],
+      "no_shared_speed_or_model_claim": true
+    },
+    "repaired_cudagraph_qualification_passed": true,
+    "selection_rule": "Minimum paired compiler/direct function-cost GM; numerical qualification mandatory; no accuracy selection"
+  }
+}

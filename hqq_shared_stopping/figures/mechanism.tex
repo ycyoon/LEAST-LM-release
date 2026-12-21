@@ -1,0 +1,24 @@
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,>=Latex,font=\small]
+\node at (3.65,1.75) {Same target input and local update trajectory};
+\draw[->,thick] (0,1.12) -- (7.3,1.12);
+\node[above] at (.25,1.12) {$z_g(0)$};
+\fill[blue!75!black] (2.1,1.12) circle (2pt);
+\node[above,text=blue!75!black] at (2.1,1.12) {$J_A$};
+\fill[orange!85!black] (5.2,1.12) circle (2pt);
+\node[above,text=orange!85!black] at (5.2,1.12) {$J_B$};
+\draw[->,blue!75!black] (2.1,1.02) -- (2.1,.55);
+\draw[->,orange!85!black] (5.2,1.02) -- (5.2,.55);
+\node[text=blue!75!black] at (2.1,.32) {Cache A};
+\node[text=orange!85!black] at (5.2,.32) {Cache B};
+\draw[green!40!black,thick] (3.55,.98) -- (3.55,1.26);
+\node[above,text=green!40!black] at (3.55,1.12) {$k$};
+\node[below,align=center,text=green!40!black] at (3.65,-.05)
+ {Fixed $k$: both companions select the same endpoint};
+\end{tikzpicture}
+\caption{Schematic of initial compression. Different companions can select
+counts $J_A,J_B$ on the same target trajectory, yielding different caches.
+A fixed count $k$ removes this endpoint dependence.}
+\label{fig:mechanism}
+\end{figure}

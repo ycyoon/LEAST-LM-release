@@ -1,0 +1,17 @@
+{
+  "output": "records.zip",
+  "bytes": 7531702,
+  "sha256": "ed2d10756eb1bbf14bf756f5da958b6f501883d49b9854d858c6fe3d25045a8b",
+  "parts": [
+    {
+      "file": "records.zip.part000",
+      "bytes": 4194304,
+      "sha256": "25e585fc9c013e72dda161a905ea1cf035ef8c0e938972f84f69a3011a703231"
+    },
+    {
+      "file": "records.zip.part001",
+      "bytes": 3337398,
+      "sha256": "e80245089b619296a8fcf4e099a527294b602cdc9de3357d05882ffb70479b97"
+    }
+  ]
+}

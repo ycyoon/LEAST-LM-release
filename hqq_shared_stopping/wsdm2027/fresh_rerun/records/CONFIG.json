@@ -1,0 +1,122 @@
+{
+  "base": {
+    "extra_models": {},
+    "group": 64,
+    "residual_length": 128,
+    "max_prefill_tokens": 8192,
+    "padding_side": "left",
+    "dtype": "bfloat16",
+    "attention": "sdpa_explicit_control",
+    "torch_threads": 2,
+    "seed": 915702,
+    "date_string": "15 Sep 2026",
+    "versions": {
+      "torch": "2.11.0+cu130",
+      "transformers": "5.17.0",
+      "optimum-quanto": "0.2.7"
+    },
+    "methods": {
+      "full": {
+        "method": "full",
+        "bits": 16
+      },
+      "native4": {
+        "method": "native",
+        "bits": 4
+      },
+      "none4": {
+        "method": "none",
+        "bits": 4
+      },
+      "fixed4_steps": {
+        "method": "scheduled",
+        "bits": 4
+      },
+      "fixed20": {
+        "method": "fixed",
+        "bits": 4
+      },
+      "scheduled4": {
+        "method": "scheduled",
+        "bits": 4
+      },
+      "quanto4": {
+        "method": "quanto",
+        "bits": 4
+      }
+    },
+    "cuda_memory_fractions": {
+      "llama8b": 0.6,
+      "qwen8b": 0.6
+    },
+    "optimizer_source": "scripts/kv_hqq_request_schedule.py",
+    "local_optimizer_source": "scripts/kv_hqq_cache.py",
+    "model_source_config": "models.json"
+  },
+  "methods": [
+    "full",
+    "native4",
+    "none4",
+    "fixed4_steps",
+    "fixed20_steps",
+    "request_stop4"
+  ],
+  "warmups": 1,
+  "repeats": 3,
+  "order_seed": 20261114,
+  "minimum_free_mib": 40000,
+  "telemetry_seconds": 2,
+  "jobs": [
+    {
+      "id": "llama8b_gsm8k",
+      "model": "llama8b",
+      "dataset": "gsm8k",
+      "gpu_index": 0,
+      "input_ids": [
+        "f7c925c2fa47010c",
+        "9efd88302d098e09"
+      ],
+      "causal_input_id": "adfcdb33a41c46b7"
+    },
+    {
+      "id": "llama8b_hotpotqa",
+      "model": "llama8b",
+      "dataset": "hotpotqa",
+      "gpu_index": 1,
+      "input_ids": [
+        "a8918f9570bffa24",
+        "75bad633bc0f1c0f"
+      ],
+      "causal_input_id": null
+    },
+    {
+      "id": "qwen8b_gsm8k",
+      "model": "qwen8b",
+      "dataset": "gsm8k",
+      "gpu_index": 2,
+      "input_ids": [
+        "46b2353fa14e4157",
+        "b082f1d29f92337f"
+      ],
+      "causal_input_id": null
+    },
+    {
+      "id": "qwen8b_hotpotqa",
+      "model": "qwen8b",
+      "dataset": "hotpotqa",
+      "gpu_index": 3,
+      "input_ids": [
+        "795fdcebe642c5e6",
+        "af537f3d2d56a25b"
+      ],
+      "causal_input_id": null
+    }
+  ],
+  "input_selection": "First two input-ID hash ranks per model/task from frozen original allocation; companion A only. Reuses original questions; no new accuracy holdout.",
+  "modes": [
+    "natural",
+    "replay"
+  ],
+  "causal_selection": "Previously published illustrative GSM8K test:439 Llama case. Selection on archived behavior, not new outcomes; not an incidence sample.",
+  "runtime_scope": "Blackwell RTX PRO 6000; PyTorch 2.11.0+cu130; other GPU jobs permitted and observed. Descriptive shared-device generation costs, not isolated serving performance."
+}

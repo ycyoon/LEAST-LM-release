@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering\small
+\begin{tabular}{lrrrr}
+\toprule
+ & \multicolumn{2}{c}{Shuffled} & \multicolumn{2}{c}{Sorted} \\
+Method & Strict & Num. & Strict & Num. \\
+\midrule
+BF16 & 2 & 2/61 & 6 & 2/62 \\
+Native HQQ & 8 & 3/61 & 3 & 3/62 \\
+No optimization & 7 & 1/60 & 8 & 1/59 \\
+Fixed 2 & 5 & 1/60 & 8 & 4/60 \\
+Fixed 4 & 7 & 1/60 & 10 & 2/63 \\
+Fixed 8 & 8 & 2/61 & 5 & 2/62 \\
+Fixed 20 & 4 & 1/60 & 8 & 1/60 \\
+Request-local & 5 & 2/60 & 4 & 1/62 \\
+Quanto & 7 & 3/60 & 5 & 3/61 \\
+\bottomrule
+\end{tabular}
+\caption{Development GSM8K correctness changes under natural rebatching. Strict: changed strict-marker judgment out of 64 pairs. Num.: changed final-number correctness / pairs resolved in both answers. Unresolved pairs are excluded from that denominator, not treated as errors.}
+\label{tab:rebatch-correctness}
+\end{table}

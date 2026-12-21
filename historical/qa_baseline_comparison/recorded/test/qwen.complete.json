@@ -1,0 +1,7 @@
+{
+  "n": 64,
+  "sha256": "42a1d27e802dc8f9d149b09562077ac7d237f9e4731d5551e4fc7bbf528fb4a9",
+  "wall_seconds": 1147.7377767562866,
+  "wall_seconds_definition": "Sum of recorded per-document execution times across the two slices.",
+  "assembled_from_document_shards": true
+}

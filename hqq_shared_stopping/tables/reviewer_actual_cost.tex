@@ -1,0 +1,18 @@
+\begin{table*}[t]
+\centering\small
+\begin{tabular}{lrrrrrr}
+\toprule
+ & \multicolumn{3}{c}{Native update count} & \multicolumn{3}{c}{Complete compression (ms)} \\
+Model/task & Median & Range & Below 20 & Native & Fixed 20 & No optimization \\
+\midrule
+Llama/math & 13 & 9--20 & 20/24 & 4.46 & 4.11 & 0.48 \\
+Llama/QA & 14 & 10--20 & 16/24 & 7.58 & 8.75 & 0.38 \\
+Qwen/math & 19.5 & 9--20 & 12/24 & 3.93 & 3.56 & 0.34 \\
+Qwen/QA & 20 & 10--20 & 11/24 & 12.25 & 11.69 & 1.18 \\
+\midrule
+All cells & 18 & 9--20 & 59/96 & 6.35 & 6.22 & 0.52 \\
+\bottomrule
+\end{tabular}
+\caption{Actual initial-KV compression on RTX A6000. Each stratum uses two input-selected questions, two companions, three layers and keys/values: 24 batch tensors. Times are geometric means of per-tensor medians from nine repetitions after two warmups. Count tracing and correctness checks are outside timing. Initial-cache compression excludes rolling updates and answer generation; reused inputs and layers are not independent samples.}
+\label{tab:actual-cost}
+\end{table*}

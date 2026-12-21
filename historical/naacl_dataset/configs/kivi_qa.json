@@ -1,0 +1,114 @@
+{
+  "seed": 310908,
+  "output_root": "artifacts/phase31/qa",
+  "source_url": "https://qasper-dataset.s3.us-west-2.amazonaws.com/qasper-train-dev-v0.3.tgz",
+  "source_archive_sha256": "a28fdf966db827bcee3d873107d6b6669864fb7ca8fbf73a192f5e39191bdb5a",
+  "source_member": "qasper-train-v0.3.json",
+  "source_license": "CC-BY-4.0",
+  "prior_glob": "artifacts/**/*.jsonl",
+  "prior_exclude_prefix": "artifacts/phase31/",
+  "fingerprint_min_chars": 80,
+  "max_pairs": 64,
+  "window_paragraphs": 8,
+  "window_stride": 4,
+  "window_chars": 4800,
+  "answer_min_chars": 4,
+  "answer_max_chars": 160,
+  "restricted_fraction": 0.5,
+  "max_prompt_tokens": 4096,
+  "max_new_tokens": 32,
+  "torch_threads": 2,
+  "dtype": "float32",
+  "attention": "eager",
+  "models": {
+    "qwen": {
+      "name": "Qwen/Qwen2.5-1.5B-Instruct",
+      "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+      "layers": 28
+    },
+    "llama3b": {
+      "name": "meta-llama/Llama-3.2-3B-Instruct",
+      "revision": "0cb88a4f764b7a12671c53f0838cd831a0843b95",
+      "layers": 28
+    }
+  },
+  "templates": [
+    {
+      "prefix": "Read the research excerpts and answer the question briefly. Use the excerpts as evidence. If the answer is unavailable, say: I cannot answer from these excerpts.\n\nResearch packet:\n",
+      "paragraph": "<excerpt title=\"{title}\">\n{text}\n</excerpt>\n",
+      "question": "\nResearch question: {question}\n",
+      "suffix": "Brief answer:"
+    },
+    {
+      "prefix": "Use the source notes to answer the reader's question with a short phrase. If the notes do not support an answer, say: I cannot answer from these excerpts.\n\nSOURCE NOTES\n",
+      "paragraph": "### {title}\n{text}\n",
+      "question": "\nREADER QUESTION\n{question}\n",
+      "suffix": "RESPONSE:"
+    }
+  ],
+  "bootstrap_draws": 2000,
+  "recipe": "artifacts/phase31/qa/holdout/recipe.json",
+  "source": "artifacts/phase31/qa/holdout/data.jsonl",
+  "date_string": "08 Sep 2026",
+  "methods": {
+    "full": {
+      "policy": "full",
+      "bits": 0
+    },
+    "deletion": {
+      "policy": "delete",
+      "bits": 0
+    },
+    "mixed4": {
+      "policy": "mixed",
+      "bits": 4
+    },
+    "split4": {
+      "policy": "split",
+      "bits": 4
+    },
+    "deletion4": {
+      "policy": "delete",
+      "bits": 4
+    },
+    "token4": {
+      "policy": "token",
+      "bits": 4
+    },
+    "deletion_token4": {
+      "policy": "delete",
+      "bits": 4,
+      "token_keys": true
+    }
+  },
+  "codec": {
+    "path": "artifacts/phase30/upstream/kivi/quant/new_pack.py",
+    "sha256": "3678af0e34a0ba18e5d80a4128acf11d4070667c800a15540a16d07253a4f75e",
+    "group_size": 32,
+    "engine": "triton"
+  },
+  "frozen_detector": {
+    "path": "scripts/phase29_detector.py",
+    "sha256": "564ede71a07114b41271bffe8342b537a6cb632363b2ef0657a50b1b7a8893a3",
+    "config": "configs/phase29_audit.yaml",
+    "config_sha256": "b0d66e69468d94b6152409e0342262101e5079b74453db86ea6536293e243a9d"
+  },
+  "audit": {
+    "reference_max_abs_tolerance": 0.001,
+    "raw_swap_tolerance": 0.0,
+    "mask_blocking_cutoff": -10000.0,
+    "rope_max_abs_tolerance": 0.0
+  },
+  "fixed_prefix": " OK",
+  "reproduction_document_ids": [
+    "holdout-0000"
+  ],
+  "prior_recipe_paths": [
+    "artifacts/phase26/holdout/recipe.json",
+    "artifacts/phase30/qa_confirmatory/holdout/recipe.json",
+    "artifacts/phase30/qa/holdout/recipe.json"
+  ],
+  "official_split": "train",
+  "protocol": "provenance/phase31_audit/qa_protocol.md",
+  "frozen_manifest": "provenance/phase31_audit/qa_core.sha256"
+}

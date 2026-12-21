@@ -1,0 +1,40 @@
+\begin{table*}[tp]
+\centering
+\small
+\begin{tabular}{lllrr}
+\toprule
+Dataset & Model & Method & Difference & 95\% interval \\
+\midrule
+GSM8K & Llama & Fixed 20 & +0.39 & [-3.52, +4.30] \\
+GSM8K & Llama & Fixed 4 & +0.39 & [-4.30, +5.47] \\
+GSM8K & Llama & BF16 & +3.52 & [-1.95, +8.98] \\
+GSM8K & Llama & Native & +0.00 & [+0.00, +0.00] \\
+GSM8K & Llama & Unoptimized & -2.73 & [-9.77, +3.91] \\
+GSM8K & Llama & Quanto & +0.39 & [-5.47, +6.25] \\
+GSM8K & Llama & Request-local & -3.52 & [-7.42, +0.39] \\
+GSM8K & Qwen & Fixed 20 & -1.95 & [-5.87, +1.95] \\
+GSM8K & Qwen & Fixed 4 & -2.73 & [-6.64, +0.78] \\
+GSM8K & Qwen & BF16 & -2.73 & [-7.81, +2.34] \\
+GSM8K & Qwen & Native & +0.00 & [+0.00, +0.00] \\
+GSM8K & Qwen & Unoptimized & -4.30 & [-9.77, +0.39] \\
+GSM8K & Qwen & Quanto & -1.95 & [-7.42, +3.52] \\
+GSM8K & Qwen & Request-local & +1.17 & [-1.95, +4.69] \\
+HotpotQA & Llama & Fixed 20 & +0.00 & [+0.00, +0.00] \\
+HotpotQA & Llama & Fixed 4 & +0.00 & [+0.00, +0.00] \\
+HotpotQA & Llama & BF16 & +0.89 & [+0.00, +2.31] \\
+HotpotQA & Llama & Native & +0.00 & [+0.00, +0.00] \\
+HotpotQA & Llama & Unoptimized & +0.00 & [+0.00, +0.00] \\
+HotpotQA & Llama & Quanto & +0.00 & [+0.00, +0.00] \\
+HotpotQA & Llama & Request-local & +0.00 & [+0.00, +0.00] \\
+HotpotQA & Qwen & Fixed 20 & +0.00 & [+0.00, +0.00] \\
+HotpotQA & Qwen & Fixed 4 & +2.87 & [-0.06, +6.64] \\
+HotpotQA & Qwen & BF16 & +2.39 & [-0.06, +5.73] \\
+HotpotQA & Qwen & Native & +0.00 & [+0.00, +0.00] \\
+HotpotQA & Qwen & Unoptimized & +2.33 & [-0.99, +6.38] \\
+HotpotQA & Qwen & Quanto & +2.55 & [-0.69, +6.57] \\
+HotpotQA & Qwen & Request-local & -0.02 & [-0.07, +0.00] \\
+\bottomrule
+\end{tabular}
+\caption{Differences from native HQQ in GSM8K strict-parser pass rate and HotpotQA answer F1, in percentage points, for every test-set comparison. Intervals use 2,000 paired question-cluster bootstrap draws. They are descriptive and unadjusted for multiple comparisons. A zero-event or degenerate bootstrap interval does not establish population equality.}
+\label{tab:prospective-intervals}
+\end{table*}

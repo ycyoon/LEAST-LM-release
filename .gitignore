@@ -1,0 +1,5 @@
+historical/naacl_dataset/data/
+__pycache__/
+*.pyc
+.venv/
+/paper/

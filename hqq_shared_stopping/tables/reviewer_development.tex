@@ -1,0 +1,30 @@
+\begin{table*}[t]
+\centering
+\small
+\begin{tabular}{llrrrrrr}
+\toprule
+Model & Method & GSM & IFEval & Hotpot & MuSiQue & SQuAD & TriviaQA \\
+\midrule
+Llama & BF16 & 73.96 & 83.33 & 87.92 & 34.32 & 85.72 & 91.53 \\
+Llama & Native HQQ & 66.67 & 81.25 & 87.92 & 34.32 & 85.72 & 91.53 \\
+Llama & No optimization & 67.71 & 82.29 & 87.92 & 34.32 & 85.72 & 91.53 \\
+Llama & Fixed 2 & 68.75 & 83.33 & 87.92 & 33.98 & 85.72 & 91.53 \\
+Llama & Fixed 4 & 65.62 & 81.25 & 87.92 & 33.98 & 85.72 & 91.53 \\
+Llama & Fixed 8 & 67.71 & 83.33 & 87.92 & 33.98 & 85.72 & 91.53 \\
+Llama & Fixed 20 & 66.67 & 79.17 & 87.92 & 33.98 & 85.72 & 91.53 \\
+Llama & Request-local & 67.71 & 78.12 & 87.92 & 33.98 & 85.72 & 91.53 \\
+Llama & Quanto & 68.75 & 80.21 & 87.92 & 34.32 & 85.72 & 91.53 \\
+Qwen & BF16 & 52.08 & 89.58 & 86.88 & 47.46 & 86.50 & 90.83 \\
+Qwen & Native HQQ & 54.17 & 90.62 & 86.88 & 45.31 & 85.45 & 90.83 \\
+Qwen & No optimization & 55.21 & 89.58 & 86.88 & 45.54 & 85.80 & 89.58 \\
+Qwen & Fixed 2 & 53.12 & 89.58 & 86.88 & 44.50 & 85.80 & 90.83 \\
+Qwen & Fixed 4 & 55.21 & 92.71 & 86.88 & 45.60 & 85.80 & 90.83 \\
+Qwen & Fixed 8 & 52.08 & 87.50 & 86.88 & 43.75 & 85.80 & 90.83 \\
+Qwen & Fixed 20 & 53.12 & 91.67 & 86.88 & 45.78 & 85.45 & 90.83 \\
+Qwen & Request-local & 54.17 & 87.50 & 86.88 & 44.74 & 85.45 & 90.83 \\
+Qwen & Quanto & 52.08 & 89.58 & 86.88 & 44.71 & 85.11 & 90.83 \\
+\bottomrule
+\end{tabular}
+\caption{Development observations available before choosing test baselines. Each model/task averages 32 questions over three ordinary batch layouts, giving 96 outputs, not 96 independent questions. GSM and IFEval use strict correctness/compliance; QA columns use answer F1. Values are percentages. Tasks are not pooled into a selection objective. All budgets and unfavorable results are retained.}
+\label{tab:budget-development}
+\end{table*}

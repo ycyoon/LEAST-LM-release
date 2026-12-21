@@ -1,0 +1,46 @@
+{
+  "llama8b": {
+    "complete": {
+      "passed": true,
+      "pairs": 4,
+      "cases": 48,
+      "peak_allocated": 16525176832,
+      "peak_reserved": 16737370112,
+      "files": {
+        "CASES.jsonl": "4e76bf9f4efe2ba7105e6ae91ddacd760aa13f6874a216de80003726d716d38a",
+        "PLANS.json": "89088386782038c32d16cb0c5e873bd72751215dbbab45bf9c0a9a70d332a054",
+        "LAUNCH.json": "27b1251499677ff88f75eccf0ac38df757f44f0f43ab0f56729a40fcc4fcfb9e"
+      }
+    },
+    "launch": {
+      "utc": "2026-10-03T05:19:45.054348+00:00",
+      "host": "node1",
+      "pid": 686474,
+      "gpu": "GPU-c6d6aa97-3dae-bd1a-2866-9d5c3c5f20ce",
+      "free": 50762350592,
+      "total": 51041271808
+    }
+  },
+  "qwen8b": {
+    "complete": {
+      "passed": true,
+      "pairs": 4,
+      "cases": 48,
+      "peak_allocated": 17099662848,
+      "peak_reserved": 17525899264,
+      "files": {
+        "CASES.jsonl": "a074df2574c320f86d91e31fcde1a90a5f4258bb2d359cc748bf501ee7a16f55",
+        "PLANS.json": "f320cfb543703ba9e35a082433092de6c30efaa48e1d2a8a4d0b8a9ede9b82c9",
+        "LAUNCH.json": "8f39fc495d6214ca1519b82d3f1ecbe91bf40322c11da1558ea5de5c757a8b11"
+      }
+    },
+    "launch": {
+      "utc": "2026-10-03T05:19:44.934682+00:00",
+      "host": "node1",
+      "pid": 686478,
+      "gpu": "GPU-802367cd-88ab-d880-2de2-615ab0ef108f",
+      "free": 50762350592,
+      "total": 51041271808
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "unchanged_files": {
+    "data/qasper_packets.jsonl": {
+      "source": "artifacts/phase31/qa/holdout/data.jsonl",
+      "sha256": "59eeb16b814fe7a5a8cef03a9c8faeea2c8518dfcd9d32467085e4c2da7f8dc2"
+    },
+    "data/rolling_inputs.jsonl": {
+      "source": "artifacts/phase31/rolling/inputs.jsonl",
+      "sha256": "263aa4639955c8c3bbca0d6ffa861ab765e072dbad1df2c67a5fdc3bfea5e4d5"
+    },
+    "data/observer_records.jsonl": {
+      "source": "artifacts/phase32/data.jsonl",
+      "sha256": "df9ac0f11e223faebee8dce0443971eff476234a7e1339490a3306b748435de1"
+    },
+    "data/quanto_records.jsonl": {
+      "source": "artifacts/phase33/data.jsonl",
+      "sha256": "9badbd943a88c9b797ffbefd0a1ae40fd2ff78fd845169831192e4d4c7141717"
+    },
+    "data/quanto_inputs.json": {
+      "source": "artifacts/phase33/compiled.json",
+      "sha256": "e6a9d366ab00fa0570024d1bed0ca68635ba5616d3daab6918157fa300b68a42"
+    },
+    "recipes/qasper.json": {
+      "source": "artifacts/phase31/qa/holdout/recipe.json",
+      "sha256": "6442036129b127ab78b8b73d08c5814385a90e38b31f11b65934612b7b4c4f85"
+    },
+    "recipes/observer.json": {
+      "source": "artifacts/phase32/recipe.json",
+      "sha256": "3909e93690920547a6b0336edfb0e61c59bb3ecaddd7490d8144dd084839a1cc"
+    },
+    "recipes/quanto.json": {
+      "source": "artifacts/phase33/recipe.json",
+      "sha256": "466184ab59801dd9387e546baf4157945fb7f1055834f86833bf0f7cd35f4bb5"
+    },
+    "configs/kivi_qa.yaml": {
+      "source": "configs/phase31_qa.yaml",
+      "sha256": "a3c05ccfdc0c77d8d0364e47e05cfd31d62bffe3b5fa7d643c713269f8614465"
+    },
+    "configs/kivi_rolling.yaml": {
+      "source": "configs/phase31_rolling.yaml",
+      "sha256": "34b1e8b874a0e95c52bfbff36e2e6c7c4cb0623f711a551f60f4481e3ea8befa"
+    },
+    "configs/observer.yaml": {
+      "source": "configs/phase32_observer.yaml",
+      "sha256": "324a501da60fb1c0ccdfb15d88c6bc9fd6848bdaff58b5f4b2001dcf387ea818"
+    },
+    "configs/quanto.yaml": {
+      "source": "configs/phase33_backend.yaml",
+      "sha256": "afbfa4ca76d8c15cf66c2e1c4d7b87bf10445f39f746fa5cac67ae88bcd5efe8"
+    }
+  },
+  "exported_definitions": {
+    "src/least_lm/enforcement/visibility_plan.py": {
+      "sha256": "a3e34eb538c454fab91838beeb4a3001965bbaddcff580d7e2c5dccdab65e434",
+      "definitions": [
+        "_sha",
+        "VisibilityPlan",
+        "POLICY_VERSION"
+      ]
+    },
+    "src/least_lm/enforcement/segmented_plan.py": {
+      "sha256": "d74879bb1ce8a59a5735b343789afb561adf2034929661beaa7c154abb1e8bac",
+      "definitions": [
+        "SegmentedPromptCompiler"
+      ]
+    },
+    "src/least_lm/realdata.py": {
+      "sha256": "c50d9a37fbb4163c76bda77606a7297b03e514613d276805eba0cdc4100c3e52",
+      "definitions": [
+        "INSTRUCTION",
+        "RealExample",
+        "visibility_segments"
+      ]
+    },
+    "scripts/phase26_holdout_data.py": {
+      "sha256": "568e8b5e132411bc07f5b8defd0755f12eaa36560354011e6393a204641f04de",
+      "definitions": [
+        "digest",
+        "public_policy",
+        "paragraphs",
+        "compile_prompt",
+        "materialize"
+      ]
+    },
+    "scripts/phase26_holdout_evaluate.py": {
+      "sha256": "d3fe620d5a9e9a8836af96cdb5513f5b7d23ec06df3ef817767904d23bf7e51b",
+      "definitions": [
+        "counterfactual"
+      ]
+    },
+    "scripts/phase28_observer_data.py": {
+      "sha256": "7a5cbd127540d1f72ba0dd939c97d6ff7e3da26c3297ba72f4f5bb6dd5675f7e",
+      "definitions": [
+        "repeated_words",
+        "make_rows",
+        "example",
+        "plans"
+      ]
+    },
+    "scripts/phase33_data.py": {
+      "sha256": "9383ede77764b733ddaf5e55cf8ccacce17de0c21f3ec30522a823b3222007ce",
+      "definitions": [
+        "aligned_plan",
+        "paired_plans"
+      ]
+    },
+    "scripts/phase31_lifecycle.py": {
+      "sha256": "b0367f7291398b1564bc70eb29cc2aa3b2e4a4889e1364f007350568c0eb03eb",
+      "definitions": [
+        "build_inputs"
+      ]
+    }
+  }
+}

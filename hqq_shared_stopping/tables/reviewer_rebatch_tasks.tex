@@ -1,0 +1,23 @@
+\begin{table}[t]
+\centering\small
+\begin{tabular}{lrrr}
+\toprule
+Task/layout & Text & Score & First token \\
+\midrule
+GSM8K/shuffle & 56 & 8 & 52.5 \\
+GSM8K/sorted & 52 & 3 & 32.5 \\
+IFEval/shuffle & 59 & 3 & 36 \\
+IFEval/sorted & 59 & 1 & 46 \\
+HotpotQA/shuffle & 1 & 0 & 3 \\
+HotpotQA/sorted & 1 & 0 & 4 \\
+MuSiQue/shuffle & 2 & 1 & 2 \\
+MuSiQue/sorted & 6 & 2 & 2.5 \\
+SQuAD/shuffle & 2 & 0 & 5.5 \\
+SQuAD/sorted & 4 & 1 & 3 \\
+TriviaQA/shuffle & 0 & 0 & -- \\
+TriviaQA/sorted & 0 & 0 & -- \\
+\bottomrule
+\end{tabular}
+\caption{Native HQQ under ordinary rebatching: 64 development model/question pairs per row. Text counts changed strings; score counts changes in the task's official correctness judgment; first token is the median first differing token position among changed token sequences. Layouts are compared with source order.}
+\label{tab:rebatch-tasks}
+\end{table}

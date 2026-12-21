@@ -1,0 +1,86 @@
+[
+  {
+    "method": "fixed20",
+    "pattern": "repeated_vector",
+    "padding": 32,
+    "pairs": 16,
+    "changed": 0
+  },
+  {
+    "method": "fixed20",
+    "pattern": "repeated_vector",
+    "padding": 128,
+    "pairs": 16,
+    "changed": 0
+  },
+  {
+    "method": "fixed20",
+    "pattern": "repeated_vector",
+    "padding": 512,
+    "pairs": 16,
+    "changed": 0
+  },
+  {
+    "method": "fixed20",
+    "pattern": "zero",
+    "padding": 32,
+    "pairs": 16,
+    "changed": 0
+  },
+  {
+    "method": "fixed20",
+    "pattern": "zero",
+    "padding": 128,
+    "pairs": 16,
+    "changed": 0
+  },
+  {
+    "method": "fixed20",
+    "pattern": "zero",
+    "padding": 512,
+    "pairs": 16,
+    "changed": 0
+  },
+  {
+    "method": "request_local",
+    "pattern": "repeated_vector",
+    "padding": 32,
+    "pairs": 16,
+    "changed": 10
+  },
+  {
+    "method": "request_local",
+    "pattern": "repeated_vector",
+    "padding": 128,
+    "pairs": 16,
+    "changed": 12
+  },
+  {
+    "method": "request_local",
+    "pattern": "repeated_vector",
+    "padding": 512,
+    "pairs": 16,
+    "changed": 12
+  },
+  {
+    "method": "request_local",
+    "pattern": "zero",
+    "padding": 32,
+    "pairs": 16,
+    "changed": 12
+  },
+  {
+    "method": "request_local",
+    "pattern": "zero",
+    "padding": 128,
+    "pairs": 16,
+    "changed": 0
+  },
+  {
+    "method": "request_local",
+    "pattern": "zero",
+    "padding": 512,
+    "pairs": 16,
+    "changed": 12
+  }
+]

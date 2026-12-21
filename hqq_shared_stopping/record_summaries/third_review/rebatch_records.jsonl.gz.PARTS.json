@@ -1,0 +1,17 @@
+{
+  "output": "rebatch_records.jsonl.gz",
+  "bytes": 5864368,
+  "sha256": "79c9c5f1e56fac71869ad6122e097298f249c5cfa75b6bd68feda36c69b6fcc1",
+  "parts": [
+    {
+      "file": "rebatch_records.jsonl.gz.part000",
+      "bytes": 4194304,
+      "sha256": "b9386ad13a8484b22c600b197f6ddd5678a3fd1741f343e415f3ada12996e723"
+    },
+    {
+      "file": "rebatch_records.jsonl.gz.part001",
+      "bytes": 1670064,
+      "sha256": "6319bbb4f215749d83be2f390af68574670ac742f32e3fd58dd2d6dda768f174"
+    }
+  ]
+}

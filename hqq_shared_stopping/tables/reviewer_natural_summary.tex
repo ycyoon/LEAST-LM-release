@@ -1,0 +1,14 @@
+\begin{table}[t]
+\centering\small
+\begin{tabular}{lrr}
+\toprule
+Method & Text changes & Correctness changes \\
+\midrule
+BF16 & 36.1\% & 17/1,484 \\
+Native HQQ & 54.9\% & 64/1,501 \\
+Fixed 20 & 46.6\% & 62/1,496 \\
+\bottomrule
+\end{tabular}
+\caption{Natural test-set rebatching across six shuffle seeds. Text: mean over 384 model/question pairs per seed. Correctness: final-number correctness changes / pairs with both numbers resolved, summed across seeds for arithmetic only. These reuse the same questions; the denominators are not independent samples.}
+\label{tab:natural-summary}
+\end{table}

@@ -1,0 +1,197 @@
+{
+  "summary": [
+    {
+      "model": "llama8b",
+      "dataset": "gsm8k",
+      "pairs": 16,
+      "world_calls": 2048,
+      "medians": {
+        "0": {
+          "relative_l2": 0.1076281301881313,
+          "mae": 0.05516170710325241
+        },
+        "2": {
+          "relative_l2": 0.105294796228209,
+          "mae": 0.05408778600394726
+        },
+        "4": {
+          "relative_l2": 0.10415982068678863,
+          "mae": 0.05353620648384094
+        },
+        "8": {
+          "relative_l2": 0.10345506214302666,
+          "mae": 0.05300818383693695
+        },
+        "20": {
+          "relative_l2": 0.10337051302150183,
+          "mae": 0.05272836424410343
+        },
+        "native": {
+          "relative_l2": 0.10339194491066363,
+          "mae": 0.05277569964528084
+        },
+        "fp32": {
+          "relative_l2": 0.10337051302150183,
+          "mae": 0.05272836424410343
+        }
+      },
+      "fixed20_vs_fixed4": {
+        "relative_l2": {
+          "lower": 2048,
+          "equal": 0,
+          "higher": 0
+        },
+        "mae": {
+          "lower": 2048,
+          "equal": 0,
+          "higher": 0
+        }
+      }
+    },
+    {
+      "model": "llama8b",
+      "dataset": "hotpotqa",
+      "pairs": 16,
+      "world_calls": 2048,
+      "medians": {
+        "0": {
+          "relative_l2": 0.10947842399146156,
+          "mae": 0.05764748901128769
+        },
+        "2": {
+          "relative_l2": 0.10715004388921566,
+          "mae": 0.056570231914520264
+        },
+        "4": {
+          "relative_l2": 0.10589515227241084,
+          "mae": 0.0559557881206274
+        },
+        "8": {
+          "relative_l2": 0.10528523421899133,
+          "mae": 0.055402206256985664
+        },
+        "20": {
+          "relative_l2": 0.10519336803001361,
+          "mae": 0.05511080101132393
+        },
+        "native": {
+          "relative_l2": 0.10520864516571082,
+          "mae": 0.05517183803021908
+        },
+        "fp32": {
+          "relative_l2": 0.10519336803001361,
+          "mae": 0.05511080101132393
+        }
+      },
+      "fixed20_vs_fixed4": {
+        "relative_l2": {
+          "lower": 2048,
+          "equal": 0,
+          "higher": 0
+        },
+        "mae": {
+          "lower": 2048,
+          "equal": 0,
+          "higher": 0
+        }
+      }
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "gsm8k",
+      "pairs": 16,
+      "world_calls": 2304,
+      "medians": {
+        "0": {
+          "relative_l2": 0.1208668777597664,
+          "mae": 0.18897107243537903
+        },
+        "2": {
+          "relative_l2": 0.118573595884544,
+          "mae": 0.18474049866199493
+        },
+        "4": {
+          "relative_l2": 0.1172408942062684,
+          "mae": 0.181813545525074
+        },
+        "8": {
+          "relative_l2": 0.11600257314929976,
+          "mae": 0.1788775771856308
+        },
+        "20": {
+          "relative_l2": 0.11439989392547371,
+          "mae": 0.17624681442975998
+        },
+        "native": {
+          "relative_l2": 0.11456893608250582,
+          "mae": 0.17625899612903595
+        },
+        "fp32": {
+          "relative_l2": 0.11439989392547371,
+          "mae": 0.17624681442975998
+        }
+      },
+      "fixed20_vs_fixed4": {
+        "relative_l2": {
+          "lower": 2304,
+          "equal": 0,
+          "higher": 0
+        },
+        "mae": {
+          "lower": 2304,
+          "equal": 0,
+          "higher": 0
+        }
+      }
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "hotpotqa",
+      "pairs": 16,
+      "world_calls": 2304,
+      "medians": {
+        "0": {
+          "relative_l2": 0.11569669728416249,
+          "mae": 0.1857924610376358
+        },
+        "2": {
+          "relative_l2": 0.1136442805513285,
+          "mae": 0.1828034445643425
+        },
+        "4": {
+          "relative_l2": 0.11232285577339154,
+          "mae": 0.18074987083673477
+        },
+        "8": {
+          "relative_l2": 0.1109249563862805,
+          "mae": 0.1782636195421219
+        },
+        "20": {
+          "relative_l2": 0.11002604044651879,
+          "mae": 0.17598282545804977
+        },
+        "native": {
+          "relative_l2": 0.11006286244185948,
+          "mae": 0.17598282545804977
+        },
+        "fp32": {
+          "relative_l2": 0.11002604044651879,
+          "mae": 0.17598282545804977
+        }
+      },
+      "fixed20_vs_fixed4": {
+        "relative_l2": {
+          "lower": 2304,
+          "equal": 0,
+          "higher": 0
+        },
+        "mae": {
+          "lower": 2304,
+          "equal": 0,
+          "higher": 0
+        }
+      }
+    }
+  ],
+  "scope": "Actual stored BF16 initial reconstructions; medians over both companions and layers, not independent observations. Zero means FP16 optimizer initialization with zero updates, not optimize=False. Not answer quality."
+}

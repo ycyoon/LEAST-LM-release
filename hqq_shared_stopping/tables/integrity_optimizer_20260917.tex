@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{lrr}
+\toprule
+Method & 2 bit (ms) & 4 bit (ms) \\
+\midrule
+Serial native & 15.4648 & 12.4373 \\
+Request-local & 9.2292 & 9.4352 \\
+Active requests & 8.1972 & 6.0038 \\
+Fixed 20 & 5.9406 & 5.9445 \\
+Check every 2 & 8.7428 & 6.5385 \\
+Check every 4 & 8.7071 & 6.6394 \\
+Check every 8 & 8.9022 & 8.0927 \\
+\bottomrule
+\end{tabular}
+\caption{Optimizer-only cost on 72 conditions (36 per bit width), using the same median-then-geometric-mean convention. This scope excludes packing and initialization. Check every $k$ freezes each request at its native stopping update; only host flag reads and compaction are delayed to the named interval.}
+\label{tab:optimizer}
+\end{table}

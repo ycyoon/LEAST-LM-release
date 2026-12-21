@@ -1,0 +1,86 @@
+{
+  "llama8b:full": {
+    "answers": 128,
+    "same_text": 116,
+    "same_tokens": 116,
+    "same_f1": 124
+  },
+  "llama8b:native4": {
+    "answers": 128,
+    "same_text": 128,
+    "same_tokens": 128,
+    "same_f1": 128
+  },
+  "llama8b:none4": {
+    "answers": 128,
+    "same_text": 122,
+    "same_tokens": 122,
+    "same_f1": 128
+  },
+  "llama8b:fixed4_steps": {
+    "answers": 128,
+    "same_text": 126,
+    "same_tokens": 126,
+    "same_f1": 128
+  },
+  "llama8b:fixed20": {
+    "answers": 128,
+    "same_text": 128,
+    "same_tokens": 128,
+    "same_f1": 128
+  },
+  "llama8b:scheduled4": {
+    "answers": 128,
+    "same_text": 126,
+    "same_tokens": 126,
+    "same_f1": 128
+  },
+  "llama8b:quanto4": {
+    "answers": 128,
+    "same_text": 124,
+    "same_tokens": 124,
+    "same_f1": 128
+  },
+  "qwen8b:full": {
+    "answers": 128,
+    "same_text": 118,
+    "same_tokens": 118,
+    "same_f1": 120
+  },
+  "qwen8b:native4": {
+    "answers": 128,
+    "same_text": 128,
+    "same_tokens": 128,
+    "same_f1": 128
+  },
+  "qwen8b:none4": {
+    "answers": 128,
+    "same_text": 106,
+    "same_tokens": 106,
+    "same_f1": 112
+  },
+  "qwen8b:fixed4_steps": {
+    "answers": 128,
+    "same_text": 120,
+    "same_tokens": 120,
+    "same_f1": 120
+  },
+  "qwen8b:fixed20": {
+    "answers": 128,
+    "same_text": 127,
+    "same_tokens": 127,
+    "same_f1": 128
+  },
+  "qwen8b:scheduled4": {
+    "answers": 128,
+    "same_text": 125,
+    "same_tokens": 125,
+    "same_f1": 126
+  },
+  "qwen8b:quanto4": {
+    "answers": 128,
+    "same_text": 104,
+    "same_tokens": 104,
+    "same_f1": 114
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "extra_models": {},
+  "group": 64,
+  "residual_length": 128,
+  "max_prefill_tokens": 8192,
+  "padding_side": "left",
+  "dtype": "bfloat16",
+  "attention": "sdpa_explicit_control",
+  "torch_threads": 2,
+  "seed": 915702,
+  "date_string": "15 Sep 2026",
+  "versions": {
+    "torch": "2.7.0+cu126",
+    "transformers": "5.17.0",
+    "optimum-quanto": "0.2.7"
+  },
+  "methods": {
+    "full": {
+      "method": "full",
+      "bits": 16
+    },
+    "native4": {
+      "method": "native",
+      "bits": 4
+    },
+    "none4": {
+      "method": "none",
+      "bits": 4
+    },
+    "fixed4_steps": {
+      "method": "scheduled",
+      "bits": 4
+    },
+    "fixed20": {
+      "method": "fixed",
+      "bits": 4
+    },
+    "scheduled4": {
+      "method": "scheduled",
+      "bits": 4
+    },
+    "quanto4": {
+      "method": "quanto",
+      "bits": 4
+    }
+  },
+  "cuda_memory_fractions": {
+    "llama8b": 0.88,
+    "qwen8b": 0.88
+  },
+  "optimizer_source": "scripts/kv_hqq_request_schedule.py",
+  "local_optimizer_source": "scripts/kv_hqq_cache.py",
+  "model_source_config": "models.json"
+}

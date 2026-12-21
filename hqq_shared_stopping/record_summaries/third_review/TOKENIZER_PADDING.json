@@ -1,0 +1,12 @@
+{
+  "llama8b": {
+    "pad_token_id": 128009,
+    "padding_side": "left",
+    "tokenizer_config_sha256": "177c7b61e616fecb84c17ce0591acb92c6c4d60e9ac5ababfb940ff23bbcd424"
+  },
+  "qwen8b": {
+    "pad_token_id": 151643,
+    "padding_side": "left",
+    "tokenizer_config_sha256": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101"
+  }
+}

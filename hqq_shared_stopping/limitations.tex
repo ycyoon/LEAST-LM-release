@@ -1,0 +1,56 @@
+\section*{Limitations}
+The controlled cache study uses two-request batches and a pinned HQQ legacy
+optimizer in Transformers, with requests entering the same compression call. Requests sharing a GPU need not share a compression call, so GPU sharing
+alone does not imply this dependence. The study does not establish how often
+this configuration is deployed, failure in every HQQ backend, or information
+disclosure.
+The weight study extends the evaluation beyond KV caches, but uses the same
+HQQ lineage rather than a second independent quantization mechanism. Its
+controlled BF16 reconstruction does not evaluate an entire TorchAO runtime
+or actual int4 inference kernels.
+
+The causal intervention and the stored-record audit have different scopes.
+Exact causal transfer is established for the 170 changed native-HQQ test
+pairs and covers recorded runs through EOS or the fixed generation cap. The offline audit
+checks the stored cache fingerprints, computed from contiguous FP32-converted
+tensor representations; it does not independently recompute hidden states.
+
+The preservation argument, in turn, assumes matched numerical execution.
+Natural rebatching can change shapes and kernels, so the argument does not
+extend to arbitrary batch configurations. The six-seed rebatching contrast
+is conditional on the fixed test questions and two models, assumes symmetric
+seed-level differences, and compares only BF16, native HQQ and fixed 20.
+It does not establish a population-level accuracy or serving benefit.
+The FP32 generation ablation covers all test arithmetic questions but retains
+only 16 input-selected QA questions per model; it reuses test inputs rather
+than providing a new independent accuracy evaluation.
+
+Questions are reused across models and methods. Development questions are not
+test-set accuracy measurements. Test-set exclusions of earlier source
+identities and HotpotQA document titles constrain the sampling population;
+they neither prove topic independence nor rule out pretraining exposure.
+The three-model weight study excludes earlier question identities and hashes,
+not document overlap. Its questions are shared across three models.
+Descriptive bootstrap intervals are model/task specific and unadjusted for
+multiple comparisons. Zero observed changes are not a zero-risk guarantee.
+The final-number extractor covers explicit recognized assertions, not all
+reasoning, units, or implicit answers. Unresolved outputs are retained.
+In the three-model weight study, 200/256 Mistral arithmetic pairs have an
+unresolved side, preventing a general accuracy conclusion for that model.
+
+Actual-KV timings cover 96 initial-cache tensors from eight model/question
+pairs and three layers, excluding rolling recompression and generation. Stored
+cache bytes exclude model weights, workspace, and allocator reservation. In
+addition, the CPU and bus remain shared during timing, limiting isolation
+from other workloads. These scope and resource constraints preclude claims
+of production throughput, service-level benefit, or hardware speed differences.
+The measurements also do not establish general accuracy/cost superiority.
+
+\section*{Ethical considerations}
+We use public benchmark material and model checkpoints under their original
+terms. No private user prompts, production traffic, or new human annotations
+were collected.
+
+AI assistance supported implementation, experiment orchestration, literature
+checking, analysis, and writing. The authors personally reviewed all AI-assisted
+work. The authors are responsible for the paper's claims and submission declarations.

@@ -1,0 +1,98 @@
+{
+  "id": "adfcdb33a41c46b7",
+  "model": "llama8b",
+  "row": {
+    "id": "prospective-gsm8k-test:439",
+    "dataset": "gsm8k",
+    "source_id": "test:439",
+    "source_split": "test",
+    "prompt": "Solve the following math problem. Explain your reasoning, then put the final numerical answer after \"####\".\n\nWayne and Bernadette are movie stars heading to the premiere of their latest film. Bernadette wants to arrive 5 minutes before Wayne. Wayne is staying at a hotel close to the premiere theater, and Bernadette is staying at her high-rise apartment in the same city. The drive from Bernadette\u2019s apartment takes four times as long as the drive from Wayne\u2019s hotel. If it takes Wayne four minutes to be driven to the theater, how much earlier should Bernadette leave than Wayne to get to the theater first?",
+    "answers": [
+      "17"
+    ],
+    "max_new_tokens": 512,
+    "scorer_metadata": {
+      "metric": "official_gsm8k_exact",
+      "question_hash": "b60489b93677661b963fee9d63f4f91c649cd338401539c7e52168d6e423aea0",
+      "source_row_index": 439,
+      "official_repository": "openai/grade-school-math",
+      "official_revision": "3101c7d5072418e28b9008a6636bde82a006892c",
+      "reference_completion": "Bernadette takes 4 * 4 = <<4*4=16>>16 minutes to get to the theater.\nHer ride takes 16 - 4 = <<16-4=12>>12 minutes longer than Wayne\u2019s to get to the theater.\nThus, she should leave 12 + 5 = <<12+5=17>>17 minutes before Wayne to get to the theater 5 minutes sooner than he does.\n#### 17"
+    },
+    "cluster_id": "gsm8k:b60489b93677661b963fee9d63f4f91c649cd338401539c7e52168d6e423aea0",
+    "development_only": false,
+    "selection_rank": "03a7b63431ef042436c0dfaa9d127fed11f2c7679dae91f9484b7cabbcab126b",
+    "context_policy": {
+      "max_tokens": 8192,
+      "truncation": "collector_applies_head_tail_after_tokenization_to_identical_target_in_both_companion_conditions",
+      "answer_based_filtering": false
+    },
+    "stage": "prospective_confirmation",
+    "question": "Wayne and Bernadette are movie stars heading to the premiere of their latest film. Bernadette wants to arrive 5 minutes before Wayne. Wayne is staying at a hotel close to the premiere theater, and Bernadette is staying at her high-rise apartment in the same city. The drive from Bernadette\u2019s apartment takes four times as long as the drive from Wayne\u2019s hotel. If it takes Wayne four minutes to be driven to the theater, how much earlier should Bernadette leave than Wayne to get to the theater first?",
+    "document_title_hashes": [],
+    "companions": [
+      {
+        "id": "prospective-gsm8k-test:614",
+        "dataset": "gsm8k",
+        "source_id": "test:614",
+        "source_split": "test",
+        "prompt": "Solve the following math problem. Explain your reasoning, then put the final numerical answer after \"####\".\n\nGary does laundry twice a week. Each load of laundry uses 20 gallons of water, and a gallon of water costs $0.15. How much does Gary spend on water for laundry in a year?",
+        "answers": [
+          "312"
+        ],
+        "max_new_tokens": 512,
+        "scorer_metadata": {
+          "metric": "official_gsm8k_exact",
+          "question_hash": "d23770dd9b82834c31a22e058de1b4b564654b436febb124e061468482f8b90a",
+          "source_row_index": 614,
+          "official_repository": "openai/grade-school-math",
+          "official_revision": "3101c7d5072418e28b9008a6636bde82a006892c",
+          "reference_completion": "First multiply the number of times Gary does laundry per week by the number of weeks per year to find how many times he does it in a year: 2 loads/week * 52 weeks/year = <<2*52=104>>104 loads/year\nThen find how much each load of laundry costs: 20 gallons/load * $0.15/gallon = $<<20*0.15=3.00>>3.00/load\nThen multiply the cost of each load by the number of loads to find the total cost: $3.00/load * 104 loads = $<<3*104=312>>312\n#### 312"
+        },
+        "cluster_id": "gsm8k:d23770dd9b82834c31a22e058de1b4b564654b436febb124e061468482f8b90a",
+        "development_only": false,
+        "selection_rank": "20cdc2edc8e18391a4de16676880171d77d90bd4a2191e3520c8eb07deb18e92",
+        "context_policy": {
+          "max_tokens": 8192,
+          "truncation": "collector_applies_head_tail_after_tokenization_to_identical_target_in_both_companion_conditions",
+          "answer_based_filtering": false
+        },
+        "stage": "prospective_confirmation",
+        "question": "Gary does laundry twice a week. Each load of laundry uses 20 gallons of water, and a gallon of water costs $0.15. How much does Gary spend on water for laundry in a year?",
+        "document_title_hashes": []
+      },
+      {
+        "id": "prospective-gsm8k-test:324",
+        "dataset": "gsm8k",
+        "source_id": "test:324",
+        "source_split": "test",
+        "prompt": "Solve the following math problem. Explain your reasoning, then put the final numerical answer after \"####\".\n\nRalph has a record store where people can trade their own records for new ones. People can trade 2 old records for 1 new one. 5 people come in with old records and leave with 7 new records between them. How many old records did the 5 people bring in?",
+        "answers": [
+          "14"
+        ],
+        "max_new_tokens": 512,
+        "scorer_metadata": {
+          "metric": "official_gsm8k_exact",
+          "question_hash": "7099bc5d360098ecae0932981e3ec1951fcfc7e93eb937d584a1e76352190f50",
+          "source_row_index": 324,
+          "official_repository": "openai/grade-school-math",
+          "official_revision": "3101c7d5072418e28b9008a6636bde82a006892c",
+          "reference_completion": "People can bring in 2 old records = get 1 new record.\n5 people come in with old records and leave with 7 new records, 7 new records x 2 old records traded for each = <<7*2=14>>14 old records that the 5 people brought in.\n#### 14"
+        },
+        "cluster_id": "gsm8k:7099bc5d360098ecae0932981e3ec1951fcfc7e93eb937d584a1e76352190f50",
+        "development_only": false,
+        "selection_rank": "21155afd240bec294d6b39288750be19aa88a03d95b123d45257498d3d3a4016",
+        "context_policy": {
+          "max_tokens": 8192,
+          "truncation": "collector_applies_head_tail_after_tokenization_to_identical_target_in_both_companion_conditions",
+          "answer_based_filtering": false
+        },
+        "stage": "prospective_confirmation",
+        "question": "Ralph has a record store where people can trade their own records for new ones. People can trade 2 old records for 1 new one. 5 people come in with old records and leave with 7 new records between them. How many old records did the 5 people bring in?",
+        "document_title_hashes": []
+      }
+    ]
+  },
+  "generation": false,
+  "rank": "42976b20f98e1d7f28a12d4dd7145e99bae3e87c43f2faf18024bbae6cdb92a7"
+}

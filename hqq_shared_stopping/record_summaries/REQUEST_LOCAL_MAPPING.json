@@ -1,0 +1,6 @@
+{
+  "prospective": "Full 20-iteration device-masked request_optimizer; configured optimizer_source in explicit-mask base config.",
+  "complete_compression": "Same request_optimizer via load_optimizer(base.optimizer_source) and scoped layer factory.",
+  "optimizer_only": "Serial native, full-loop masked, per-update active compaction, periodic host checks 2/4/8 and fixed20.",
+  "scheduled_meaning": "scheduled names the same full-loop masked implementation; no host-check interval implied."
+}

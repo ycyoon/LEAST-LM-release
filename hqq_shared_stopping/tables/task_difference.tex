@@ -1,0 +1,22 @@
+\begin{table*}[htbp]
+\centering
+\small
+\begin{tabular}{lllrrrr}
+\toprule
+Study & Model & Task & Median length & Full changes & First 64 & After 64 only \\
+\midrule
+Cache & Llama & Math & 202 & 80/128 & 39/128 & 41/128 \\
+Cache & Llama & QA & 5 & 0/64 & 0/64 & 0/64 \\
+Cache & Qwen & Math & 266.5 & 89/128 & 36/128 & 53/128 \\
+Cache & Qwen & QA & 5 & 1/64 & 1/64 & 0/64 \\
+Weight & Llama & Math & 216 & 162/256 & 80/256 & 82/256 \\
+Weight & Llama & QA & 5 & 7/128 & 7/128 & 0/128 \\
+Weight & Mistral & Math & 249 & 208/256 & 114/256 & 94/256 \\
+Weight & Mistral & QA & 7 & 14/128 & 14/128 & 0/128 \\
+Weight & Qwen & Math & 278 & 184/256 & 99/256 & 85/256 \\
+Weight & Qwen & QA & 4.5 & 6/128 & 6/128 & 0/128 \\
+\bottomrule
+\end{tabular}
+\caption{Exploratory analysis of recorded native comparisons. Median lengths include EOS and combine both conditions. Full changes count differing token sequences; their counts equal text changes here. First 64 counts pairs already differing within that prefix; After 64 only counts later first differences. QA early termination is retained, so this is not a controlled length experiment.}
+\label{tab:task-difference}
+\end{table*}

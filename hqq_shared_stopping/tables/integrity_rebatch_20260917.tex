@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{lrrrr}
+\toprule
+ & \multicolumn{2}{c}{Shuffle} & \multicolumn{2}{c}{Length sort} \\ Method & Text & Pass & Text & Pass \\
+\midrule
+BF16 & 75 & 5 & 85 & 9 \\
+Native & 120 & 12 & 122 & 7 \\
+Unoptimized & 103 & 10 & 101 & 16 \\
+Fixed 2 & 97 & 10 & 103 & 15 \\
+Fixed 4 & 101 & 11 & 109 & 17 \\
+Fixed 8 & 106 & 10 & 117 & 7 \\
+Fixed 20 & 105 & 8 & 116 & 14 \\
+Request-local & 103 & 9 & 116 & 12 \\
+Quanto & 99 & 9 & 110 & 11 \\
+\bottomrule
+\end{tabular}
+\caption{Ordinary batching relative to source order. Each method has 384 model--question comparisons per layout, reusing 192 questions. Shuffle and length sorting change co-batch membership and natural padding. All compressed paths are 4 bit; Fixed values count optimizer updates.}
+\label{tab:rebatch}
+\end{table}

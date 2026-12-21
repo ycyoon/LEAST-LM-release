@@ -1,0 +1,18 @@
+\begin{table*}[tp]
+\centering
+\small
+\begin{tabular}{lp{.45\textwidth}rr}
+\toprule
+Method & Implementation & Natural & Replay \\
+\midrule
+BF16 & Uncompressed cache & 0.7667 & 0.7708 \\
+Basic fixed 4 & Eager fixed-4 fitting; stock reads & 1.0000 & 1.0000 \\
+Quantizer-only & Exact quantizer kernel; stock reads & 0.8233 & 0.8232 \\
+Eager read/update & Same kernel; eager read/update function & 0.8242 & 0.8246 \\
+Compiled read/update & Same kernel; compiled read/update & 0.7976 & 0.7951 \\
+Fused read/update & Same kernel; direct read/update kernel & 0.7795 & 0.7799 \\
+\bottomrule
+\end{tabular}
+\caption{Six implementation controls. Times are geometric means of per-plan median time ratios to Basic fixed 4 over the same 24 plans, separately for natural generation and BF16-token replay; lower is faster. Each median uses two measured calls after one excluded warmup. All quantized methods use four updates, four-bit caches and matched outputs; the four implementation variants share the same exact quantizer kernel. BF16 retains its own natural outputs.}
+\label{tab:implementation}
+\end{table*}

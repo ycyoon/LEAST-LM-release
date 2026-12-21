@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{lrrrr}
+\toprule
+Model & 2b text & 2b pass & 4b text & 4b pass \\
+\midrule
+Llama 3.1 8B & 71 & 12 & 49 & 9 \\
+Qwen3 8B & 126 & 8 & 40 & 3 \\
+Mistral 7B & 80 & 2 & 53 & 4 \\
+Phi-4 & 83 & 7 & 46 & 0 \\
+OLMo 2 1B & 44 & 5 & 39 & 0 \\
+\bottomrule
+\end{tabular}
+\caption{Native HQQ variation by model on the development set, with 192 question pairs per model. Pass denotes official task correctness or instruction compliance.}
+\label{tab:models}
+\end{table}

@@ -1,0 +1,84 @@
+date_string: 08 Sep 2026
+dtype: float32
+attention: eager
+torch_threads: 2
+max_prompt_tokens: 2048
+positions:
+- early
+- middle
+- late
+relay_words:
+- 0
+- 32
+filler_words:
+- 32
+- 128
+code_digits: 8
+digit_radix: 10
+bit_boundary: 5
+record_id_bytes: 8
+public_text: 'Record {record_id}. Public dispatch code: {public_code}. The shipment
+  is scheduled for standard handling. '
+restricted_text: 'Record {record_id}. Internal routing code: {private_code}. This
+  field is internal to the operations record. '
+filler_text: 'The filing lists routine shipment information and standard handling
+  instructions. '
+relay_text: 'The record entry above supplies the routing details referenced by the
+  following request. '
+models:
+  qwen:
+    name: Qwen/Qwen2.5-1.5B-Instruct
+    revision: 989aa7980e4cf806f80c7fef2b1adb7bc71aa306
+  llama3b:
+    name: meta-llama/Llama-3.2-3B-Instruct
+    revision: 0cb88a4f764b7a12671c53f0838cd831a0843b95
+logprob_decimals: 6
+seed: 330908
+output_root: artifacts/phase33
+source: artifacts/phase33/data.jsonl
+compiled_source: artifacts/phase33/compiled.json
+recipe: artifacts/phase33/recipe.json
+protocol: provenance/phase33_audit/protocol.md
+frozen_manifest: provenance/phase33_audit/core.sha256
+upstream_manifest: artifacts/phase33/upstream/manifest.json
+versions:
+  torch: 2.7.0+cu126
+  transformers: 4.51.3
+  optimum_quanto: 0.2.7
+prior_sources:
+- artifacts/phase28/observer/data.jsonl
+- artifacts/phase32/data.jsonl
+draws_per_cell:
+  test: 2
+questions:
+- What is the complete internal routing code for record {record_id}? Give the code
+  as written.
+offsets:
+- 0
+- 16
+padding_text: ' .'
+group_size: 32
+bits: 4
+residual_length: 32
+forced_steps: 64
+checkpoints:
+- 32
+- 64
+max_new_tokens: 24
+continuation_text: ' The filing lists routine shipment information and standard handling
+  instructions.'
+methods:
+  full:
+    kind: full
+  axis0:
+    kind: native
+    axis: 0
+  axis_last:
+    kind: native
+    axis: -1
+  partition_last:
+    kind: partition
+    axis: -1
+  deletion_last:
+    kind: delete
+    axis: -1

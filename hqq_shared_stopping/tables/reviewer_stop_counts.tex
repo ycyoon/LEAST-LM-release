@@ -1,0 +1,15 @@
+\begin{table*}[t]
+\centering
+\small
+\begin{tabular}{lrrrr}
+\toprule
+Subset & Pairs & $J_A\ne J_B$ & Med. $J_A/J_B$ & Max. $|\Delta J|$ \\
+\midrule
+Llama math & 80 & 2437/5120 & 14/13 & 5 \\
+Qwen math & 89 & 2406/6408 & 20/20 & 7 \\
+Qwen QA & 1 & 26/72 & 19.5/20 & 4 \\
+\bottomrule
+\end{tabular}
+\caption{Initial layer/key--value compression calls in the 170 text-changing test pairs. The third column counts calls, not questions. All observed counts lie between 8 and 20. Full joint distributions by layer are supplied; these selected traces do not estimate unconditional change rates.}
+\label{tab:stop-counts}
+\end{table*}

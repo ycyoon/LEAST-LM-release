@@ -1,0 +1,6876 @@
+{
+  "target": {
+    "ids": [
+      1271,
+      11886,
+      420,
+      3575,
+      11,
+      584,
+      1205,
+      311,
+      1505,
+      704,
+      1268,
+      1317,
+      433,
+      5097,
+      14502,
+      329,
+      6672,
+      311,
+      636,
+      311,
+      279,
+      27803,
+      323,
+      1243,
+      8417,
+      1268,
+      1790,
+      6931,
+      1364,
+      3966,
+      311,
+      5387,
+      1109,
+      28640,
+      382,
+      5451,
+      11,
+      584,
+      1440,
+      430,
+      433,
+      5097,
+      28640,
+      220,
+      19,
+      4520,
+      311,
+      636,
+      311,
+      279,
+      27803,
+      13,
+      8876,
+      279,
+      6678,
+      505,
+      14502,
+      329,
+      6672,
+      596,
+      13455,
+      5097,
+      3116,
+      3115,
+      439,
+      1317,
+      439,
+      279,
+      6678,
+      505,
+      28640,
+      596,
+      9689,
+      11,
+      584,
+      649,
+      31370,
+      279,
+      892,
+      433,
+      5097,
+      28640,
+      555,
+      220,
+      19,
+      311,
+      1505,
+      279,
+      892,
+      433,
+      5097,
+      14502,
+      329,
+      6672,
+      382,
+      1489,
+      433,
+      5097,
+      14502,
+      329,
+      6672,
+      284,
+      220,
+      19,
+      353,
+      4212,
+      433,
+      5097,
+      28640,
+      198,
+      1489,
+      433,
+      5097,
+      14502,
+      329,
+      6672,
+      284,
+      220,
+      19,
+      353,
+      220,
+      19,
+      198,
+      1489,
+      433,
+      5097,
+      14502,
+      329,
+      6672,
+      284,
+      220,
+      845,
+      4520,
+      271,
+      12834,
+      14502,
+      329,
+      6672,
+      6944,
+      311,
+      17782,
+      220,
+      20,
+      4520,
+      1603,
+      28640,
+      11,
+      323,
+      433,
+      5097,
+      1077,
+      220,
+      845,
+      4520,
+      311,
+      636,
+      311,
+      279,
+      27803,
+      11,
+      584,
+      1205,
+      311,
+      1505,
+      704,
+      1268,
+      1790,
+      6931,
+      1364,
+      3966,
+      311,
+      5387,
+      1109,
+      28640,
+      382,
+      1489,
+      6811,
+      284,
+      4212,
+      433,
+      5097,
+      14502,
+      329,
+      6672,
+      489,
+      220,
+      20,
+      4520,
+      198,
+      1489,
+      6811,
+      284,
+      220,
+      845,
+      489,
+      220,
+      20,
+      198,
+      1489,
+      6811,
+      284,
+      220,
+      1691,
+      4520,
+      271,
+      11458,
+      11,
+      420,
+      374,
+      279,
+      892,
+      6811,
+      1990,
+      872,
+      19163,
+      3115,
+      11,
+      539,
+      279,
+      892,
+      6811,
+      1990,
+      872,
+      25959,
+      3115,
+      13,
+      8876,
+      14502,
+      329,
+      6672,
+      3966,
+      311,
+      17782,
+      220,
+      20,
+      4520,
+      1603,
+      28640,
+      11,
+      1364,
+      3966,
+      311,
+      5387,
+      220,
+      20,
+      4520,
+      1603,
+      28640,
+      13,
+      2057,
+      1505,
+      279,
+      892,
+      6811,
+      1990,
+      872,
+      25959,
+      3115,
+      11,
+      584,
+      1205,
+      311,
+      33356,
+      220,
+      20,
+      4520,
+      505,
+      279,
+      892,
+      6811,
+      382,
+      1489,
+      6811,
+      1990,
+      25959,
+      3115,
+      284,
+      4212,
+      6811,
+      482,
+      220,
+      20,
+      4520,
+      198,
+      1489,
+      6811,
+      1990,
+      25959,
+      3115,
+      284,
+      220,
+      1691,
+      482,
+      220,
+      20,
+      198,
+      1489,
+      6811,
+      1990,
+      25959,
+      3115,
+      284,
+      220,
+      845,
+      4520,
+      271,
+      55915,
+      11,
+      14502,
+      329,
+      6672,
+      1288,
+      5387,
+      220,
+      845,
+      4520,
+      6931,
+      1109,
+      28640,
+      311,
+      636,
+      311,
+      279,
+      27803,
+      1176,
+      382,
+      827,
+      220,
+      845,
+      128009
+    ],
+    "text": "To solve this problem, we need to find out how long it takes Bernadette to get to the theater and then determine how much earlier she needs to leave than Wayne.\n\nFirst, we know that it takes Wayne 4 minutes to get to the theater. Since the drive from Bernadette's apartment takes four times as long as the drive from Wayne's hotel, we can multiply the time it takes Wayne by 4 to find the time it takes Bernadette.\n\nTime it takes Bernadette = 4 * Time it takes Wayne\nTime it takes Bernadette = 4 * 4\nTime it takes Bernadette = 16 minutes\n\nSince Bernadette wants to arrive 5 minutes before Wayne, and it takes her 16 minutes to get to the theater, we need to find out how much earlier she needs to leave than Wayne.\n\nTime difference = Time it takes Bernadette + 5 minutes\nTime difference = 16 + 5\nTime difference = 21 minutes\n\nHowever, this is the time difference between their arrival times, not the time difference between their departure times. Since Bernadette needs to arrive 5 minutes before Wayne, she needs to leave 5 minutes before Wayne. To find the time difference between their departure times, we need to subtract 5 minutes from the time difference.\n\nTime difference between departure times = Time difference - 5 minutes\nTime difference between departure times = 21 - 5\nTime difference between departure times = 16 minutes\n\nTherefore, Bernadette should leave 16 minutes earlier than Wayne to get to the theater first.\n\n#### 16",
+    "finish_reason": "eos",
+    "generated_tokens": 330,
+    "cache_read_decisions": 329
+  },
+  "companion": {
+    "ids": [
+      1271,
+      1505,
+      704,
+      1268,
+      1790,
+      24765,
+      38202,
+      389,
+      3090,
+      369,
+      35189,
+      304,
+      264,
+      1060,
+      11,
+      584,
+      1205,
+      311,
+      11294,
+      279,
+      2860,
+      3392,
+      315,
+      3090,
+      1511,
+      304,
+      264,
+      1060,
+      11,
+      323,
+      1243,
+      31370,
+      433,
+      555,
+      279,
+      2853,
+      315,
+      264,
+      50680,
+      315,
+      3090,
+      382,
+      5451,
+      11,
+      1095,
+      596,
+      1505,
+      704,
+      1268,
+      1690,
+      21577,
+      315,
+      35189,
+      24765,
+      1587,
+      304,
+      264,
+      1060,
+      13,
+      8876,
+      568,
+      1587,
+      35189,
+      11157,
+      264,
+      2046,
+      11,
+      584,
+      31370,
+      279,
+      1396,
+      315,
+      5672,
+      304,
+      264,
+      1060,
+      320,
+      4103,
+      8,
+      555,
+      220,
+      17,
+      1473,
+      4103,
+      5672,
+      86000,
+      353,
+      220,
+      17,
+      21577,
+      14,
+      10476,
+      284,
+      220,
+      6849,
+      21577,
+      86000,
+      271,
+      7184,
+      11,
+      584,
+      1440,
+      430,
+      1855,
+      2865,
+      315,
+      35189,
+      5829,
+      220,
+      508,
+      51222,
+      315,
+      3090,
+      13,
+      2100,
+      11,
+      584,
+      31370,
+      279,
+      1396,
+      315,
+      21577,
+      555,
+      279,
+      3392,
+      315,
+      3090,
+      1511,
+      824,
+      2865,
+      1473,
+      6849,
+      21577,
+      86000,
+      353,
+      220,
+      508,
+      51222,
+      72996,
+      284,
+      220,
+      12171,
+      15,
+      51222,
+      86000,
+      271,
+      5971,
+      11,
+      584,
+      31370,
+      279,
+      2860,
+      3392,
+      315,
+      3090,
+      1511,
+      304,
+      264,
+      1060,
+      555,
+      279,
+      2853,
+      315,
+      264,
+      50680,
+      315,
+      3090,
+      1746,
+      15,
+      13,
+      868,
+      7887,
+      12171,
+      15,
+      51222,
+      86000,
+      353,
+      400,
+      15,
+      13,
+      868,
+      4951,
+      93514,
+      284,
+      400,
+      13384,
+      86000,
+      271,
+      55915,
+      11,
+      24765,
+      38202,
+      400,
+      13384,
+      389,
+      3090,
+      369,
+      35189,
+      304,
+      264,
+      1060,
+      382,
+      827,
+      220,
+      13384,
+      128009
+    ],
+    "text": "To find out how much Gary spends on water for laundry in a year, we need to calculate the total amount of water used in a year, and then multiply it by the cost of a gallon of water.\n\nFirst, let's find out how many loads of laundry Gary does in a year. Since he does laundry twice a week, we multiply the number of weeks in a year (52) by 2:\n\n52 weeks/year * 2 loads/week = 104 loads/year\n\nNow, we know that each load of laundry uses 20 gallons of water. So, we multiply the number of loads by the amount of water used per load:\n\n104 loads/year * 20 gallons/load = 2080 gallons/year\n\nNext, we multiply the total amount of water used in a year by the cost of a gallon of water ($0.15):\n\n2080 gallons/year * $0.15/gallon = $312/year\n\nTherefore, Gary spends $312 on water for laundry in a year.\n\n#### 312",
+    "finish_reason": "eos",
+    "generated_tokens": 206,
+    "cache_read_decisions": 205
+  },
+  "audit": {
+    "forward_lengths": [
+      165,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "first_target_logits_sha256": "e5992c502c3f10a7eb6f0c951d4c4960cc73a44ec4f711fe85b23808a98069af",
+    "prefill_inventory": {
+      "prefix": [
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.uint8",
+          "shape": [
+            2640,
+            64
+          ],
+          "bytes": 168960
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        },
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            5280,
+            1
+          ],
+          "bytes": 10560
+        }
+      ],
+      "residual": [
+        {
+          "device": "cuda:0",
+          "dtype": "torch.bfloat16",
+          "shape": [
+            0
+          ],
+          "bytes": 0
+        }
+      ],
+      "prefix_bytes": 12165120,
+      "residual_bytes": 0,
+      "total_bytes": 12165120
+    }
+  },
+  "final_inventory": {
+    "prefix": [
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.uint8",
+        "shape": [
+          6736,
+          64
+        ],
+        "bytes": 431104
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          13472,
+          1
+        ],
+        "bytes": 26944
+      }
+    ],
+    "residual": [
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      },
+      {
+        "device": "cuda:0",
+        "dtype": "torch.bfloat16",
+        "shape": [
+          2,
+          8,
+          73,
+          128
+        ],
+        "bytes": 299008
+      }
+    ],
+    "prefix_bytes": 31039488,
+    "residual_bytes": 19136512,
+    "total_bytes": 50176000
+  },
+  "quantization_events": [
+    [
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      }
+    ],
+    [
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      }
+    ],
+    [
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      }
+    ],
+    [
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      }
+    ],
+    [
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      }
+    ],
+    [
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      }
+    ],
+    [
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      }
+    ],
+    [
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      }
+    ],
+    [
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      }
+    ],
+    [
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      }
+    ],
+    [
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      }
+    ],
+    [
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      }
+    ],
+    [
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      }
+    ],
+    [
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      }
+    ],
+    [
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      }
+    ],
+    [
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      }
+    ],
+    [
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      }
+    ],
+    [
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      }
+    ],
+    [
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      }
+    ],
+    [
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      }
+    ],
+    [
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      }
+    ],
+    [
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      }
+    ],
+    [
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      }
+    ],
+    [
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      }
+    ],
+    [
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      }
+    ],
+    [
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      }
+    ],
+    [
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      }
+    ],
+    [
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      }
+    ],
+    [
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      }
+    ],
+    [
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      }
+    ],
+    [
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      }
+    ],
+    [
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          165,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          293,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      },
+      {
+        "shape": [
+          2,
+          8,
+          421,
+          128
+        ],
+        "axis": 1
+      }
+    ]
+  ],
+  "generation_steps": 330,
+  "elapsed_seconds": 14.846014451002702,
+  "weight_bytes": 16060522496,
+  "peak_allocated": 16151184896,
+  "peak_reserved": 16332619776,
+  "cache_fingerprints": [],
+  "optimizer_traces": []
+}

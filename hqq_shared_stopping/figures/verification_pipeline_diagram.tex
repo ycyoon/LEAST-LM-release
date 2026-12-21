@@ -1,0 +1,48 @@
+\begin{tikzpicture}[x=1cm,y=1cm,>=Latex,font=\small,
+ every node/.style={inner sep=2pt},
+ flow/.style={->,line width=.65pt,draw=black!60},
+ laneA/.style={draw=blue!55!black,fill=blue!5,rounded corners=2pt,
+   minimum height=.56cm,align=center},
+ laneB/.style={draw=orange!70!black,fill=orange!8,rounded corners=2pt,
+   minimum height=.56cm,align=center},
+ title/.style={font=\small\bfseries,align=center},
+ note/.style={font=\small,align=center,text=black!80}]
+\node[title] at (1.6,2.10) {1\quad Match the target};
+\node[title] at (5.55,2.10) {2\quad Record native runs};
+\node[title] at (9.65,2.10) {3\quad Apply other counts};
+\node[title] at (13.75,2.10) {4\quad Test full transfer};
+
+\node[laneA,text width=2.80cm] (inputA) at (1.6,1.50)
+ {Run A: $(\mathbf q,a)$};
+\node[laneB,text width=2.80cm] (inputB) at (1.6,.70)
+ {Run B: $(\mathbf q,b)$};
+\node[laneA,text width=3.05cm] (nativeA) at (5.55,1.50)
+ {$\mathbf J_A$, cache A, answer A};
+\node[laneB,text width=3.05cm] (nativeB) at (5.55,.70)
+ {$\mathbf J_B$, cache B, answer B};
+\node[laneA,text width=2.90cm] (replayA) at (9.65,1.50)
+ {Run A using $\mathbf J_B$};
+\node[laneB,text width=2.90cm] (replayB) at (9.65,.70)
+ {Run B using $\mathbf J_A$};
+\node[laneA,text width=3.10cm] (checkA) at (13.75,1.50)
+ {Compare with native B};
+\node[laneB,text width=3.10cm] (checkB) at (13.75,.70)
+ {Compare with native A};
+
+\draw[flow] (inputA) -- (nativeA);
+\draw[flow] (inputB) -- (nativeB);
+\draw[flow,draw=blue!65!black] (nativeA.east) -- (replayB.west);
+\draw[flow,draw=orange!80!black,preaction={draw=white,line width=2.7pt}]
+ (nativeB.east) -- (replayA.west);
+\draw[flow] (replayA) -- (checkA);
+\draw[flow] (replayB) -- (checkB);
+
+\node[note,text width=3.10cm] at (1.6,.03)
+ {Same initial state\\and numerical layout};
+\node[note,text width=3.20cm] at (5.55,.03)
+ {All native\\text-changing pairs};
+\node[note,text width=3.20cm] at (9.65,.03)
+ {Same prompt\\and update arithmetic};
+\node[note,text width=3.30cm] at (13.75,.03)
+ {Cache hashes\\and full output tokens};
+\end{tikzpicture}

@@ -1,0 +1,91 @@
+{
+  "passed": true,
+  "scope": "Saved-record audit and method disclosure; no new inference, timing, or significance test.",
+  "planned_cases": 400,
+  "completed_exact_cases": 400,
+  "prospective_pairs": 384,
+  "prospective_counts": {
+    "llama8b/gsm8k": 128,
+    "llama8b/hotpotqa": 64,
+    "qwen8b/gsm8k": 128,
+    "qwen8b/hotpotqa": 64
+  },
+  "fresh_scored_conditions": {
+    "quanto4_B": 384,
+    "fixed20_A": 384,
+    "fixed20_B": 384,
+    "trace_B": 170,
+    "native4_A": 384,
+    "none4_A": 384,
+    "full_A": 384,
+    "scheduled4_B": 384,
+    "quanto4_A": 384,
+    "cross_A": 170,
+    "cross_B": 170,
+    "native4_B": 384,
+    "trace_A": 170,
+    "none4_B": 384,
+    "fixed4_steps_A": 384,
+    "own_B": 170,
+    "restored_A": 170,
+    "fixed4_steps_B": 384,
+    "own_A": 170,
+    "scheduled4_A": 384,
+    "full_B": 384,
+    "restored_B": 170
+  },
+  "target_and_companion_replacements": 0,
+  "planned_sample_exclusions": 0,
+  "practical_contrasts": 40,
+  "implementation_calls": 864,
+  "measured_calls": 576,
+  "implementation_ratios_to_basic_fixed4": {
+    "full": {
+      "natural": 0.7667421034550955,
+      "replay": 0.7708402960745612
+    },
+    "uniform4": {
+      "natural": 1.0,
+      "replay": 1.0
+    },
+    "matched4": {
+      "natural": 0.8233250314848122,
+      "replay": 0.823160884500018
+    },
+    "torch_read4": {
+      "natural": 0.8241871823390282,
+      "replay": 0.8245732638435445
+    },
+    "compiled_read4": {
+      "natural": 0.7975939305839623,
+      "replay": 0.7951352246543613
+    },
+    "fused_read4": {
+      "natural": 0.7795018843476066,
+      "replay": 0.7799324654538947
+    }
+  },
+  "exports": {
+    "record_summaries/practical_contrasts.json": "f6586b4f8086d0b73b0bea81038e72d5dd5c0e993daa8f88c6574cb11a7afccd",
+    "record_summaries/prospective_coverage.csv": "de36c274b2cbc556ffcb3dcd346ed1c54043db8b2f0a95bd7509c47181808ab4",
+    "record_summaries/implementation_calls.csv": "a7f37a0605662826c819bb997cd909153ab77b5d2688a7b3553b0969704cfed8",
+    "record_summaries/implementation_plans.csv": "25dfe3bc10b266f169eee467b3e36cc5a27a0cda1823df4832947b42c00e80ca"
+  },
+  "implementation_table_sha256": "c6235f897cde75b9decd7e947affce9362203850d06c48f3d35b084c39d4af77",
+  "source_hashes": {
+    "provenance/integrity_strengthening_2026-09-17/COLLECTION_FREEZE.json": "f7f4c8dc5b4bc6cc82b096c6fd7f266057245d098ab71d8877843ccb8b04709e",
+    "provenance/integrity_strengthening_2026-09-17/JOBS.json": "676a67dea026f2c62ce3109c458065ec3d3b920ddff05485ba4103d8e90eb9fc",
+    "provenance/integrity_strengthening_2026-09-17/FRESH_INPUTS.jsonl": "1614e81f9942002141c430535f1f7c8826a657459b1d8ff315aefdc5d55a8ca5",
+    "artifacts/integrity_strengthening_2026-09-17/analysis_complete/COMPLETE.json": "f5b90b521b055e81a501e12d3cd675881359443b6977022f886575b9a896692e",
+    "artifacts/integrity_strengthening_2026-09-17/analysis_complete/SCORED_ANSWERS.jsonl": "cf344c5bcd4062b312ed84cb5e40c4f91b48de2761c3fe6f861c772f878edd1b",
+    "artifacts/hqq_practical_fresh_scoring_v3_2026-09-19/analysis/SUMMARY.json": "1de589f958679806163100e5d20b856fa6bf8d7189790e61a3fa2518f4aeea28",
+    "configs/hqq_decode_practical_timing_v4_2026-09-20.json": "f367f45ca1c3fe49f6cba210a50e5e5502cc0caecc6257904e9d041b9fc5ccf0",
+    "provenance/hqq_decode_practical_timing_2026-09-20/generation_v4/PLAN.json": "800ff5ddb604c7536e46fb114a78a71d246748479c278794ecd0c84587a1476f",
+    "artifacts/hqq_decode_practical_timing_v4_2026-09-20/analysis/SUMMARY.json": "360ea3705f9528e04f357dcef6ff8283c45e5f9659cf454026bd0e70a398d984",
+    "artifacts/hqq_decode_practical_timing_v4_2026-09-20/llama8b/CALLS.jsonl": "b7b4cfae2a09fa44aa3eb4c39deced662beebe5ce5501dd4b3a9fbbd54e8ded4",
+    "artifacts/hqq_decode_practical_timing_v4_2026-09-20/llama8b/COMPLETE.json": "aded6768025d08e103221691a546dd6279f3af2913d808a12ff6dbb64fab6fa4",
+    "artifacts/hqq_decode_practical_timing_v4_2026-09-20/qwen8b/CALLS.jsonl": "405eda62c450df67323197ce1bed393b6abcde3315791ac162ef02ae35c2b964",
+    "artifacts/hqq_decode_practical_timing_v4_2026-09-20/qwen8b/COMPLETE.json": "3c4c709881b3144d704d4a50d4dad2fdbf5c069789ab1a7b77b25df4c1f4cb7f"
+  },
+  "complete_audit_sha256": "4afe4542ecea2e32041e3742b3c5324a8b0fd3f28ade8460c5e195db021960d8"
+}

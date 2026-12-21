@@ -1,0 +1,32 @@
+\begin{table*}[htbp]
+\centering
+\small
+\begin{tabular}{lrrr}
+\toprule
+Metric & Llama & Qwen & Mistral \\
+\midrule
+Changed Q/K/V matrices & 55/96 & 77/108 & 64/96 \\
+Exact bidirectional matrix interventions & 96 & 108 & 96 \\
+Exact fixed-budget layer checks & 160 & 180 & 160 \\
+\midrule
+Math correct to wrong & 4 & 2 & 2 \\
+Math wrong to correct & 3 & 1 & 5 \\
+Math different wrong numbers & 5 & 1 & 12 \\
+Math same wrong number & 22 & 13 & 8 \\
+Math pairs with an unresolved side & 20 & 15 & 200 \\
+Math same correct number & 202 & 224 & 29 \\
+\midrule
+Math text change (\%) & 63.28 [57.42, 69.14] & 71.88 [66.79, 76.95] & 81.25 [76.56, 85.55] \\
+Math token-sequence change (\%) & 63.28 [57.42, 69.14] & 71.88 [66.79, 76.95] & 81.25 [76.56, 85.55] \\
+Math official-pass change (\%) & 5.08 [2.73, 7.42] & 8.98 [5.47, 12.89] & 6.64 [3.52, 10.16] \\
+Math confirmed correctness change (\%) & 2.73 [1.17, 4.69] & 1.17 [0.00, 2.73] & 2.73 [1.17, 4.69] \\
+Math unresolved pair (\%) & 7.81 [4.69, 10.94] & 5.86 [3.52, 8.59] & 78.12 [73.05, 83.20] \\
+QA text change (\%) & 5.47 [1.56, 10.94] & 4.69 [1.56, 8.59] & 10.94 [6.25, 16.41] \\
+QA token-sequence change (\%) & 5.47 [1.56, 10.94] & 4.69 [1.56, 8.59] & 10.94 [6.25, 16.41] \\
+QA exact-match change (\%) & 0.00 [0.00, 0.00] & 2.34 [0.00, 5.47] & 2.34 [0.00, 4.69] \\
+QA F1 change (\%) & 0.00 [0.00, 0.00] & 3.91 [0.78, 7.03] & 8.59 [3.91, 13.28] \\
+\bottomrule
+\end{tabular}
+\caption{Three-model weight-compression controls, numerical transitions and descriptive 95\% intervals. Direction is separate to joint compression. Counts use all 256 math pairs per model. Intervals resample whole four-question batches separately by model and task. Unresolved correctness remains unknown; a zero-event interval of [0,0] is not a population upper bound. Matrix checks compare recorded compression interventions.}
+\label{tab:weight-fresh-details}
+\end{table*}

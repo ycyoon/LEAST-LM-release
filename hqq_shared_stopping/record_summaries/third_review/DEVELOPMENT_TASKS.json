@@ -1,0 +1,227 @@
+[
+  {
+    "method": "fixed20_steps",
+    "seeded_shuffle": {
+      "long": 99,
+      "short": 6,
+      "math": [
+        {
+          "numeric_resolved": 60,
+          "numeric_correctness_changed": 1,
+          "official_changed": 4
+        }
+      ]
+    },
+    "length_sorted": {
+      "long": 102,
+      "short": 14,
+      "math": [
+        {
+          "numeric_resolved": 60,
+          "numeric_correctness_changed": 1,
+          "official_changed": 8
+        }
+      ]
+    }
+  },
+  {
+    "method": "fixed2_steps",
+    "seeded_shuffle": {
+      "long": 92,
+      "short": 5,
+      "math": [
+        {
+          "numeric_resolved": 60,
+          "numeric_correctness_changed": 1,
+          "official_changed": 5
+        }
+      ]
+    },
+    "length_sorted": {
+      "long": 93,
+      "short": 10,
+      "math": [
+        {
+          "numeric_resolved": 60,
+          "numeric_correctness_changed": 4,
+          "official_changed": 8
+        }
+      ]
+    }
+  },
+  {
+    "method": "fixed4_steps",
+    "seeded_shuffle": {
+      "long": 94,
+      "short": 7,
+      "math": [
+        {
+          "numeric_resolved": 60,
+          "numeric_correctness_changed": 1,
+          "official_changed": 7
+        }
+      ]
+    },
+    "length_sorted": {
+      "long": 98,
+      "short": 11,
+      "math": [
+        {
+          "numeric_resolved": 63,
+          "numeric_correctness_changed": 2,
+          "official_changed": 10
+        }
+      ]
+    }
+  },
+  {
+    "method": "fixed8_steps",
+    "seeded_shuffle": {
+      "long": 102,
+      "short": 4,
+      "math": [
+        {
+          "numeric_resolved": 61,
+          "numeric_correctness_changed": 2,
+          "official_changed": 8
+        }
+      ]
+    },
+    "length_sorted": {
+      "long": 106,
+      "short": 11,
+      "math": [
+        {
+          "numeric_resolved": 62,
+          "numeric_correctness_changed": 2,
+          "official_changed": 5
+        }
+      ]
+    }
+  },
+  {
+    "method": "full",
+    "seeded_shuffle": {
+      "long": 74,
+      "short": 1,
+      "math": [
+        {
+          "numeric_resolved": 61,
+          "numeric_correctness_changed": 2,
+          "official_changed": 2
+        }
+      ]
+    },
+    "length_sorted": {
+      "long": 82,
+      "short": 3,
+      "math": [
+        {
+          "numeric_resolved": 62,
+          "numeric_correctness_changed": 2,
+          "official_changed": 6
+        }
+      ]
+    }
+  },
+  {
+    "method": "native4",
+    "seeded_shuffle": {
+      "long": 115,
+      "short": 5,
+      "math": [
+        {
+          "numeric_resolved": 61,
+          "numeric_correctness_changed": 3,
+          "official_changed": 8
+        }
+      ]
+    },
+    "length_sorted": {
+      "long": 111,
+      "short": 11,
+      "math": [
+        {
+          "numeric_resolved": 62,
+          "numeric_correctness_changed": 3,
+          "official_changed": 3
+        }
+      ]
+    }
+  },
+  {
+    "method": "none4",
+    "seeded_shuffle": {
+      "long": 97,
+      "short": 6,
+      "math": [
+        {
+          "numeric_resolved": 60,
+          "numeric_correctness_changed": 1,
+          "official_changed": 7
+        }
+      ]
+    },
+    "length_sorted": {
+      "long": 93,
+      "short": 8,
+      "math": [
+        {
+          "numeric_resolved": 59,
+          "numeric_correctness_changed": 1,
+          "official_changed": 8
+        }
+      ]
+    }
+  },
+  {
+    "method": "quanto4",
+    "seeded_shuffle": {
+      "long": 94,
+      "short": 5,
+      "math": [
+        {
+          "numeric_resolved": 60,
+          "numeric_correctness_changed": 3,
+          "official_changed": 7
+        }
+      ]
+    },
+    "length_sorted": {
+      "long": 98,
+      "short": 12,
+      "math": [
+        {
+          "numeric_resolved": 61,
+          "numeric_correctness_changed": 3,
+          "official_changed": 5
+        }
+      ]
+    }
+  },
+  {
+    "method": "request_stop4",
+    "seeded_shuffle": {
+      "long": 98,
+      "short": 5,
+      "math": [
+        {
+          "numeric_resolved": 60,
+          "numeric_correctness_changed": 2,
+          "official_changed": 5
+        }
+      ]
+    },
+    "length_sorted": {
+      "long": 103,
+      "short": 13,
+      "math": [
+        {
+          "numeric_resolved": 62,
+          "numeric_correctness_changed": 1,
+          "official_changed": 4
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "script_sha256": "245f7ace7a44e5bff0df755e110903029452ccf7145a3b4a480808b44f0ee6c0",
+  "config_sha256": "7e9e3dc26ecc612bf8a187f7f771b0e853cf2dafbcbdf8030db7484b589cbed3",
+  "inputs_sha256": "b3b580602fca5273817db24a492d013a3a04cab7c8b6f23c2e3027f663efe5da",
+  "argv": [
+    "reproduction/evaluate_policies.py",
+    "--config",
+    "reproduction/policy_evaluation.json",
+    "--job",
+    "llama8b_gsm8k",
+    "--gpu",
+    "0",
+    "--output",
+    "llama8b_gsm8k_causal",
+    "--causal-only"
+  ],
+  "note": "Machine-specific absolute paths in argv were replaced by repository-relative paths for anonymity; hashes are unchanged."
+}

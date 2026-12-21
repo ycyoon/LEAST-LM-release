@@ -1,0 +1,66 @@
+{
+  "passed": true,
+  "config_sha256": "4cfb6184c1b4b1701b5c22fd919c316bcfe2ffaf757340aa8a4ea8622bc1050b",
+  "renderer_sha256": "3c07939b30e1c9a5bde32b2e71e495b146cc00811c2db3ea156a451bfd427ad4",
+  "source_hashes": {
+    "artifacts/hqq_weight_partition_2026-09-20/model_analysis_v3/SUMMARY.json": "445a25c47f2738598dba5ff007fb59dcd30be2c1417f758828080d6360703691",
+    "provenance/hqq_weight_partition_2026-09-20/FINAL_MANIFEST.json": "50c506db3b6e03c9f7ca609b38baed63c0ab9c9f488bab68ffdb2b00ea76bb20",
+    "artifacts/hqq_weight_partition_2026-09-20/model_pilot/llama8b/CALLS.jsonl": "18ec9478a388bd723255fa6779dd1c3e6a2967506d872ee62d2e1c2d5112160c",
+    "artifacts/hqq_weight_partition_2026-09-20/model_pilot/llama8b/native_separate_WEIGHTS.json": "bd266b89580010111290b69548271c84b44d6ae598823fccfa268928d0d660ef",
+    "artifacts/hqq_weight_partition_2026-09-20/model_pilot/llama8b/native_fused_WEIGHTS.json": "a250c72f475ec47b335ae54966359437dcd719999f8b28f89d056d4d48b23492",
+    "artifacts/hqq_weight_partition_2026-09-20/model_pilot/llama8b/fixed0_WEIGHTS.json": "a08e773842f6725721dcace64ee98e27320010d7216fbf81a1ad1769cb501807",
+    "artifacts/hqq_weight_partition_2026-09-20/model_pilot/llama8b/fixed2_WEIGHTS.json": "02694714498d9c64073d1e4fa0aa198538c5291b1fc0528e9ced9827856bf2d5",
+    "artifacts/hqq_weight_partition_2026-09-20/model_pilot/llama8b/fixed4_WEIGHTS.json": "868b1299435c876e241c7fb383fcee7743763065fb24d4de74fd3dfdb7e2094c",
+    "artifacts/hqq_weight_partition_2026-09-20/model_pilot/llama8b/fixed8_WEIGHTS.json": "bee170db42b0a1a4a49f1a578e4be361af177ec60c83a4ba5ab59be81c383c40",
+    "artifacts/hqq_weight_partition_2026-09-20/model_pilot/llama8b/fixed20_WEIGHTS.json": "9f680181e24db2e0431672416f701eb89138259b63366dc616bfc7523ac6ea3e",
+    "artifacts/hqq_weight_partition_2026-09-20/model_pilot/qwen8b/CALLS.jsonl": "647289f39b503996a1fd27448d0d063ce4ed69d9848df1688055ced4df242f44",
+    "artifacts/hqq_weight_partition_2026-09-20/model_pilot/qwen8b/native_separate_WEIGHTS.json": "7a22aee33b052ba758054a0e3c20a7191b3d6a95da677840e0f0b817b1958d27",
+    "artifacts/hqq_weight_partition_2026-09-20/model_pilot/qwen8b/native_fused_WEIGHTS.json": "d9b7ee13b23ea01cef97de09967861f5c0d60663a65d0b7e5ce497740cfefc75",
+    "artifacts/hqq_weight_partition_2026-09-20/model_pilot/qwen8b/fixed0_WEIGHTS.json": "f2d040a59e2b3332a612893fcb6526dd72d32a8729755150424e1f561542a990",
+    "artifacts/hqq_weight_partition_2026-09-20/model_pilot/qwen8b/fixed2_WEIGHTS.json": "aa065d2e7a914c67b2e3af177d99cb7b14099a1be98f7c13d832714f5a877e62",
+    "artifacts/hqq_weight_partition_2026-09-20/model_pilot/qwen8b/fixed4_WEIGHTS.json": "b9e5a0f2a247ee383ed292aae1ba3d50f02950f5affcdd18cf9ae51019058d70",
+    "artifacts/hqq_weight_partition_2026-09-20/model_pilot/qwen8b/fixed8_WEIGHTS.json": "5d24b2b35240bf1c909dbcf9cd442ee94f692ed3dfb616f491ef0ccf7abe8776",
+    "artifacts/hqq_weight_partition_2026-09-20/model_pilot/qwen8b/fixed20_WEIGHTS.json": "fbf461246c466000ead68a4cb97736f0cc16ee2015a8c47c4787fb7428b5477d"
+  },
+  "results": [
+    {
+      "model": "llama8b",
+      "label": "Llama",
+      "weights_changed": 55,
+      "weights_total": 96,
+      "matrix_interventions": 96,
+      "fixed_layer_checks": 160,
+      "gsm8k": {
+        "pairs": 24,
+        "text_changes": 13,
+        "resolved_pairs": 23,
+        "correctness_changes": 1
+      },
+      "hotpotqa": {
+        "pairs": 24,
+        "text_changes": 0
+      }
+    },
+    {
+      "model": "qwen8b",
+      "label": "Qwen",
+      "weights_changed": 77,
+      "weights_total": 108,
+      "matrix_interventions": 108,
+      "fixed_layer_checks": 180,
+      "gsm8k": {
+        "pairs": 24,
+        "text_changes": 18,
+        "resolved_pairs": 23,
+        "correctness_changes": 0
+      },
+      "hotpotqa": {
+        "pairs": 24,
+        "text_changes": 0
+      }
+    }
+  ],
+  "table": "paper/short_2026-09-20/tables/weight_consistency.tex",
+  "table_sha256": "599cfc510217f92d3787a94bd2337119417e7998e3c1d5aa9076a0e52497074f",
+  "scope": "Reconstruction of completed weight-pilot records; no new inference, scoring, or experiment. Matrix intervention and fixed-budget checks are audited recorded worker results."
+}

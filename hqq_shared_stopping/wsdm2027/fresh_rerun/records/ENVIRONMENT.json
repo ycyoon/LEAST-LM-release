@@ -1,0 +1,27 @@
+{
+  "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:09:02) [GCC 11.2.0]",
+  "torch": "2.11.0+cu130",
+  "transformers": "5.17.0",
+  "cuda": "13.0",
+  "packages": {
+    "hqq": "0.2.8.post1",
+    "optimum-quanto": "0.2.7",
+    "tokenizers": "0.23.3",
+    "numpy": "2.1.3",
+    "huggingface-hub": "1.13.0",
+    "safetensors": "0.8.0",
+    "accelerate": "1.13.0"
+  },
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "uuid": "0",
+  "free_bytes": 71589298176,
+  "total_bytes": 101971460096,
+  "optimizer_file": "vendor/hqq/core/optimize.py",
+  "optimizer_sha256": "c3cadc3332d0c0ae172f347cb244ccc126ebae861160ad0dcab8e76dd4915a64",
+  "occupancy": {
+    "monotonic": 1921405.630550982,
+    "returncode": 0,
+    "output": "GPU-b48f7e2a-7484-b95d-8936-70f4786220ed, 1310549, 710\nGPU-b48f7e2a-7484-b95d-8936-70f4786220ed, 2778216, 26016\nGPU-b48f7e2a-7484-b95d-8936-70f4786220ed, 2911383, 834\nGPU-b48f7e2a-7484-b95d-8936-70f4786220ed, 2911391, 834\nGPU-b48f7e2a-7484-b95d-8936-70f4786220ed, 2913721, 550\nGPU-1c351779-854a-69e2-27ef-b292e6fe8f9a, 2778217, 24496\nGPU-1c351779-854a-69e2-27ef-b292e6fe8f9a, 2911393, 834\nGPU-1c351779-854a-69e2-27ef-b292e6fe8f9a, 2911385, 834\nGPU-1c351779-854a-69e2-27ef-b292e6fe8f9a, 2913722, 550\nGPU-d93b541e-6478-60fe-9819-dac6576c7292, 2778218, 24256\nGPU-d93b541e-6478-60fe-9819-dac6576c7292, 2911387, 834\nGPU-d93b541e-6478-60fe-9819-dac6576c7292, 2911392, 834\nGPU-d93b541e-6478-60fe-9819-dac6576c7292, 2913724, 14\nGPU-17f0f42b-7cc1-a67c-ce18-2926be0c0ec8, 2778219, 24256\nGPU-17f0f42b-7cc1-a67c-ce18-2926be0c0ec8, 2911394, 834\nGPU-17f0f42b-7cc1-a67c-ce18-2926be0c0ec8, 2911389, 834\nGPU-17f0f42b-7cc1-a67c-ce18-2926be0c0ec8, 2911857, 692\nGPU-17f0f42b-7cc1-a67c-ce18-2926be0c0ec8, 2913723, 550\n",
+    "error": ""
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Other Requests in the Batch Can Change an LLM's Answer: Shared Early Stopping in KV Cache Quantization",
+  "venue": "WSDM 2027 Short Papers",
+  "revision": "2026-12-21-public",
+  "source_manifest_sha256": "01f9a7507166efe95b10709c2f2a4aa04a2c0c8d85aa1c5e718ea588e775a8fc",
+  "original_core_and_weight_records_preserved": true,
+  "packing": "Run restore_records.py to reassemble the split archives.",
+  "earlier_manuscript": {
+    "title": "Shared Stopping Decisions Change Answers in HQQ Cache Quantization",
+    "revision": "2026-10-03-fifth-review",
+    "source_archive_sha256": "777f722dde2cfe66ebc40ec0198d32c05dbdd25d2ac025e579a91004aa10c943",
+    "source_manifest_sha256": "9a1a94ea71daaa91fa3c90ae65c76bbf9497bf49a4dad4f3a7f0ff36dab8e822",
+    "pdf_sha256": "baa36b2545022112a0faf23fe57ea7df6790c70e9d9fa524578744f7b7c69088"
+  }
+}

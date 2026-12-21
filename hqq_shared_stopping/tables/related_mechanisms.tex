@@ -1,0 +1,17 @@
+\begin{table*}[t]
+\centering
+\small
+\begin{tabular}{@{}p{.27\textwidth}p{.33\textwidth}p{.34\textwidth}@{}}
+\toprule
+Study or system & Dependency or objective & Relation to this study \\
+\midrule
+Quantamination \citep{foerster2026quantamination} & Shared activation statistics across requests & Data-recovery attacks; our fitted groups stay local \\
+Block-quantized attention \citep{mishra2026leaky} & Shared scales across token positions & Future-token leakage, not companion replacement \\
+vLLM batch invariance \citep{vllm2026batch} & Consistent numerical execution across batches & We match layout to isolate compression control \\
+torchode \citep{lienen2022torchode} & Independent adaptive progress of equations & Precedent for local control, not language generation \\
+This study & Shared termination of local HQQ updates & Count intervention transfers cache and full answers \\
+\bottomrule
+\end{tabular}
+\caption{Related mechanisms and their scope. This conceptual comparison reports each source's setting; it is not a common-benchmark performance comparison.}
+\label{tab:related-mechanisms}
+\end{table*}

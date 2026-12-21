@@ -1,0 +1,42 @@
+{
+  "scope": "Verbatim prompt templates and scoring revision metadata; excludes local dataset paths and execution configuration.",
+  "repository_source": "configs/general_integrity_data_2026-09-15.yaml",
+  "source_sha256": "6f57eef5ba97041f111f34e86666e6d405aca8983fe90be2d0a89a87a9cc2311",
+  "prompt_templates": {
+    "qa": "Answer the question using the documents below. Give only the shortest answer, without explanation.\n\nDocuments:\n{context}\n\nQuestion: {question}\nAnswer:",
+    "gsm8k": "Solve the following math problem. Explain your reasoning, then put the final numerical answer after \"####\".\n\n{question}",
+    "document": "[{index}] {title}\n{text}"
+  },
+  "scoring": {
+    "wrapper": "scripts/general_integrity_score_20260915.py",
+    "ifeval_seed": 609153,
+    "gsm8k_answer_regex": "#### (\\-?[0-9\\.\\,]+)",
+    "gsm8k_invalid_answer": "[invalid]"
+  },
+  "official_sources": {
+    "ifeval": {
+      "repository": "google-research/google-research",
+      "revision": "08a8d6736475776f42ffac23b2c13111a28e5795"
+    },
+    "gsm8k": {
+      "repository": "openai/grade-school-math",
+      "revision": "3101c7d5072418e28b9008a6636bde82a006892c"
+    },
+    "musique": {
+      "repository": "StonyBrookNLP/musique",
+      "revision": "922ac98f19a201998dbdae6d7f2887a5258dbdeb"
+    },
+    "hotpotqa": {
+      "repository": "hotpotqa/hotpot",
+      "revision": "3635853403a8735609ee997664e1528f4480762a"
+    },
+    "squad": {
+      "repository": "rajpurkar/SQuAD-explorer",
+      "revision": "eee5fdbf62f8613a7812b03419e6b29617b74fd1"
+    },
+    "triviaqa": {
+      "repository": "mandarjoshi90/triviaqa",
+      "revision": "ca43b5820b107f3970cf4b7d67f7db7a98117b79"
+    }
+  }
+}

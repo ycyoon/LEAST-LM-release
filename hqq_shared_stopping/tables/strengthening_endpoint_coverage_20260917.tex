@@ -1,0 +1,26 @@
+\begin{table*}[tp]
+\centering
+\small
+\begin{tabular}{llrrrr}
+\toprule
+Model & Method & Answers & Capped & Strict invalid & Unresolved \\
+\midrule
+Llama & BF16 & 256 & 4 & 32 & 4 \\
+Llama & Native & 256 & 6 & 40 & 8 \\
+Llama & Unoptimized & 256 & 8 & 40 & 10 \\
+Llama & Fixed 4 & 256 & 10 & 38 & 10 \\
+Llama & Fixed 20 & 256 & 10 & 42 & 10 \\
+Llama & Request-local & 256 & 12 & 44 & 12 \\
+Llama & Quanto & 256 & 10 & 38 & 10 \\
+Qwen & BF16 & 256 & 8 & 80 & 14 \\
+Qwen & Native & 256 & 7 & 72 & 6 \\
+Qwen & Unoptimized & 256 & 10 & 84 & 10 \\
+Qwen & Fixed 4 & 256 & 8 & 80 & 8 \\
+Qwen & Fixed 20 & 256 & 8 & 76 & 6 \\
+Qwen & Request-local & 256 & 6 & 68 & 6 \\
+Qwen & Quanto & 256 & 6 & 80 & 8 \\
+\bottomrule
+\end{tabular}
+\caption{Test-set arithmetic endpoint coverage for every method. Each model/method has 128 targets with two companion conditions, giving 256 responses. Capped counts length-limit termination; Strict invalid counts failures of the frozen official numerical parser; Unresolved counts missing or conflicting assertions under the separate frozen final-number endpoint. These columns overlap and are not a partition. The final-number accuracy bounds retain every response.}
+\label{tab:prospective-endpoint-coverage}
+\end{table*}

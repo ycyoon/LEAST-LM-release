@@ -1,0 +1,25 @@
+{
+  "data_sha256": "df9ac0f11e223faebee8dce0443971eff476234a7e1339490a3306b748435de1",
+  "config_sha256": "324a501da60fb1c0ccdfb15d88c6bc9fd6848bdaff58b5f4b2001dcf387ea818",
+  "builder_sha256": "31fada7fe4f43411f11fccd15c203cb9e936d26b8bf141b363cc7a1cd19238b5",
+  "prior_source_sha256": "366c2bda41a257ca636685974691e1bc3c1fadc1d43ff284e4b399dabd17dabc",
+  "split_counts": {
+    "calibration": 96,
+    "test": 192
+  },
+  "record_id_and_complete_secret_overlap": 0,
+  "models": {
+    "qwen": {
+      "unique_permitted_queries": 864,
+      "min_tokens": 268,
+      "max_tokens": 425,
+      "queries_without_mixed_complete_key_group": 0
+    },
+    "llama3b": {
+      "unique_permitted_queries": 864,
+      "min_tokens": 259,
+      "max_tokens": 419,
+      "queries_without_mixed_complete_key_group": 0
+    }
+  }
+}

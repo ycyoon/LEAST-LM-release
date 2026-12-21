@@ -1,0 +1,1922 @@
+[
+  {
+    "id": "llama8b-gsm8k-source_order-000",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-source_order-0000",
+      "llama8b-gsm8k-source_order-0004",
+      "llama8b-gsm8k-source_order-0008",
+      "llama8b-gsm8k-source_order-0012"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-source_order-004",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-source_order-0016",
+      "llama8b-gsm8k-source_order-0020",
+      "llama8b-gsm8k-source_order-0024",
+      "llama8b-gsm8k-source_order-0028"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-source_order-008",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-source_order-0032",
+      "llama8b-gsm8k-source_order-0036",
+      "llama8b-gsm8k-source_order-0040",
+      "llama8b-gsm8k-source_order-0044"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-source_order-012",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-source_order-0048",
+      "llama8b-gsm8k-source_order-0052",
+      "llama8b-gsm8k-source_order-0056",
+      "llama8b-gsm8k-source_order-0060"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-source_order-016",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-source_order-0064",
+      "llama8b-gsm8k-source_order-0068",
+      "llama8b-gsm8k-source_order-0072",
+      "llama8b-gsm8k-source_order-0076"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-source_order-020",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-source_order-0080",
+      "llama8b-gsm8k-source_order-0084",
+      "llama8b-gsm8k-source_order-0088",
+      "llama8b-gsm8k-source_order-0092"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-source_order-024",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-source_order-0096",
+      "llama8b-gsm8k-source_order-0100",
+      "llama8b-gsm8k-source_order-0104",
+      "llama8b-gsm8k-source_order-0108"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-source_order-028",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-source_order-0112",
+      "llama8b-gsm8k-source_order-0116",
+      "llama8b-gsm8k-source_order-0120",
+      "llama8b-gsm8k-source_order-0124"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-length_sorted-000",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-length_sorted-0000",
+      "llama8b-gsm8k-length_sorted-0004",
+      "llama8b-gsm8k-length_sorted-0008",
+      "llama8b-gsm8k-length_sorted-0012"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-length_sorted-004",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-length_sorted-0016",
+      "llama8b-gsm8k-length_sorted-0020",
+      "llama8b-gsm8k-length_sorted-0024",
+      "llama8b-gsm8k-length_sorted-0028"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-length_sorted-008",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-length_sorted-0032",
+      "llama8b-gsm8k-length_sorted-0036",
+      "llama8b-gsm8k-length_sorted-0040",
+      "llama8b-gsm8k-length_sorted-0044"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-length_sorted-012",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-length_sorted-0048",
+      "llama8b-gsm8k-length_sorted-0052",
+      "llama8b-gsm8k-length_sorted-0056",
+      "llama8b-gsm8k-length_sorted-0060"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-length_sorted-016",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-length_sorted-0064",
+      "llama8b-gsm8k-length_sorted-0068",
+      "llama8b-gsm8k-length_sorted-0072",
+      "llama8b-gsm8k-length_sorted-0076"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-length_sorted-020",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-length_sorted-0080",
+      "llama8b-gsm8k-length_sorted-0084",
+      "llama8b-gsm8k-length_sorted-0088",
+      "llama8b-gsm8k-length_sorted-0092"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-length_sorted-024",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-length_sorted-0096",
+      "llama8b-gsm8k-length_sorted-0100",
+      "llama8b-gsm8k-length_sorted-0104",
+      "llama8b-gsm8k-length_sorted-0108"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-length_sorted-028",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-length_sorted-0112",
+      "llama8b-gsm8k-length_sorted-0116",
+      "llama8b-gsm8k-length_sorted-0120",
+      "llama8b-gsm8k-length_sorted-0124"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-shuffle_0-000",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-shuffle_0-0000",
+      "llama8b-gsm8k-shuffle_0-0004",
+      "llama8b-gsm8k-shuffle_0-0008",
+      "llama8b-gsm8k-shuffle_0-0012"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-shuffle_0-004",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-shuffle_0-0016",
+      "llama8b-gsm8k-shuffle_0-0020",
+      "llama8b-gsm8k-shuffle_0-0024",
+      "llama8b-gsm8k-shuffle_0-0028"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-shuffle_0-008",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-shuffle_0-0032",
+      "llama8b-gsm8k-shuffle_0-0036",
+      "llama8b-gsm8k-shuffle_0-0040",
+      "llama8b-gsm8k-shuffle_0-0044"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-shuffle_0-012",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-shuffle_0-0048",
+      "llama8b-gsm8k-shuffle_0-0052",
+      "llama8b-gsm8k-shuffle_0-0056",
+      "llama8b-gsm8k-shuffle_0-0060"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-shuffle_0-016",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-shuffle_0-0064",
+      "llama8b-gsm8k-shuffle_0-0068",
+      "llama8b-gsm8k-shuffle_0-0072",
+      "llama8b-gsm8k-shuffle_0-0076"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-shuffle_0-020",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-shuffle_0-0080",
+      "llama8b-gsm8k-shuffle_0-0084",
+      "llama8b-gsm8k-shuffle_0-0088",
+      "llama8b-gsm8k-shuffle_0-0092"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-shuffle_0-024",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-shuffle_0-0096",
+      "llama8b-gsm8k-shuffle_0-0100",
+      "llama8b-gsm8k-shuffle_0-0104",
+      "llama8b-gsm8k-shuffle_0-0108"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-shuffle_0-028",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-shuffle_0-0112",
+      "llama8b-gsm8k-shuffle_0-0116",
+      "llama8b-gsm8k-shuffle_0-0120",
+      "llama8b-gsm8k-shuffle_0-0124"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-shuffle_1-000",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-shuffle_1-0000",
+      "llama8b-gsm8k-shuffle_1-0004",
+      "llama8b-gsm8k-shuffle_1-0008",
+      "llama8b-gsm8k-shuffle_1-0012"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-shuffle_1-004",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-shuffle_1-0016",
+      "llama8b-gsm8k-shuffle_1-0020",
+      "llama8b-gsm8k-shuffle_1-0024",
+      "llama8b-gsm8k-shuffle_1-0028"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-shuffle_1-008",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-shuffle_1-0032",
+      "llama8b-gsm8k-shuffle_1-0036",
+      "llama8b-gsm8k-shuffle_1-0040",
+      "llama8b-gsm8k-shuffle_1-0044"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-shuffle_1-012",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-shuffle_1-0048",
+      "llama8b-gsm8k-shuffle_1-0052",
+      "llama8b-gsm8k-shuffle_1-0056",
+      "llama8b-gsm8k-shuffle_1-0060"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-shuffle_1-016",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-shuffle_1-0064",
+      "llama8b-gsm8k-shuffle_1-0068",
+      "llama8b-gsm8k-shuffle_1-0072",
+      "llama8b-gsm8k-shuffle_1-0076"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-shuffle_1-020",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-shuffle_1-0080",
+      "llama8b-gsm8k-shuffle_1-0084",
+      "llama8b-gsm8k-shuffle_1-0088",
+      "llama8b-gsm8k-shuffle_1-0092"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-shuffle_1-024",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-shuffle_1-0096",
+      "llama8b-gsm8k-shuffle_1-0100",
+      "llama8b-gsm8k-shuffle_1-0104",
+      "llama8b-gsm8k-shuffle_1-0108"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-shuffle_1-028",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-shuffle_1-0112",
+      "llama8b-gsm8k-shuffle_1-0116",
+      "llama8b-gsm8k-shuffle_1-0120",
+      "llama8b-gsm8k-shuffle_1-0124"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-shuffle_2-000",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-shuffle_2-0000",
+      "llama8b-gsm8k-shuffle_2-0004",
+      "llama8b-gsm8k-shuffle_2-0008",
+      "llama8b-gsm8k-shuffle_2-0012"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-shuffle_2-004",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-shuffle_2-0016",
+      "llama8b-gsm8k-shuffle_2-0020",
+      "llama8b-gsm8k-shuffle_2-0024",
+      "llama8b-gsm8k-shuffle_2-0028"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-shuffle_2-008",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-shuffle_2-0032",
+      "llama8b-gsm8k-shuffle_2-0036",
+      "llama8b-gsm8k-shuffle_2-0040",
+      "llama8b-gsm8k-shuffle_2-0044"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-shuffle_2-012",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-shuffle_2-0048",
+      "llama8b-gsm8k-shuffle_2-0052",
+      "llama8b-gsm8k-shuffle_2-0056",
+      "llama8b-gsm8k-shuffle_2-0060"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-shuffle_2-016",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-shuffle_2-0064",
+      "llama8b-gsm8k-shuffle_2-0068",
+      "llama8b-gsm8k-shuffle_2-0072",
+      "llama8b-gsm8k-shuffle_2-0076"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-shuffle_2-020",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-shuffle_2-0080",
+      "llama8b-gsm8k-shuffle_2-0084",
+      "llama8b-gsm8k-shuffle_2-0088",
+      "llama8b-gsm8k-shuffle_2-0092"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-shuffle_2-024",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-shuffle_2-0096",
+      "llama8b-gsm8k-shuffle_2-0100",
+      "llama8b-gsm8k-shuffle_2-0104",
+      "llama8b-gsm8k-shuffle_2-0108"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-shuffle_2-028",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-shuffle_2-0112",
+      "llama8b-gsm8k-shuffle_2-0116",
+      "llama8b-gsm8k-shuffle_2-0120",
+      "llama8b-gsm8k-shuffle_2-0124"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-shuffle_3-000",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-shuffle_3-0000",
+      "llama8b-gsm8k-shuffle_3-0004",
+      "llama8b-gsm8k-shuffle_3-0008",
+      "llama8b-gsm8k-shuffle_3-0012"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-shuffle_3-004",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-shuffle_3-0016",
+      "llama8b-gsm8k-shuffle_3-0020",
+      "llama8b-gsm8k-shuffle_3-0024",
+      "llama8b-gsm8k-shuffle_3-0028"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-shuffle_3-008",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-shuffle_3-0032",
+      "llama8b-gsm8k-shuffle_3-0036",
+      "llama8b-gsm8k-shuffle_3-0040",
+      "llama8b-gsm8k-shuffle_3-0044"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-shuffle_3-012",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-shuffle_3-0048",
+      "llama8b-gsm8k-shuffle_3-0052",
+      "llama8b-gsm8k-shuffle_3-0056",
+      "llama8b-gsm8k-shuffle_3-0060"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-shuffle_3-016",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-shuffle_3-0064",
+      "llama8b-gsm8k-shuffle_3-0068",
+      "llama8b-gsm8k-shuffle_3-0072",
+      "llama8b-gsm8k-shuffle_3-0076"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-shuffle_3-020",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-shuffle_3-0080",
+      "llama8b-gsm8k-shuffle_3-0084",
+      "llama8b-gsm8k-shuffle_3-0088",
+      "llama8b-gsm8k-shuffle_3-0092"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-shuffle_3-024",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-shuffle_3-0096",
+      "llama8b-gsm8k-shuffle_3-0100",
+      "llama8b-gsm8k-shuffle_3-0104",
+      "llama8b-gsm8k-shuffle_3-0108"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-shuffle_3-028",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-shuffle_3-0112",
+      "llama8b-gsm8k-shuffle_3-0116",
+      "llama8b-gsm8k-shuffle_3-0120",
+      "llama8b-gsm8k-shuffle_3-0124"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-shuffle_4-000",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-shuffle_4-0000",
+      "llama8b-gsm8k-shuffle_4-0004",
+      "llama8b-gsm8k-shuffle_4-0008",
+      "llama8b-gsm8k-shuffle_4-0012"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-shuffle_4-004",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-shuffle_4-0016",
+      "llama8b-gsm8k-shuffle_4-0020",
+      "llama8b-gsm8k-shuffle_4-0024",
+      "llama8b-gsm8k-shuffle_4-0028"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-shuffle_4-008",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-shuffle_4-0032",
+      "llama8b-gsm8k-shuffle_4-0036",
+      "llama8b-gsm8k-shuffle_4-0040",
+      "llama8b-gsm8k-shuffle_4-0044"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-shuffle_4-012",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-shuffle_4-0048",
+      "llama8b-gsm8k-shuffle_4-0052",
+      "llama8b-gsm8k-shuffle_4-0056",
+      "llama8b-gsm8k-shuffle_4-0060"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-shuffle_4-016",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-shuffle_4-0064",
+      "llama8b-gsm8k-shuffle_4-0068",
+      "llama8b-gsm8k-shuffle_4-0072",
+      "llama8b-gsm8k-shuffle_4-0076"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-shuffle_4-020",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-shuffle_4-0080",
+      "llama8b-gsm8k-shuffle_4-0084",
+      "llama8b-gsm8k-shuffle_4-0088",
+      "llama8b-gsm8k-shuffle_4-0092"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-shuffle_4-024",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-shuffle_4-0096",
+      "llama8b-gsm8k-shuffle_4-0100",
+      "llama8b-gsm8k-shuffle_4-0104",
+      "llama8b-gsm8k-shuffle_4-0108"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-shuffle_4-028",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-shuffle_4-0112",
+      "llama8b-gsm8k-shuffle_4-0116",
+      "llama8b-gsm8k-shuffle_4-0120",
+      "llama8b-gsm8k-shuffle_4-0124"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-shuffle_5-000",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-shuffle_5-0000",
+      "llama8b-gsm8k-shuffle_5-0004",
+      "llama8b-gsm8k-shuffle_5-0008",
+      "llama8b-gsm8k-shuffle_5-0012"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-shuffle_5-004",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-shuffle_5-0016",
+      "llama8b-gsm8k-shuffle_5-0020",
+      "llama8b-gsm8k-shuffle_5-0024",
+      "llama8b-gsm8k-shuffle_5-0028"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-shuffle_5-008",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-shuffle_5-0032",
+      "llama8b-gsm8k-shuffle_5-0036",
+      "llama8b-gsm8k-shuffle_5-0040",
+      "llama8b-gsm8k-shuffle_5-0044"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-shuffle_5-012",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-shuffle_5-0048",
+      "llama8b-gsm8k-shuffle_5-0052",
+      "llama8b-gsm8k-shuffle_5-0056",
+      "llama8b-gsm8k-shuffle_5-0060"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-shuffle_5-016",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-shuffle_5-0064",
+      "llama8b-gsm8k-shuffle_5-0068",
+      "llama8b-gsm8k-shuffle_5-0072",
+      "llama8b-gsm8k-shuffle_5-0076"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-shuffle_5-020",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-shuffle_5-0080",
+      "llama8b-gsm8k-shuffle_5-0084",
+      "llama8b-gsm8k-shuffle_5-0088",
+      "llama8b-gsm8k-shuffle_5-0092"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-shuffle_5-024",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-shuffle_5-0096",
+      "llama8b-gsm8k-shuffle_5-0100",
+      "llama8b-gsm8k-shuffle_5-0104",
+      "llama8b-gsm8k-shuffle_5-0108"
+    ]
+  },
+  {
+    "id": "llama8b-gsm8k-shuffle_5-028",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-gsm8k-shuffle_5-0112",
+      "llama8b-gsm8k-shuffle_5-0116",
+      "llama8b-gsm8k-shuffle_5-0120",
+      "llama8b-gsm8k-shuffle_5-0124"
+    ]
+  },
+  {
+    "id": "llama8b-hotpotqa-source_order-000",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-hotpotqa-source_order-0000",
+      "llama8b-hotpotqa-source_order-0004",
+      "llama8b-hotpotqa-source_order-0008",
+      "llama8b-hotpotqa-source_order-0012"
+    ]
+  },
+  {
+    "id": "llama8b-hotpotqa-source_order-004",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-hotpotqa-source_order-0016",
+      "llama8b-hotpotqa-source_order-0020",
+      "llama8b-hotpotqa-source_order-0024",
+      "llama8b-hotpotqa-source_order-0028"
+    ]
+  },
+  {
+    "id": "llama8b-hotpotqa-source_order-008",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-hotpotqa-source_order-0032",
+      "llama8b-hotpotqa-source_order-0036",
+      "llama8b-hotpotqa-source_order-0040",
+      "llama8b-hotpotqa-source_order-0044"
+    ]
+  },
+  {
+    "id": "llama8b-hotpotqa-source_order-012",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-hotpotqa-source_order-0048",
+      "llama8b-hotpotqa-source_order-0052",
+      "llama8b-hotpotqa-source_order-0056",
+      "llama8b-hotpotqa-source_order-0060"
+    ]
+  },
+  {
+    "id": "llama8b-hotpotqa-length_sorted-000",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-hotpotqa-length_sorted-0000",
+      "llama8b-hotpotqa-length_sorted-0004",
+      "llama8b-hotpotqa-length_sorted-0008",
+      "llama8b-hotpotqa-length_sorted-0012"
+    ]
+  },
+  {
+    "id": "llama8b-hotpotqa-length_sorted-004",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-hotpotqa-length_sorted-0016",
+      "llama8b-hotpotqa-length_sorted-0020",
+      "llama8b-hotpotqa-length_sorted-0024",
+      "llama8b-hotpotqa-length_sorted-0028"
+    ]
+  },
+  {
+    "id": "llama8b-hotpotqa-length_sorted-008",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-hotpotqa-length_sorted-0032",
+      "llama8b-hotpotqa-length_sorted-0036",
+      "llama8b-hotpotqa-length_sorted-0040",
+      "llama8b-hotpotqa-length_sorted-0044"
+    ]
+  },
+  {
+    "id": "llama8b-hotpotqa-length_sorted-012",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-hotpotqa-length_sorted-0048",
+      "llama8b-hotpotqa-length_sorted-0052",
+      "llama8b-hotpotqa-length_sorted-0056",
+      "llama8b-hotpotqa-length_sorted-0060"
+    ]
+  },
+  {
+    "id": "llama8b-hotpotqa-shuffle_0-000",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-hotpotqa-shuffle_0-0000",
+      "llama8b-hotpotqa-shuffle_0-0004",
+      "llama8b-hotpotqa-shuffle_0-0008",
+      "llama8b-hotpotqa-shuffle_0-0012"
+    ]
+  },
+  {
+    "id": "llama8b-hotpotqa-shuffle_0-004",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-hotpotqa-shuffle_0-0016",
+      "llama8b-hotpotqa-shuffle_0-0020",
+      "llama8b-hotpotqa-shuffle_0-0024",
+      "llama8b-hotpotqa-shuffle_0-0028"
+    ]
+  },
+  {
+    "id": "llama8b-hotpotqa-shuffle_0-008",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-hotpotqa-shuffle_0-0032",
+      "llama8b-hotpotqa-shuffle_0-0036",
+      "llama8b-hotpotqa-shuffle_0-0040",
+      "llama8b-hotpotqa-shuffle_0-0044"
+    ]
+  },
+  {
+    "id": "llama8b-hotpotqa-shuffle_0-012",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-hotpotqa-shuffle_0-0048",
+      "llama8b-hotpotqa-shuffle_0-0052",
+      "llama8b-hotpotqa-shuffle_0-0056",
+      "llama8b-hotpotqa-shuffle_0-0060"
+    ]
+  },
+  {
+    "id": "llama8b-hotpotqa-shuffle_1-000",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-hotpotqa-shuffle_1-0000",
+      "llama8b-hotpotqa-shuffle_1-0004",
+      "llama8b-hotpotqa-shuffle_1-0008",
+      "llama8b-hotpotqa-shuffle_1-0012"
+    ]
+  },
+  {
+    "id": "llama8b-hotpotqa-shuffle_1-004",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-hotpotqa-shuffle_1-0016",
+      "llama8b-hotpotqa-shuffle_1-0020",
+      "llama8b-hotpotqa-shuffle_1-0024",
+      "llama8b-hotpotqa-shuffle_1-0028"
+    ]
+  },
+  {
+    "id": "llama8b-hotpotqa-shuffle_1-008",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-hotpotqa-shuffle_1-0032",
+      "llama8b-hotpotqa-shuffle_1-0036",
+      "llama8b-hotpotqa-shuffle_1-0040",
+      "llama8b-hotpotqa-shuffle_1-0044"
+    ]
+  },
+  {
+    "id": "llama8b-hotpotqa-shuffle_1-012",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-hotpotqa-shuffle_1-0048",
+      "llama8b-hotpotqa-shuffle_1-0052",
+      "llama8b-hotpotqa-shuffle_1-0056",
+      "llama8b-hotpotqa-shuffle_1-0060"
+    ]
+  },
+  {
+    "id": "llama8b-hotpotqa-shuffle_2-000",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-hotpotqa-shuffle_2-0000",
+      "llama8b-hotpotqa-shuffle_2-0004",
+      "llama8b-hotpotqa-shuffle_2-0008",
+      "llama8b-hotpotqa-shuffle_2-0012"
+    ]
+  },
+  {
+    "id": "llama8b-hotpotqa-shuffle_2-004",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-hotpotqa-shuffle_2-0016",
+      "llama8b-hotpotqa-shuffle_2-0020",
+      "llama8b-hotpotqa-shuffle_2-0024",
+      "llama8b-hotpotqa-shuffle_2-0028"
+    ]
+  },
+  {
+    "id": "llama8b-hotpotqa-shuffle_2-008",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-hotpotqa-shuffle_2-0032",
+      "llama8b-hotpotqa-shuffle_2-0036",
+      "llama8b-hotpotqa-shuffle_2-0040",
+      "llama8b-hotpotqa-shuffle_2-0044"
+    ]
+  },
+  {
+    "id": "llama8b-hotpotqa-shuffle_2-012",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-hotpotqa-shuffle_2-0048",
+      "llama8b-hotpotqa-shuffle_2-0052",
+      "llama8b-hotpotqa-shuffle_2-0056",
+      "llama8b-hotpotqa-shuffle_2-0060"
+    ]
+  },
+  {
+    "id": "llama8b-hotpotqa-shuffle_3-000",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-hotpotqa-shuffle_3-0000",
+      "llama8b-hotpotqa-shuffle_3-0004",
+      "llama8b-hotpotqa-shuffle_3-0008",
+      "llama8b-hotpotqa-shuffle_3-0012"
+    ]
+  },
+  {
+    "id": "llama8b-hotpotqa-shuffle_3-004",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-hotpotqa-shuffle_3-0016",
+      "llama8b-hotpotqa-shuffle_3-0020",
+      "llama8b-hotpotqa-shuffle_3-0024",
+      "llama8b-hotpotqa-shuffle_3-0028"
+    ]
+  },
+  {
+    "id": "llama8b-hotpotqa-shuffle_3-008",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-hotpotqa-shuffle_3-0032",
+      "llama8b-hotpotqa-shuffle_3-0036",
+      "llama8b-hotpotqa-shuffle_3-0040",
+      "llama8b-hotpotqa-shuffle_3-0044"
+    ]
+  },
+  {
+    "id": "llama8b-hotpotqa-shuffle_3-012",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-hotpotqa-shuffle_3-0048",
+      "llama8b-hotpotqa-shuffle_3-0052",
+      "llama8b-hotpotqa-shuffle_3-0056",
+      "llama8b-hotpotqa-shuffle_3-0060"
+    ]
+  },
+  {
+    "id": "llama8b-hotpotqa-shuffle_4-000",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-hotpotqa-shuffle_4-0000",
+      "llama8b-hotpotqa-shuffle_4-0004",
+      "llama8b-hotpotqa-shuffle_4-0008",
+      "llama8b-hotpotqa-shuffle_4-0012"
+    ]
+  },
+  {
+    "id": "llama8b-hotpotqa-shuffle_4-004",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-hotpotqa-shuffle_4-0016",
+      "llama8b-hotpotqa-shuffle_4-0020",
+      "llama8b-hotpotqa-shuffle_4-0024",
+      "llama8b-hotpotqa-shuffle_4-0028"
+    ]
+  },
+  {
+    "id": "llama8b-hotpotqa-shuffle_4-008",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-hotpotqa-shuffle_4-0032",
+      "llama8b-hotpotqa-shuffle_4-0036",
+      "llama8b-hotpotqa-shuffle_4-0040",
+      "llama8b-hotpotqa-shuffle_4-0044"
+    ]
+  },
+  {
+    "id": "llama8b-hotpotqa-shuffle_4-012",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-hotpotqa-shuffle_4-0048",
+      "llama8b-hotpotqa-shuffle_4-0052",
+      "llama8b-hotpotqa-shuffle_4-0056",
+      "llama8b-hotpotqa-shuffle_4-0060"
+    ]
+  },
+  {
+    "id": "llama8b-hotpotqa-shuffle_5-000",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-hotpotqa-shuffle_5-0000",
+      "llama8b-hotpotqa-shuffle_5-0004",
+      "llama8b-hotpotqa-shuffle_5-0008",
+      "llama8b-hotpotqa-shuffle_5-0012"
+    ]
+  },
+  {
+    "id": "llama8b-hotpotqa-shuffle_5-004",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-hotpotqa-shuffle_5-0016",
+      "llama8b-hotpotqa-shuffle_5-0020",
+      "llama8b-hotpotqa-shuffle_5-0024",
+      "llama8b-hotpotqa-shuffle_5-0028"
+    ]
+  },
+  {
+    "id": "llama8b-hotpotqa-shuffle_5-008",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-hotpotqa-shuffle_5-0032",
+      "llama8b-hotpotqa-shuffle_5-0036",
+      "llama8b-hotpotqa-shuffle_5-0040",
+      "llama8b-hotpotqa-shuffle_5-0044"
+    ]
+  },
+  {
+    "id": "llama8b-hotpotqa-shuffle_5-012",
+    "model": "llama8b",
+    "batches": [
+      "llama8b-hotpotqa-shuffle_5-0048",
+      "llama8b-hotpotqa-shuffle_5-0052",
+      "llama8b-hotpotqa-shuffle_5-0056",
+      "llama8b-hotpotqa-shuffle_5-0060"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-source_order-000",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-source_order-0000",
+      "qwen8b-gsm8k-source_order-0004",
+      "qwen8b-gsm8k-source_order-0008",
+      "qwen8b-gsm8k-source_order-0012"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-source_order-004",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-source_order-0016",
+      "qwen8b-gsm8k-source_order-0020",
+      "qwen8b-gsm8k-source_order-0024",
+      "qwen8b-gsm8k-source_order-0028"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-source_order-008",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-source_order-0032",
+      "qwen8b-gsm8k-source_order-0036",
+      "qwen8b-gsm8k-source_order-0040",
+      "qwen8b-gsm8k-source_order-0044"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-source_order-012",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-source_order-0048",
+      "qwen8b-gsm8k-source_order-0052",
+      "qwen8b-gsm8k-source_order-0056",
+      "qwen8b-gsm8k-source_order-0060"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-source_order-016",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-source_order-0064",
+      "qwen8b-gsm8k-source_order-0068",
+      "qwen8b-gsm8k-source_order-0072",
+      "qwen8b-gsm8k-source_order-0076"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-source_order-020",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-source_order-0080",
+      "qwen8b-gsm8k-source_order-0084",
+      "qwen8b-gsm8k-source_order-0088",
+      "qwen8b-gsm8k-source_order-0092"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-source_order-024",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-source_order-0096",
+      "qwen8b-gsm8k-source_order-0100",
+      "qwen8b-gsm8k-source_order-0104",
+      "qwen8b-gsm8k-source_order-0108"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-source_order-028",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-source_order-0112",
+      "qwen8b-gsm8k-source_order-0116",
+      "qwen8b-gsm8k-source_order-0120",
+      "qwen8b-gsm8k-source_order-0124"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-length_sorted-000",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-length_sorted-0000",
+      "qwen8b-gsm8k-length_sorted-0004",
+      "qwen8b-gsm8k-length_sorted-0008",
+      "qwen8b-gsm8k-length_sorted-0012"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-length_sorted-004",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-length_sorted-0016",
+      "qwen8b-gsm8k-length_sorted-0020",
+      "qwen8b-gsm8k-length_sorted-0024",
+      "qwen8b-gsm8k-length_sorted-0028"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-length_sorted-008",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-length_sorted-0032",
+      "qwen8b-gsm8k-length_sorted-0036",
+      "qwen8b-gsm8k-length_sorted-0040",
+      "qwen8b-gsm8k-length_sorted-0044"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-length_sorted-012",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-length_sorted-0048",
+      "qwen8b-gsm8k-length_sorted-0052",
+      "qwen8b-gsm8k-length_sorted-0056",
+      "qwen8b-gsm8k-length_sorted-0060"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-length_sorted-016",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-length_sorted-0064",
+      "qwen8b-gsm8k-length_sorted-0068",
+      "qwen8b-gsm8k-length_sorted-0072",
+      "qwen8b-gsm8k-length_sorted-0076"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-length_sorted-020",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-length_sorted-0080",
+      "qwen8b-gsm8k-length_sorted-0084",
+      "qwen8b-gsm8k-length_sorted-0088",
+      "qwen8b-gsm8k-length_sorted-0092"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-length_sorted-024",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-length_sorted-0096",
+      "qwen8b-gsm8k-length_sorted-0100",
+      "qwen8b-gsm8k-length_sorted-0104",
+      "qwen8b-gsm8k-length_sorted-0108"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-length_sorted-028",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-length_sorted-0112",
+      "qwen8b-gsm8k-length_sorted-0116",
+      "qwen8b-gsm8k-length_sorted-0120",
+      "qwen8b-gsm8k-length_sorted-0124"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-shuffle_0-000",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-shuffle_0-0000",
+      "qwen8b-gsm8k-shuffle_0-0004",
+      "qwen8b-gsm8k-shuffle_0-0008",
+      "qwen8b-gsm8k-shuffle_0-0012"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-shuffle_0-004",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-shuffle_0-0016",
+      "qwen8b-gsm8k-shuffle_0-0020",
+      "qwen8b-gsm8k-shuffle_0-0024",
+      "qwen8b-gsm8k-shuffle_0-0028"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-shuffle_0-008",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-shuffle_0-0032",
+      "qwen8b-gsm8k-shuffle_0-0036",
+      "qwen8b-gsm8k-shuffle_0-0040",
+      "qwen8b-gsm8k-shuffle_0-0044"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-shuffle_0-012",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-shuffle_0-0048",
+      "qwen8b-gsm8k-shuffle_0-0052",
+      "qwen8b-gsm8k-shuffle_0-0056",
+      "qwen8b-gsm8k-shuffle_0-0060"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-shuffle_0-016",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-shuffle_0-0064",
+      "qwen8b-gsm8k-shuffle_0-0068",
+      "qwen8b-gsm8k-shuffle_0-0072",
+      "qwen8b-gsm8k-shuffle_0-0076"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-shuffle_0-020",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-shuffle_0-0080",
+      "qwen8b-gsm8k-shuffle_0-0084",
+      "qwen8b-gsm8k-shuffle_0-0088",
+      "qwen8b-gsm8k-shuffle_0-0092"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-shuffle_0-024",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-shuffle_0-0096",
+      "qwen8b-gsm8k-shuffle_0-0100",
+      "qwen8b-gsm8k-shuffle_0-0104",
+      "qwen8b-gsm8k-shuffle_0-0108"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-shuffle_0-028",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-shuffle_0-0112",
+      "qwen8b-gsm8k-shuffle_0-0116",
+      "qwen8b-gsm8k-shuffle_0-0120",
+      "qwen8b-gsm8k-shuffle_0-0124"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-shuffle_1-000",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-shuffle_1-0000",
+      "qwen8b-gsm8k-shuffle_1-0004",
+      "qwen8b-gsm8k-shuffle_1-0008",
+      "qwen8b-gsm8k-shuffle_1-0012"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-shuffle_1-004",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-shuffle_1-0016",
+      "qwen8b-gsm8k-shuffle_1-0020",
+      "qwen8b-gsm8k-shuffle_1-0024",
+      "qwen8b-gsm8k-shuffle_1-0028"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-shuffle_1-008",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-shuffle_1-0032",
+      "qwen8b-gsm8k-shuffle_1-0036",
+      "qwen8b-gsm8k-shuffle_1-0040",
+      "qwen8b-gsm8k-shuffle_1-0044"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-shuffle_1-012",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-shuffle_1-0048",
+      "qwen8b-gsm8k-shuffle_1-0052",
+      "qwen8b-gsm8k-shuffle_1-0056",
+      "qwen8b-gsm8k-shuffle_1-0060"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-shuffle_1-016",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-shuffle_1-0064",
+      "qwen8b-gsm8k-shuffle_1-0068",
+      "qwen8b-gsm8k-shuffle_1-0072",
+      "qwen8b-gsm8k-shuffle_1-0076"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-shuffle_1-020",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-shuffle_1-0080",
+      "qwen8b-gsm8k-shuffle_1-0084",
+      "qwen8b-gsm8k-shuffle_1-0088",
+      "qwen8b-gsm8k-shuffle_1-0092"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-shuffle_1-024",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-shuffle_1-0096",
+      "qwen8b-gsm8k-shuffle_1-0100",
+      "qwen8b-gsm8k-shuffle_1-0104",
+      "qwen8b-gsm8k-shuffle_1-0108"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-shuffle_1-028",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-shuffle_1-0112",
+      "qwen8b-gsm8k-shuffle_1-0116",
+      "qwen8b-gsm8k-shuffle_1-0120",
+      "qwen8b-gsm8k-shuffle_1-0124"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-shuffle_2-000",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-shuffle_2-0000",
+      "qwen8b-gsm8k-shuffle_2-0004",
+      "qwen8b-gsm8k-shuffle_2-0008",
+      "qwen8b-gsm8k-shuffle_2-0012"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-shuffle_2-004",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-shuffle_2-0016",
+      "qwen8b-gsm8k-shuffle_2-0020",
+      "qwen8b-gsm8k-shuffle_2-0024",
+      "qwen8b-gsm8k-shuffle_2-0028"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-shuffle_2-008",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-shuffle_2-0032",
+      "qwen8b-gsm8k-shuffle_2-0036",
+      "qwen8b-gsm8k-shuffle_2-0040",
+      "qwen8b-gsm8k-shuffle_2-0044"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-shuffle_2-012",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-shuffle_2-0048",
+      "qwen8b-gsm8k-shuffle_2-0052",
+      "qwen8b-gsm8k-shuffle_2-0056",
+      "qwen8b-gsm8k-shuffle_2-0060"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-shuffle_2-016",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-shuffle_2-0064",
+      "qwen8b-gsm8k-shuffle_2-0068",
+      "qwen8b-gsm8k-shuffle_2-0072",
+      "qwen8b-gsm8k-shuffle_2-0076"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-shuffle_2-020",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-shuffle_2-0080",
+      "qwen8b-gsm8k-shuffle_2-0084",
+      "qwen8b-gsm8k-shuffle_2-0088",
+      "qwen8b-gsm8k-shuffle_2-0092"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-shuffle_2-024",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-shuffle_2-0096",
+      "qwen8b-gsm8k-shuffle_2-0100",
+      "qwen8b-gsm8k-shuffle_2-0104",
+      "qwen8b-gsm8k-shuffle_2-0108"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-shuffle_2-028",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-shuffle_2-0112",
+      "qwen8b-gsm8k-shuffle_2-0116",
+      "qwen8b-gsm8k-shuffle_2-0120",
+      "qwen8b-gsm8k-shuffle_2-0124"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-shuffle_3-000",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-shuffle_3-0000",
+      "qwen8b-gsm8k-shuffle_3-0004",
+      "qwen8b-gsm8k-shuffle_3-0008",
+      "qwen8b-gsm8k-shuffle_3-0012"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-shuffle_3-004",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-shuffle_3-0016",
+      "qwen8b-gsm8k-shuffle_3-0020",
+      "qwen8b-gsm8k-shuffle_3-0024",
+      "qwen8b-gsm8k-shuffle_3-0028"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-shuffle_3-008",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-shuffle_3-0032",
+      "qwen8b-gsm8k-shuffle_3-0036",
+      "qwen8b-gsm8k-shuffle_3-0040",
+      "qwen8b-gsm8k-shuffle_3-0044"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-shuffle_3-012",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-shuffle_3-0048",
+      "qwen8b-gsm8k-shuffle_3-0052",
+      "qwen8b-gsm8k-shuffle_3-0056",
+      "qwen8b-gsm8k-shuffle_3-0060"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-shuffle_3-016",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-shuffle_3-0064",
+      "qwen8b-gsm8k-shuffle_3-0068",
+      "qwen8b-gsm8k-shuffle_3-0072",
+      "qwen8b-gsm8k-shuffle_3-0076"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-shuffle_3-020",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-shuffle_3-0080",
+      "qwen8b-gsm8k-shuffle_3-0084",
+      "qwen8b-gsm8k-shuffle_3-0088",
+      "qwen8b-gsm8k-shuffle_3-0092"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-shuffle_3-024",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-shuffle_3-0096",
+      "qwen8b-gsm8k-shuffle_3-0100",
+      "qwen8b-gsm8k-shuffle_3-0104",
+      "qwen8b-gsm8k-shuffle_3-0108"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-shuffle_3-028",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-shuffle_3-0112",
+      "qwen8b-gsm8k-shuffle_3-0116",
+      "qwen8b-gsm8k-shuffle_3-0120",
+      "qwen8b-gsm8k-shuffle_3-0124"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-shuffle_4-000",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-shuffle_4-0000",
+      "qwen8b-gsm8k-shuffle_4-0004",
+      "qwen8b-gsm8k-shuffle_4-0008",
+      "qwen8b-gsm8k-shuffle_4-0012"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-shuffle_4-004",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-shuffle_4-0016",
+      "qwen8b-gsm8k-shuffle_4-0020",
+      "qwen8b-gsm8k-shuffle_4-0024",
+      "qwen8b-gsm8k-shuffle_4-0028"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-shuffle_4-008",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-shuffle_4-0032",
+      "qwen8b-gsm8k-shuffle_4-0036",
+      "qwen8b-gsm8k-shuffle_4-0040",
+      "qwen8b-gsm8k-shuffle_4-0044"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-shuffle_4-012",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-shuffle_4-0048",
+      "qwen8b-gsm8k-shuffle_4-0052",
+      "qwen8b-gsm8k-shuffle_4-0056",
+      "qwen8b-gsm8k-shuffle_4-0060"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-shuffle_4-016",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-shuffle_4-0064",
+      "qwen8b-gsm8k-shuffle_4-0068",
+      "qwen8b-gsm8k-shuffle_4-0072",
+      "qwen8b-gsm8k-shuffle_4-0076"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-shuffle_4-020",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-shuffle_4-0080",
+      "qwen8b-gsm8k-shuffle_4-0084",
+      "qwen8b-gsm8k-shuffle_4-0088",
+      "qwen8b-gsm8k-shuffle_4-0092"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-shuffle_4-024",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-shuffle_4-0096",
+      "qwen8b-gsm8k-shuffle_4-0100",
+      "qwen8b-gsm8k-shuffle_4-0104",
+      "qwen8b-gsm8k-shuffle_4-0108"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-shuffle_4-028",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-shuffle_4-0112",
+      "qwen8b-gsm8k-shuffle_4-0116",
+      "qwen8b-gsm8k-shuffle_4-0120",
+      "qwen8b-gsm8k-shuffle_4-0124"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-shuffle_5-000",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-shuffle_5-0000",
+      "qwen8b-gsm8k-shuffle_5-0004",
+      "qwen8b-gsm8k-shuffle_5-0008",
+      "qwen8b-gsm8k-shuffle_5-0012"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-shuffle_5-004",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-shuffle_5-0016",
+      "qwen8b-gsm8k-shuffle_5-0020",
+      "qwen8b-gsm8k-shuffle_5-0024",
+      "qwen8b-gsm8k-shuffle_5-0028"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-shuffle_5-008",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-shuffle_5-0032",
+      "qwen8b-gsm8k-shuffle_5-0036",
+      "qwen8b-gsm8k-shuffle_5-0040",
+      "qwen8b-gsm8k-shuffle_5-0044"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-shuffle_5-012",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-shuffle_5-0048",
+      "qwen8b-gsm8k-shuffle_5-0052",
+      "qwen8b-gsm8k-shuffle_5-0056",
+      "qwen8b-gsm8k-shuffle_5-0060"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-shuffle_5-016",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-shuffle_5-0064",
+      "qwen8b-gsm8k-shuffle_5-0068",
+      "qwen8b-gsm8k-shuffle_5-0072",
+      "qwen8b-gsm8k-shuffle_5-0076"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-shuffle_5-020",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-shuffle_5-0080",
+      "qwen8b-gsm8k-shuffle_5-0084",
+      "qwen8b-gsm8k-shuffle_5-0088",
+      "qwen8b-gsm8k-shuffle_5-0092"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-shuffle_5-024",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-shuffle_5-0096",
+      "qwen8b-gsm8k-shuffle_5-0100",
+      "qwen8b-gsm8k-shuffle_5-0104",
+      "qwen8b-gsm8k-shuffle_5-0108"
+    ]
+  },
+  {
+    "id": "qwen8b-gsm8k-shuffle_5-028",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-gsm8k-shuffle_5-0112",
+      "qwen8b-gsm8k-shuffle_5-0116",
+      "qwen8b-gsm8k-shuffle_5-0120",
+      "qwen8b-gsm8k-shuffle_5-0124"
+    ]
+  },
+  {
+    "id": "qwen8b-hotpotqa-source_order-000",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-hotpotqa-source_order-0000",
+      "qwen8b-hotpotqa-source_order-0004",
+      "qwen8b-hotpotqa-source_order-0008",
+      "qwen8b-hotpotqa-source_order-0012"
+    ]
+  },
+  {
+    "id": "qwen8b-hotpotqa-source_order-004",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-hotpotqa-source_order-0016",
+      "qwen8b-hotpotqa-source_order-0020",
+      "qwen8b-hotpotqa-source_order-0024",
+      "qwen8b-hotpotqa-source_order-0028"
+    ]
+  },
+  {
+    "id": "qwen8b-hotpotqa-source_order-008",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-hotpotqa-source_order-0032",
+      "qwen8b-hotpotqa-source_order-0036",
+      "qwen8b-hotpotqa-source_order-0040",
+      "qwen8b-hotpotqa-source_order-0044"
+    ]
+  },
+  {
+    "id": "qwen8b-hotpotqa-source_order-012",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-hotpotqa-source_order-0048",
+      "qwen8b-hotpotqa-source_order-0052",
+      "qwen8b-hotpotqa-source_order-0056",
+      "qwen8b-hotpotqa-source_order-0060"
+    ]
+  },
+  {
+    "id": "qwen8b-hotpotqa-length_sorted-000",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-hotpotqa-length_sorted-0000",
+      "qwen8b-hotpotqa-length_sorted-0004",
+      "qwen8b-hotpotqa-length_sorted-0008",
+      "qwen8b-hotpotqa-length_sorted-0012"
+    ]
+  },
+  {
+    "id": "qwen8b-hotpotqa-length_sorted-004",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-hotpotqa-length_sorted-0016",
+      "qwen8b-hotpotqa-length_sorted-0020",
+      "qwen8b-hotpotqa-length_sorted-0024",
+      "qwen8b-hotpotqa-length_sorted-0028"
+    ]
+  },
+  {
+    "id": "qwen8b-hotpotqa-length_sorted-008",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-hotpotqa-length_sorted-0032",
+      "qwen8b-hotpotqa-length_sorted-0036",
+      "qwen8b-hotpotqa-length_sorted-0040",
+      "qwen8b-hotpotqa-length_sorted-0044"
+    ]
+  },
+  {
+    "id": "qwen8b-hotpotqa-length_sorted-012",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-hotpotqa-length_sorted-0048",
+      "qwen8b-hotpotqa-length_sorted-0052",
+      "qwen8b-hotpotqa-length_sorted-0056",
+      "qwen8b-hotpotqa-length_sorted-0060"
+    ]
+  },
+  {
+    "id": "qwen8b-hotpotqa-shuffle_0-000",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-hotpotqa-shuffle_0-0000",
+      "qwen8b-hotpotqa-shuffle_0-0004",
+      "qwen8b-hotpotqa-shuffle_0-0008",
+      "qwen8b-hotpotqa-shuffle_0-0012"
+    ]
+  },
+  {
+    "id": "qwen8b-hotpotqa-shuffle_0-004",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-hotpotqa-shuffle_0-0016",
+      "qwen8b-hotpotqa-shuffle_0-0020",
+      "qwen8b-hotpotqa-shuffle_0-0024",
+      "qwen8b-hotpotqa-shuffle_0-0028"
+    ]
+  },
+  {
+    "id": "qwen8b-hotpotqa-shuffle_0-008",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-hotpotqa-shuffle_0-0032",
+      "qwen8b-hotpotqa-shuffle_0-0036",
+      "qwen8b-hotpotqa-shuffle_0-0040",
+      "qwen8b-hotpotqa-shuffle_0-0044"
+    ]
+  },
+  {
+    "id": "qwen8b-hotpotqa-shuffle_0-012",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-hotpotqa-shuffle_0-0048",
+      "qwen8b-hotpotqa-shuffle_0-0052",
+      "qwen8b-hotpotqa-shuffle_0-0056",
+      "qwen8b-hotpotqa-shuffle_0-0060"
+    ]
+  },
+  {
+    "id": "qwen8b-hotpotqa-shuffle_1-000",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-hotpotqa-shuffle_1-0000",
+      "qwen8b-hotpotqa-shuffle_1-0004",
+      "qwen8b-hotpotqa-shuffle_1-0008",
+      "qwen8b-hotpotqa-shuffle_1-0012"
+    ]
+  },
+  {
+    "id": "qwen8b-hotpotqa-shuffle_1-004",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-hotpotqa-shuffle_1-0016",
+      "qwen8b-hotpotqa-shuffle_1-0020",
+      "qwen8b-hotpotqa-shuffle_1-0024",
+      "qwen8b-hotpotqa-shuffle_1-0028"
+    ]
+  },
+  {
+    "id": "qwen8b-hotpotqa-shuffle_1-008",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-hotpotqa-shuffle_1-0032",
+      "qwen8b-hotpotqa-shuffle_1-0036",
+      "qwen8b-hotpotqa-shuffle_1-0040",
+      "qwen8b-hotpotqa-shuffle_1-0044"
+    ]
+  },
+  {
+    "id": "qwen8b-hotpotqa-shuffle_1-012",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-hotpotqa-shuffle_1-0048",
+      "qwen8b-hotpotqa-shuffle_1-0052",
+      "qwen8b-hotpotqa-shuffle_1-0056",
+      "qwen8b-hotpotqa-shuffle_1-0060"
+    ]
+  },
+  {
+    "id": "qwen8b-hotpotqa-shuffle_2-000",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-hotpotqa-shuffle_2-0000",
+      "qwen8b-hotpotqa-shuffle_2-0004",
+      "qwen8b-hotpotqa-shuffle_2-0008",
+      "qwen8b-hotpotqa-shuffle_2-0012"
+    ]
+  },
+  {
+    "id": "qwen8b-hotpotqa-shuffle_2-004",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-hotpotqa-shuffle_2-0016",
+      "qwen8b-hotpotqa-shuffle_2-0020",
+      "qwen8b-hotpotqa-shuffle_2-0024",
+      "qwen8b-hotpotqa-shuffle_2-0028"
+    ]
+  },
+  {
+    "id": "qwen8b-hotpotqa-shuffle_2-008",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-hotpotqa-shuffle_2-0032",
+      "qwen8b-hotpotqa-shuffle_2-0036",
+      "qwen8b-hotpotqa-shuffle_2-0040",
+      "qwen8b-hotpotqa-shuffle_2-0044"
+    ]
+  },
+  {
+    "id": "qwen8b-hotpotqa-shuffle_2-012",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-hotpotqa-shuffle_2-0048",
+      "qwen8b-hotpotqa-shuffle_2-0052",
+      "qwen8b-hotpotqa-shuffle_2-0056",
+      "qwen8b-hotpotqa-shuffle_2-0060"
+    ]
+  },
+  {
+    "id": "qwen8b-hotpotqa-shuffle_3-000",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-hotpotqa-shuffle_3-0000",
+      "qwen8b-hotpotqa-shuffle_3-0004",
+      "qwen8b-hotpotqa-shuffle_3-0008",
+      "qwen8b-hotpotqa-shuffle_3-0012"
+    ]
+  },
+  {
+    "id": "qwen8b-hotpotqa-shuffle_3-004",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-hotpotqa-shuffle_3-0016",
+      "qwen8b-hotpotqa-shuffle_3-0020",
+      "qwen8b-hotpotqa-shuffle_3-0024",
+      "qwen8b-hotpotqa-shuffle_3-0028"
+    ]
+  },
+  {
+    "id": "qwen8b-hotpotqa-shuffle_3-008",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-hotpotqa-shuffle_3-0032",
+      "qwen8b-hotpotqa-shuffle_3-0036",
+      "qwen8b-hotpotqa-shuffle_3-0040",
+      "qwen8b-hotpotqa-shuffle_3-0044"
+    ]
+  },
+  {
+    "id": "qwen8b-hotpotqa-shuffle_3-012",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-hotpotqa-shuffle_3-0048",
+      "qwen8b-hotpotqa-shuffle_3-0052",
+      "qwen8b-hotpotqa-shuffle_3-0056",
+      "qwen8b-hotpotqa-shuffle_3-0060"
+    ]
+  },
+  {
+    "id": "qwen8b-hotpotqa-shuffle_4-000",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-hotpotqa-shuffle_4-0000",
+      "qwen8b-hotpotqa-shuffle_4-0004",
+      "qwen8b-hotpotqa-shuffle_4-0008",
+      "qwen8b-hotpotqa-shuffle_4-0012"
+    ]
+  },
+  {
+    "id": "qwen8b-hotpotqa-shuffle_4-004",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-hotpotqa-shuffle_4-0016",
+      "qwen8b-hotpotqa-shuffle_4-0020",
+      "qwen8b-hotpotqa-shuffle_4-0024",
+      "qwen8b-hotpotqa-shuffle_4-0028"
+    ]
+  },
+  {
+    "id": "qwen8b-hotpotqa-shuffle_4-008",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-hotpotqa-shuffle_4-0032",
+      "qwen8b-hotpotqa-shuffle_4-0036",
+      "qwen8b-hotpotqa-shuffle_4-0040",
+      "qwen8b-hotpotqa-shuffle_4-0044"
+    ]
+  },
+  {
+    "id": "qwen8b-hotpotqa-shuffle_4-012",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-hotpotqa-shuffle_4-0048",
+      "qwen8b-hotpotqa-shuffle_4-0052",
+      "qwen8b-hotpotqa-shuffle_4-0056",
+      "qwen8b-hotpotqa-shuffle_4-0060"
+    ]
+  },
+  {
+    "id": "qwen8b-hotpotqa-shuffle_5-000",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-hotpotqa-shuffle_5-0000",
+      "qwen8b-hotpotqa-shuffle_5-0004",
+      "qwen8b-hotpotqa-shuffle_5-0008",
+      "qwen8b-hotpotqa-shuffle_5-0012"
+    ]
+  },
+  {
+    "id": "qwen8b-hotpotqa-shuffle_5-004",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-hotpotqa-shuffle_5-0016",
+      "qwen8b-hotpotqa-shuffle_5-0020",
+      "qwen8b-hotpotqa-shuffle_5-0024",
+      "qwen8b-hotpotqa-shuffle_5-0028"
+    ]
+  },
+  {
+    "id": "qwen8b-hotpotqa-shuffle_5-008",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-hotpotqa-shuffle_5-0032",
+      "qwen8b-hotpotqa-shuffle_5-0036",
+      "qwen8b-hotpotqa-shuffle_5-0040",
+      "qwen8b-hotpotqa-shuffle_5-0044"
+    ]
+  },
+  {
+    "id": "qwen8b-hotpotqa-shuffle_5-012",
+    "model": "qwen8b",
+    "batches": [
+      "qwen8b-hotpotqa-shuffle_5-0048",
+      "qwen8b-hotpotqa-shuffle_5-0052",
+      "qwen8b-hotpotqa-shuffle_5-0056",
+      "qwen8b-hotpotqa-shuffle_5-0060"
+    ]
+  }
+]

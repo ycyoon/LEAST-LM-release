@@ -1,0 +1,260 @@
+{
+  "cells": 96,
+  "timing_samples": 2592,
+  "groups": [
+    {
+      "model": "llama8b",
+      "dataset": "gsm8k",
+      "cells": 24,
+      "native_counts": {
+        "9": 1,
+        "10": 4,
+        "11": 7,
+        "15": 1,
+        "16": 1,
+        "17": 1,
+        "18": 4,
+        "19": 1,
+        "20": 4
+      },
+      "native_count_median": 13.0,
+      "native_count_range": [
+        9,
+        20
+      ],
+      "native_below_cap": 20,
+      "geomean_ms": {
+        "native": 4.460981607222182,
+        "fixed20": 4.111813142147976,
+        "noopt": 0.48011983552447646
+      },
+      "fixed20_to_native_ratio": 0.9217283333988837,
+      "noopt_to_native_ratio": 0.10762649968051388
+    },
+    {
+      "model": "llama8b",
+      "dataset": "hotpotqa",
+      "cells": 24,
+      "native_counts": {
+        "10": 4,
+        "11": 7,
+        "12": 1,
+        "16": 1,
+        "17": 2,
+        "18": 1,
+        "20": 8
+      },
+      "native_count_median": 14.0,
+      "native_count_range": [
+        10,
+        20
+      ],
+      "native_below_cap": 16,
+      "geomean_ms": {
+        "native": 7.579308885430507,
+        "fixed20": 8.745064458611584,
+        "noopt": 0.3800778007867633
+      },
+      "fixed20_to_native_ratio": 1.1538076348124529,
+      "noopt_to_native_ratio": 0.05014676226184369
+    },
+    {
+      "model": "llama8b",
+      "dataset": "both",
+      "cells": 48,
+      "native_counts": {
+        "9": 1,
+        "10": 8,
+        "11": 14,
+        "12": 1,
+        "15": 1,
+        "16": 2,
+        "17": 3,
+        "18": 5,
+        "19": 1,
+        "20": 12
+      },
+      "native_count_median": 13.5,
+      "native_count_range": [
+        9,
+        20
+      ],
+      "native_below_cap": 36,
+      "geomean_ms": {
+        "native": 5.814736239362983,
+        "fixed20": 5.996504896174961,
+        "noopt": 0.42718016246104584
+      },
+      "fixed20_to_native_ratio": 1.0312600003387071,
+      "noopt_to_native_ratio": 0.07346509710436057
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "gsm8k",
+      "cells": 24,
+      "native_counts": {
+        "9": 1,
+        "10": 5,
+        "12": 2,
+        "18": 3,
+        "19": 1,
+        "20": 12
+      },
+      "native_count_median": 19.5,
+      "native_count_range": [
+        9,
+        20
+      ],
+      "native_below_cap": 12,
+      "geomean_ms": {
+        "native": 3.9262680794022273,
+        "fixed20": 3.5588148912219966,
+        "noopt": 0.34314813010074746
+      },
+      "fixed20_to_native_ratio": 0.906411589644644,
+      "noopt_to_native_ratio": 0.08739803884022908
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "hotpotqa",
+      "cells": 24,
+      "native_counts": {
+        "10": 5,
+        "11": 3,
+        "16": 1,
+        "19": 2,
+        "20": 13
+      },
+      "native_count_median": 20.0,
+      "native_count_range": [
+        10,
+        20
+      ],
+      "native_below_cap": 11,
+      "geomean_ms": {
+        "native": 12.247427756109166,
+        "fixed20": 11.688248265193828,
+        "noopt": 1.184765867602678
+      },
+      "fixed20_to_native_ratio": 0.9543431076263003,
+      "noopt_to_native_ratio": 0.0967358935439895
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "both",
+      "cells": 48,
+      "native_counts": {
+        "9": 1,
+        "10": 10,
+        "11": 3,
+        "12": 2,
+        "16": 1,
+        "18": 3,
+        "19": 3,
+        "20": 25
+      },
+      "native_count_median": 20.0,
+      "native_count_range": [
+        9,
+        20
+      ],
+      "native_below_cap": 23,
+      "geomean_ms": {
+        "native": 6.934456334392499,
+        "fixed20": 6.449520290569792,
+        "noopt": 0.6376128857504754
+      },
+      "fixed20_to_native_ratio": 0.9300686282473807,
+      "noopt_to_native_ratio": 0.09194850396391373
+    },
+    {
+      "model": "both",
+      "dataset": "gsm8k",
+      "cells": 48,
+      "native_counts": {
+        "9": 2,
+        "10": 9,
+        "11": 7,
+        "12": 2,
+        "15": 1,
+        "16": 1,
+        "17": 1,
+        "18": 7,
+        "19": 2,
+        "20": 16
+      },
+      "native_count_median": 18.0,
+      "native_count_range": [
+        9,
+        20
+      ],
+      "native_below_cap": 32,
+      "geomean_ms": {
+        "native": 4.185093748918524,
+        "fixed20": 3.825334212875853,
+        "noopt": 0.4058968142083681
+      },
+      "fixed20_to_native_ratio": 0.9140378788084171,
+      "noopt_to_native_ratio": 0.09698631346388754
+    },
+    {
+      "model": "both",
+      "dataset": "hotpotqa",
+      "cells": 48,
+      "native_counts": {
+        "10": 9,
+        "11": 10,
+        "12": 1,
+        "16": 2,
+        "17": 2,
+        "18": 1,
+        "19": 2,
+        "20": 21
+      },
+      "native_count_median": 17.5,
+      "native_count_range": [
+        10,
+        20
+      ],
+      "native_below_cap": 27,
+      "geomean_ms": {
+        "native": 9.634678926437893,
+        "fixed20": 10.110117926482113,
+        "noopt": 0.6710463511603706
+      },
+      "fixed20_to_native_ratio": 1.0493466366315125,
+      "noopt_to_native_ratio": 0.06964906213106867
+    },
+    {
+      "model": "both",
+      "dataset": "both",
+      "cells": 96,
+      "native_counts": {
+        "9": 2,
+        "10": 18,
+        "11": 17,
+        "12": 3,
+        "15": 1,
+        "16": 3,
+        "17": 3,
+        "18": 8,
+        "19": 4,
+        "20": 37
+      },
+      "native_count_median": 18.0,
+      "native_count_range": [
+        9,
+        20
+      ],
+      "native_below_cap": 59,
+      "geomean_ms": {
+        "native": 6.349963350120397,
+        "fixed20": 6.218888968327182,
+        "noopt": 0.5218961353776672
+      },
+      "fixed20_to_native_ratio": 0.979358245935273,
+      "noopt_to_native_ratio": 0.08218884213997422
+    }
+  ],
+  "scope": "Initial KV only; eight input-selected model/question pairs, two companion worlds, first/middle/last layer K/V. Geometric means of per-cell medians; shared CPU, no full-generation timing or accuracy claim."
+}

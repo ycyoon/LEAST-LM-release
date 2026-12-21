@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{lrrr}
+\toprule
+Method & Llama & Qwen & ms \\
+\midrule
+BF16 & 228 (4) & 232 (14) & -- \\
+Native & 223 (8) & 239 (6) & 8.33 \\
+No optimization & 214 (10) & 234 (10) & 1.28 \\
+Fixed 4 & 222 (10) & 238 (8) & 3.12 \\
+Fixed 20 & 224 (10) & 240 (6) & 7.82 \\
+Request-local & 216 (12) & 238 (6) & 12.90 \\
+\bottomrule
+\end{tabular}
+\caption{Test-set arithmetic: verified correct (unresolved) out of 256 responses per model, comprising 128 questions with two companions. The last column is separately measured complete tensor-compression time on 36 conditions, not generation latency. All HQQ rows use four bits. Table~\ref{tab:prospective-quality} reports Quanto and QA scores; Table~\ref{tab:compression} gives the full compression benchmark.}
+\label{tab:quality-cost}
+\end{table}

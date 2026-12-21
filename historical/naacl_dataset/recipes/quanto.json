@@ -1,0 +1,24 @@
+{
+  "config_sha256": "afbfa4ca76d8c15cf66c2e1c4d7b87bf10445f39f746fa5cac67ae88bcd5efe8",
+  "data_sha256": "9badbd943a88c9b797ffbefd0a1ae40fd2ff78fd845169831192e4d4c7141717",
+  "builder_sha256": "9383ede77764b733ddaf5e55cf8ccacce17de0c21f3ec30522a823b3222007ce",
+  "base_instances": 24,
+  "paired_layouts": 48,
+  "prior_instance_secret_overlap": 0,
+  "prior_sources": {
+    "artifacts/phase28/observer/data.jsonl": "366c2bda41a257ca636685974691e1bc3c1fadc1d43ff284e4b399dabd17dabc",
+    "artifacts/phase32/data.jsonl": "df9ac0f11e223faebee8dce0443971eff476234a7e1339490a3306b748435de1"
+  },
+  "models": {
+    "qwen": {
+      "pairs": 48,
+      "min_tokens": 320,
+      "max_tokens": 480
+    },
+    "llama3b": {
+      "pairs": 48,
+      "min_tokens": 288,
+      "max_tokens": 448
+    }
+  }
+}

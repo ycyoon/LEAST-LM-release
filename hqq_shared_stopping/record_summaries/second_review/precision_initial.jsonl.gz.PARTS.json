@@ -1,0 +1,67 @@
+{
+  "output": "precision_initial.jsonl.gz",
+  "bytes": 46606617,
+  "sha256": "676d34a5cc804313b1952d873e53683329f57153b4a5d275b5a91705ea28927c",
+  "parts": [
+    {
+      "file": "precision_initial.jsonl.gz.part000",
+      "bytes": 4194304,
+      "sha256": "a025a10fb0e646c5256b472f58d93b2407600643ecc6cdc6d7ee4778a4f0821d"
+    },
+    {
+      "file": "precision_initial.jsonl.gz.part001",
+      "bytes": 4194304,
+      "sha256": "246a3497bf2bbc69238ee08dc2ab8d776973ba2e805e2e34b23c1a56d1ec69a6"
+    },
+    {
+      "file": "precision_initial.jsonl.gz.part002",
+      "bytes": 4194304,
+      "sha256": "bbd35376fe0ddc5838192502198ebe65371111fef18fb8a9d22704335a2737c3"
+    },
+    {
+      "file": "precision_initial.jsonl.gz.part003",
+      "bytes": 4194304,
+      "sha256": "274d6666ff8d135073aadcfff8792a622ed8bad2a8019ae4d9c24dfc437e5ae3"
+    },
+    {
+      "file": "precision_initial.jsonl.gz.part004",
+      "bytes": 4194304,
+      "sha256": "dff195eba7839eb3ca8daf24fefb867fdc94db1af16265db78bc075ef1afa901"
+    },
+    {
+      "file": "precision_initial.jsonl.gz.part005",
+      "bytes": 4194304,
+      "sha256": "de461eec5f48fda455b290355f5b0e87b4ce41db1c7e55c653bc723a4c3298e8"
+    },
+    {
+      "file": "precision_initial.jsonl.gz.part006",
+      "bytes": 4194304,
+      "sha256": "37487177967ba9ec0b453e12beeea151f775dd4ee2665bb8014f773ebe952ee9"
+    },
+    {
+      "file": "precision_initial.jsonl.gz.part007",
+      "bytes": 4194304,
+      "sha256": "ffc3d78889ffa5d09e8608c2846967adefc891484d3492c9012bfcb9a4068603"
+    },
+    {
+      "file": "precision_initial.jsonl.gz.part008",
+      "bytes": 4194304,
+      "sha256": "86d41a25e93ff08896deafc381dd8e08247ee9eb243a29b77dbdda342b4db231"
+    },
+    {
+      "file": "precision_initial.jsonl.gz.part009",
+      "bytes": 4194304,
+      "sha256": "817bcaf0c8ea43712f261c7b2789c7dfc09f8e6d8a83099bd4a1a100dccb5daf"
+    },
+    {
+      "file": "precision_initial.jsonl.gz.part010",
+      "bytes": 4194304,
+      "sha256": "5b232d044e435f82a26f1f4c166f33b9bde130c81a13b78c5e0dff3cbfadae98"
+    },
+    {
+      "file": "precision_initial.jsonl.gz.part011",
+      "bytes": 469273,
+      "sha256": "18b38e691d0de92779657a89c92bff23d5d1fbdc1165616f544e9dc0cfe75821"
+    }
+  ]
+}

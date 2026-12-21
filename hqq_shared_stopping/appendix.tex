@@ -1,0 +1,703 @@
+\section{Data, Models, and Execution}
+\label{app:settings}
+The development set contains 32 targets per dataset: document QA from
+HotpotQA \citep{yang2018hotpotqa}, MuSiQue \citep{trivedi2022musique},
+TriviaQA \citep{joshi2017triviaqa}, and SQuAD \citep{rajpurkar2016squad};
+arithmetic from GSM8K \citep{cobbe2021gsm8k}; and verifiable instructions
+from Instruction-Following Evaluation (IFEval; \citealp{zhou2023ifeval}).
+The QA and arithmetic development examples use training partitions; IFEval
+uses a development allocation from its public prompts. Each target has two
+companions, giving 576 source requests. The selection seed is 609152.
+These development results are not test accuracy estimates.
+
+The five checkpoints are Llama-3.1-8B-Instruct
+\citep{grattafiori2024llama3}, Qwen3-8B \citep{yang2025qwen3},
+Mistral-7B-Instruct-v0.3 \citep{mistral2024v03}, Phi-4
+\citep{abdin2024phi4}, and OLMo-2-0425-1B-Instruct
+\citep{olmo2025oneb}. OLMo is a smaller comparison, not a matched-size model.
+The respective revision prefixes are \texttt{0e9e39f249a1},
+\texttt{b968826d9c46}, \texttt{c170c708c41d},
+\texttt{2db69c1c3e91}, and \texttt{48d788eca847}; the artifact records full
+revisions. All methods use the same checkpoint and tokenizer for a model.
+Qwen thinking is disabled. We use greedy Transformers generation
+\citep{wolf2020transformers}, BF16 model weights, and each model's EOS IDs.
+
+Document QA prompts supply the selected documents and request a short answer
+without explanation. Arithmetic prompts request reasoning followed by a
+numerical answer after \texttt{\#\#\#\#}. IFEval preserves its supplied
+instruction constraints. The input cap is 8,192 tokens, or 4,096 for OLMo;
+overflow retains the prescribed equal head/tail portions. Only TriviaQA
+targets are truncated: 15, 16, 18, 15, and 21 of 32 for the models listed
+above. The corresponding companion counts are 35, 36, 38, 35, and 44 of 64.
+Output caps are 64 for QA, 512 for arithmetic, and 1,024 for IFEval.
+Our test set uses GSM8K's official test split and HotpotQA's official validation
+split with distractor documents, with the exclusions stated in the main text.
+Development and test denote their roles in our study, not a random split of a
+single dataset. Development observations motivated including fixed four
+updates; the test set evaluates the frozen baseline and the causal role of
+stopping counts. Appendix~\ref{app:budget-choice} reports that choice's basis.
+Models reuse questions within each study.
+
+The standard path is an explicit HQQ-backed quantized cache with axes 1/1;
+HQQ is an opt-in backend, not the default Quanto backend. The source archive
+provides a minimal public-API example; the full collector additionally
+implements the explicit-mask and causal controls described here.
+The axes matter: for a contiguous cache of shape $[2,8,128,128]$ and group
+size 64, HQQ's axis-0 reshape puts values from both requests in every one of
+4,096 groups. Axis 1 puts each group within a request. This index-mapping
+check explains why our isolation of stopping applies to axes 1/1; it is not
+a generation result for the default axes 0/0.
+
+The controlled cache study uses PyTorch 2.7.0+cu126 \citep{paszke2019pytorch},
+Transformers 5.17.0,
+HQQ 0.2.8.post1 at revision \texttt{d88a488ec8aa}, and Optimum Quanto 0.2.7.
+HQQ uses axis 1, group size 64, residual capacity 128, proximal exponent 0.7,
+initial penalty 10, multiplier 1.01, and at most 20 updates. The native CUDA
+optimizer casts cache inputs to FP16 for fitting; interventions preserve its
+actual reductions, casts, and endpoint convention. Quanto uses four bits,
+key/value axes 0/0, group size 64, and residual capacity 128 through the
+Transformers Quanto cache adapter. HQQ uses axes 1/1; axis conventions belong
+to their respective backends, not a shared grouping specification.
+
+The development controlled study ran on H100; test-set generation
+and tensor costs ran on RTX A6000, retaining batch sizes,
+precision, prompts, and length caps. The controlled study uses an explicit
+attention-mask path for every method. Included cases require complete records,
+matching first target logits, and matching initial raw target cache inputs.
+All 384 prespecified test-set model--question pairs are represented in the
+final analysis, with the same targets and companions as the frozen allocation.
+No pair was excluded or replaced, and each completed pair is counted once.
+The hardware groups are not compared for speed.
+
+\paragraph{Companions, padding, and termination.}
+Test-set candidates are ranked by SHA256 of the selection seed 917503,
+dataset, source ID, and normalized-question hash. After the reported overlap
+exclusions, the first $3N$ eligible examples in each dataset supply $N$
+targets followed by two distinct companions per target. Companions are from
+the same dataset, are not reused as targets, and are fixed before any output
+is observed. Each model uses its native chat template with generation prompt,
+the fixed date string 15 Sep 2026, and the recorded thinking setting.
+After prescribed truncation, both two-request batches are left-padded to the
+maximum token length across $q,a,b$. Position IDs come from the cumulative
+attention mask, with masked positions set to 1. A finished companion remains
+in the fixed batch and receives padding tokens while the target continues;
+its row is not removed from compression. Each recorded answer is clipped
+at its own first EOS or output cap.
+
+\paragraph{Prompts and scoring.}
+\label{app:scoring}
+The arithmetic template is ``Solve the following math problem. Explain your
+reasoning, then put the final numerical answer after `\#\#\#\#'.'' followed by
+the question. QA asks for the shortest answer without explanation, followed
+by numbered documents, the question, and an answer prefix. Exact templates,
+rendered prompts, input token IDs, and hashes are supplied with the records.
+
+Official GSM8K scoring uses the upstream \texttt{extract\_answer} and
+\texttt{is\_correct} functions at revision \texttt{3101c7d50724}. It matches
+the first \texttt{\#\#\#\#} followed by one space and a signed sequence of
+digits, decimal points, or commas, removes commas, and compares the resulting
+string with the reference. Missing matches fail this strict score. Thus
+\texttt{Answer: 6} or \texttt{\#\#\#\# \$6} can fail despite an asserted 6.
+HotpotQA uses its answer EM/F1 functions at revision \texttt{3635853403a8},
+with lowercasing and removal of articles, punctuation, and redundant whitespace.
+Other development tasks use pinned upstream scoring functions;
+IFEval pass means all prompt constraints pass its strict checks.
+
+The separate numerical extractor accepts marked answers, boxed expressions,
+explicit answer clauses, and responses consisting only of a number and an
+accepted unit. It normalizes supported formatting and fractions and requires
+all recognized assertions to agree. No recognized assertion or conflicting
+values leave the answer unresolved. Only then is the value compared with the
+reference, so extraction cannot choose the reference-matching candidate.
+It does not check units or all reasoning. Output text comparison removes
+special tokens and outer whitespace only; token-ID comparison retains EOS.
+
+\paragraph{Choice of the fixed budget.}
+\label{app:budget-choice}
+Fixed 4 was a development-informed baseline, not the output of a prespecified
+optimization or noninferiority rule. An earlier comparison reused all 192
+development questions in source-order, shuffled and length-sorted batches of
+four, testing no optimization and fixed 2/4/8/20 alongside native HQQ,
+request-local stopping, BF16 and Quanto. Table~\ref{tab:budget-development}
+reports each model and task without pooling their different metrics.
+Qwen fixed 4 exceeded native by 1.04 percentage points on GSM8K's strict
+score and 2.08 on IFEval, at lower compression cost. The corresponding
+Llama GSM8K score fell by 1.04 points. Qwen MuSiQue F1 rose by 0.29 points
+while exact match fell by 1.04 points. These mixed observations motivated
+inclusion before test generation; no accuracy-loss tolerance or combined
+quality/cost objective was specified. No claim that four is optimal follows.
+No optimization and fixed 20 remain test comparators.
+\input{tables/reviewer_development}
+
+\input{tables/integrity_models_20260917}
+\input{tables/integrity_datasets_20260917}
+
+\section{Intervention and Preservation}
+\label{app:preservation}
+For each layer and compression-call index, the two native runs supply a
+stopping count. Tracing must preserve the unmodified output. Replaying the
+run's own count must preserve its cache fingerprints and answer; otherwise,
+the intervention would not encode the original stopping behavior. The cross
+replay uses the corresponding other run's count without changing any update
+formula. Restoration checks that instrumenting a model has not left persistent
+state. Failure of a control or exhaustion of the donor schedule before the
+target ends precludes a full-transfer claim.
+
+The test-set records include 170 text-changing pairs, with all 170 passing
+bidirectional transfer.
+
+The stored target fingerprints cover raw and reconstructed cache tensors at
+every recorded event, including rolling recompression and masked padding
+positions consumed by the optimizer. They hash contiguous FP32-converted
+representations rather than storing every tensor. Thus offline verification
+checks records and count use, not a fresh hidden-state computation. Exact
+cache transfer and token/EOS transfer are required together. An equal cache
+hash or equal first token alone is insufficient.
+
+For update index $j=0,\ldots$, the legacy penalty is
+$\beta_j=10(1.01)^j$. This predetermined schedule is part of $F_{g,j}$ in
+Equation~(1), not a statistic of companion requests. The group's scale and
+zero point initialize $z_g(0)$; scale stays fixed during the legacy proximal
+updates. Each step reconstructs from the current parameters, computes its
+local proximal residual, and updates zero points by a group-local mean.
+The separate tensor-wide error reduction controls continuation. The replay
+adapter preserves the step function, casts, penalty schedule, and retained
+final update, replacing only the continuation decision with the recorded count.
+
+Let $\pi_r(C)$ project cache state $C$ to all values needed for request $r$'s
+future reads and writes, including quantization metadata, residual buffers,
+positions, and index maps. A sufficient condition for cache transformation
+$T$ to preserve separation is
+\begin{equation}
+ \pi_r(C)=\pi_r(C')\ \Longrightarrow\
+ \pi_r(T(C))=\pi_r(T(C')).
+\end{equation}
+Assume equal target prefill state, matched numerical execution, a residual
+trigger determined by target progress, and greedy decoding or common random
+draws. Equal target cache state produces equal target logits and appended
+values; applying the condition preserves equality after the next compression.
+Induction gives equal continuations to EOS or the cap. Fixed counts satisfy
+the endpoint part when initialization, updates, and reconstruction are local.
+Request-local stopping applies the native test separately to each request's
+padded cache tensor. Equivalence to isolated compression requires identical
+tensor values, padding, and reduction arithmetic, including active-index
+handling; it does not imply equality with an unpadded singleton run. This
+argument does not guarantee separation under arbitrary kernel or layout changes.
+
+\paragraph{Stopping rules in pseudocode.}
+For each update, reconstruct using the current parameters, then update the
+zero points. Compute the error from the earlier reconstruction. Native HQQ
+compares the mean over all requests with the previous minimum; request-local
+stopping compares one mean per request, including its padding positions.
+Both retain the new zero points even when the error fails to improve.
+Fixed $k$ uses the same update but omits the error test:
+\begin{quote}\small\ttfamily
+initialize; best = infinity\\
+for j = 0, ..., limit - 1:\\
+\hspace*{1em}reconstruct current values\\
+\hspace*{1em}update unfrozen zero points\\
+\hspace*{1em}if fixed budget: continue\\
+\hspace*{1em}e = mean absolute error\\
+\hspace*{1em}if e < best: best = e\\
+\hspace*{1em}else: stop or freeze request
+\end{quote}
+The limit is $k$ for fixed updates and 20 otherwise. The masked request-local
+loop executes all 20 steps, leaving frozen states unchanged. This is distinct
+from compacting active requests or adding a host check to exit the full loop.
+The upstream source also provides a no-early-stop optimizer; fixed iteration
+counts are a simple existing strategy, not a new quantization algorithm.
+That upstream variant uses different precision and step defaults, whereas
+our fixed-count control preserves the legacy step.
+
+\paragraph{Stopping precision and reconstruction magnitude.}
+\label{app:stop-statistics}
+We record every local update through the 20-update cap at initial compression
+for all 384 original test pairs, including unchanged answers. Initial
+raw target tensors and first logits agree across companions. All native
+initial reconstructions exactly match their original recorded fingerprints.
+
+The scalar precision ablation replaces
+\texttt{abs(W-Wr).mean().float()} with
+\texttt{abs(W-Wr).mean(dtype=float32)}. Subtraction, absolute values, local
+FP16 updates, initialization, packing, BF16 metadata conversion and the final
+update retained after a failed test are unchanged. Thus we change the stopping
+statistic, not the quantization update precision. Shared and per-request
+FP16/FP32 counts are read from the same 20-step local trajectories.
+Target per-request error trajectories and counts match across companions in
+all 26,112 initial comparisons, in both scalar precisions. This is an
+initial-call diagnostic, not a new request-local generation comparison.
+
+Across the two companion conditions, 32,873 of 52,224 native initial calls
+fail the strict improvement test; 32,870 stop on equal FP16 errors. At 32,851
+of those ties, the FP32 mean still improves over its earlier minimum.
+The FP32 rule continues beyond the native endpoint in 28,798 of the tied
+calls. All 4,053 improving ties that do not continue have already reached
+the 20-update cap under both rules; they are not early terminations.
+Thus scalar resolution often truncates an improving recorded trajectory;
+higher precision still uses a shared stopping decision.
+
+Full FP32 generation covers all 256 original test arithmetic pairs, with
+native answers taken from the unchanged core records. The earlier 32
+input-selected arithmetic pairs are repeated exactly and counted once.
+QA retains the earlier 32 pairs (16 questions per model), selected by input-ID
+hash before ablation generation. Original prompts, companions, batch size two,
+precision, residual capacity and 512/64-token output caps are retained.
+The complete arithmetic run adds 512 target answers and records actual cache
+norms during initial and rolling compression. Stock-native, FP32-repeat and
+BF16 controls pass on the longest input per model; all 64 repeated arithmetic
+answers, their traces and cache fingerprints exactly match the earlier subset.
+The prior 128 native subset answers also match the immutable original study.
+Initial counts agree with those used in generation. These diagnostics reuse
+test inputs; they are not an independent accuracy evaluation.
+\input{tables/reviewer_precision}
+
+For a matched raw target $X$ and its reconstructed caches $\widehat X_A$ and
+$\widehat X_B$, we measure the companion difference
+$d=\|\widehat X_A-\widehat X_B\|_2/\|X\|_2$ and each condition's quantization
+error $e_w=\|\widehat X_w-X\|_2/\|X\|_2$. Norms use actual reconstructed BF16
+values, converted to FP32, including padded positions; they are not inferred
+from hashes. Table~\ref{tab:precision-norms} separates the difference between
+conditions from their error relative to the uncompressed target.
+The median $d$ over all calls is zero in every stratum, so we report nonzero
+medians with their denominators in Table~\ref{tab:precision}.
+\input{tables/reviewer_precision_norms}
+
+A large reduction in differing calls does not mean most requests become
+unperturbed. With FP32, 189/256 arithmetic pairs still have at least one
+different initial cache; 106 of these change answers. Another 23/67 pairs
+with initial cache agreement change answers after rolling recompression
+(Table~\ref{tab:precision-pairs}). Before the first output-token difference,
+174 rolling calls have identical raw target inputs but different update counts
+and reconstructed caches. We distinguish these from cache differences after
+output histories diverge and restrict comparisons to both target lifetimes.
+\input{tables/reviewer_precision_pairs}
+
+The initially agreeing cohorts differ between models: 13 Llama and 54 Qwen
+questions remain, with median answer lengths of 170 and 251.5 tokens.
+Later recompression occurs in 12/13 and 54/54 pairs. Before any output
+difference, equal raw inputs yield different reconstructed caches in 12/13
+and 44/54 pairs, yet only 1/13 and 22/54 change answers. Thus Llama also
+experiences later perturbations without usually changing tokens. These unequal cohorts, conditioned on initial agreement, and different
+models do not isolate why a cache
+perturbation changes an answer; longer generation is descriptive exposure,
+not an established explanation of the model gap.
+
+Overall, 95 arithmetic pairs change answers under both scalar precisions,
+74 only under native FP16, 34 only under FP32, and 53 under neither. The net
+reduction from 169 to 129 is not a monotonic improvement for every question.
+Confirmed numerical-correctness changes are 8/246 resolved pairs under native
+and 7/248 under FP32. Neither these counts nor reconstruction norms establish
+an answer-quality or latency advantage.
+
+For illustration, Qwen's GSM8K test item 147 has identical initial caches
+under FP32. After 128 generated tokens, the second layer's value-cache update
+uses 20 versus 17 iterations on identical target inputs, giving a relative
+reconstruction difference of $2.44\times10^{-4}$. The first token difference
+appears at position 234; both final numbers remain correct. This example is
+selected after analysis by the first input-ID hash among the 23 such pairs,
+not used to estimate their frequency.
+
+Both models use the original cache-study runtime on RTX A6000. The earlier
+24-pair Qwen prefix from a shared device matches the complete initial-call
+rerun and remains excluded from its 384-pair totals.
+
+\paragraph{What additional updates improve.}
+Table~\ref{tab:endpoints} measures actual initial-cache reconstructions after
+0, 2, 4, 8 and 20 legacy updates on the earlier 64 input-selected pairs.
+Here zero retains legacy FP16 initialization and differs from disabling
+optimization. Fixed 20 has lower relative $L_2$ and mean absolute error than
+fixed 4 in all 4,352 matched target calls. For example, median relative $L_2$
+error falls from 10.416\% to 10.337\% for Llama arithmetic and from 11.724\%
+to 11.440\% for Qwen arithmetic. The improvement is modest and does not imply
+better answers. This supports retaining the original 20-update budget when
+removing the shared early-stop test without tuning a smaller budget.
+\input{tables/reviewer_endpoints}
+
+\paragraph{Padding with fixed attended values.}
+We hold BF16 attended tensors of shape $[2,8,128,128]$ fixed for 16 seeds,
+prepend 0, 32, 128 or 512 padding positions, and retain axis-1 groups of 64.
+Padding is either zero or a repeated per-head vector, generated once per seed.
+We compare each nonzero length with its unpadded counterpart on the target's
+attended reconstruction: 96 comparisons per method from 16 tensors, two
+patterns and three lengths. Request-local stopping changes the target count
+and attended reconstruction in 58/96 comparisons (24/48 zero-padding;
+34/48 repeated-vector), whereas fixed 20 changes neither in any comparison.
+Equal target counts always give equal attended reconstructions. This is a
+tensor-level mechanism check: these synthetic padding values and correlated
+comparisons do not estimate a serving failure rate. It adds no padding-aware
+repair or answer-quality claim.
+
+\section{Test-Set Quality and Coverage}
+\label{app:quality}
+The test-set seven-method comparison has 128 arithmetic and 64 QA targets
+per model with two companions. Official arithmetic parsing, explicit final
+numbers, QA F1, and exact match remain separate. We average the two companions
+within a target for quality comparisons; they are not independent samples.
+Table~\ref{tab:prospective-quality} reports all methods. The numerical bounds
+assign unresolved assertions either zero or one correctness, without claiming
+that a valid final number verifies the reasoning.
+Unresolved answers lack a unique explicit final number; they are not known
+errors (Appendix~\ref{app:scoring}). Table~\ref{tab:compression} separately
+reports tensor-compression times, which are not generation latency.
+
+Request-local stopping preserves termination on the same padded request tensor,
+but the data
+do not establish that this is more accurate than a fixed count.
+On test-set Llama arithmetic, its final-number accuracy is bounded by
+84.38--89.06\%, versus 86.72--90.62\% for fixed 4 and 87.50--91.41\%
+for fixed 20. These bounds are not confidence intervals. Neither native nor
+repaired HQQ consistently improves over BF16 across models and tasks.
+The paired comparisons below include Qwen and Quanto.
+
+\input{tables/reviewer_correctness_cases}
+Table~\ref{tab:correctness-cases} gives all eight confirmed changes under the
+fixed companion ordering A to B: Llama has four correct-to-wrong and two
+wrong-to-correct pairs; Qwen has one in each direction. A and B have no
+intrinsic quality ordering. Complete questions, both outputs and extractor
+anchors are supplied, including the two Qwen cases where boxes or currency
+formatting differ. These are final-number checks, not reasoning judgments.
+
+\input{tables/pass_value_transitions}
+
+The official math judgment changes in 9/128 Llama pairs and 7/128 Qwen pairs,
+totaling 16/256; neither model changes the official QA judgment.
+This criterion requires the correct number after the prescribed
+\texttt{\#\#\#\#} marker: \texttt{Answer: 6} fails even when 6 is correct.
+The separate final-number extractor does not require that marker.
+
+Table~\ref{tab:pass-value-transitions} connects the two numerical endpoints.
+Of nine pairs with changed final values, six change both official pass and
+final-number correctness. Two change final-number correctness while official
+pass stays unchanged, and one changes between two incorrect values with
+unchanged official pass. Five additional official changes retain the same
+resolved number, and five involve an unresolved side. These categories
+explain all 16 official changes without treating extraction failure as a
+known numerical error.
+\input{tables/strengthening_quality_20260917}
+Llama's six compressed methods share HotpotQA F1 69.82 because every paired
+answer has the same F1 as native HQQ, not because all outputs are identical.
+Against native, no optimization changes six of 128 answer strings, fixed 4
+and request-local change two each, and Quanto changes four; fixed 20 changes
+none. The individual token and text records distinguish these cases.
+\input{tables/strengthening_rate_intervals_20260917}
+
+Table~\ref{tab:prospective-rate-intervals} reports companion-dependent change
+rates among all targets. Unlike Table~\ref{tab:prospective}, its correctness-change
+denominator includes unresolved pairs. Within each model and task, descriptive
+95\% percentile intervals use 2,000 bootstrap resamples of target questions,
+keeping both companion conditions together. They are unadjusted for multiple
+comparisons and do not account for all semantic dependence between questions.
+A zero-event interval is not a population risk bound.
+The official scorer is unchanged; the explicit-number extractor's patterns
+are reference-blind and frozen before collection.
+
+\section{Complete Compression Cost}
+\label{app:cost}
+\paragraph{Actual initial KV tensors.}
+Table~\ref{tab:actual-cost} measures complete compression on model-produced
+inputs. Before collection, we select two test questions per model/task by
+hashing input IDs, without inspecting answers. For both companions we capture
+keys and values from the first, middle and last layers: eight model/question
+pairs yield 96 batch tensors. All initial target logits and raw/reconstructed
+cache hashes match the original diagnostic. Native counts and fixed-20
+reconstruction checks are collected outside timing; timed paths have no
+tracing. Two warmups precede nine synchronized wall-time measurements with
+shuffled method order. No foreign process was observed on either timing GPU;
+the two models use separate devices, with shared CPU and bus resources.
+\input{tables/reviewer_actual_cost}
+
+Native counts range from 9 to 20, with 59/96 below the cap. Fixed 20 is
+15.4\% slower for Llama QA but faster in the other three strata. No
+optimization is substantially cheaper. This small initial-cache sample does
+not establish a general speed ranking, rolling-compression cost or generation
+latency. Nor does it establish that optimization is necessary for answer
+quality: its reconstruction objective and answer correctness are distinct.
+All 2,592 timings, input bindings and the full count histogram are supplied.
+
+\paragraph{Synthetic tensor conditions.}
+Table~\ref{tab:compression} compares complete four-bit compression on 36
+conditions. The design crosses batch sizes 2/4/8, eight heads, head dimension
+128, lengths 128/512/2048, BF16/FP16, and two synthetic distributions. Normal
+inputs are standard Gaussian samples. Heterogeneous inputs scale successive
+requests cyclically by 0.125/0.5/2/8, then multiply every 257th flattened entry,
+starting at zero, by four, before casting to the input dtype. Every timing
+input matches its hash in the frozen condition manifest. Two warmups precede
+nine synchronized measurements per method and condition, with fixed method-order
+seeds. No other GPU compute process was observed on the RTX A6000 timing device;
+the CPU remained shared.
+\input{tables/integrity_compression_20260917}
+
+Time includes initialization, optimization, packing, and metadata conversion;
+input loading is excluded. Request-local stopping uses the same implementation
+as the test-set quality/control study: the full 20-update loop runs on all
+rows, while device masks freeze each request's final state without reading
+stopping flags on the host. Fixed-20 timing excludes unused diagnostic
+initialization. Matched controls verified identical compressed outputs and
+reconstructions to the quality evaluation implementation; the two implementations
+need not have equal latency.
+
+Geometric means of condition medians are \LocalMs{} ms for request-local
+stopping, \NativeMs{} ms for native HQQ, \FixedFourMs{} ms for fixed 4, and
+\FixedTwentyMs{} ms for fixed 20. Quanto is faster in this benchmark.
+Across conditions, the median within-condition absolute deviation divided
+by the timing median is 0.76\% for native, 1.50\% for fixed 4, 0.79\% for
+fixed 20 and 0.45\% for request-local. Raw repetitions are supplied.
+Native performs a scalar continuation check at each iteration, whereas the
+fixed loop omits it; thus more updates need not imply more time. The relative
+cost of that check is not separately measured. Synthetic distributions do
+not establish real-cache iteration counts or serving latency.
+A separate optimizer-only benchmark also evaluates early exit by compacting
+active requests. Across its 36 four-bit conditions, this costs 6.0038 ms,
+versus 9.4352 ms for the masked loop and 5.9445 ms for fixed 20. The artifact
+includes all 72 two-/four-bit conditions and periodic host-check variants.
+These exclude initialization and packing, so they cannot be compared directly
+with the complete-compression times above or establish generation speed.
+
+All methods store 28.125\% of the original tensor payload, including codes
+and reconstruction metadata. This excludes model weights and temporary
+workspace; these measurements establish neither total-model memory savings
+nor end-to-end generation speed.
+
+\paragraph{Boundary under natural rebatching.}
+\label{app:rebatch-tasks}
+\input{tables/reviewer_rebatch}
+Table~\ref{tab:rebatch} reports both rearrangements of the development set.
+Each method's per-model, per-task pairing counts, first differing token
+positions, score changes, and all 10,368 outputs are supplied. Ordinary padding
+and default attention allow numerical effects in addition to stopping changes.
+For shuffled layouts, native/fixed-4 discordant counts are 25 native-only and
+six fixed-4-only changes; for length sorting they are 21 and eight.
+For native/request-local the corresponding counts are 23/six and 16/ten.
+Questions are linked by batch membership and shared source documents; each
+model/task forms one connected component. Treating all 384 comparisons as
+independent McNemar trials would understate dependence. Each development
+layout has only one realization; the separate test-set replication below
+uses six shuffle seeds.
+
+Table~\ref{tab:rebatch} separates long-answer arithmetic and instruction
+following from short QA for every method. Native changes 115/128 long-answer
+texts after shuffling and 111/128 after sorting, compared with 74/128 and
+82/128 for BF16, and 99/128 and 102/128 for fixed 20. Short-answer changes
+are not uniformly lower with repairs: sorted fixed 20 changes 14/256, versus
+11/256 for native. These task categories follow prompts, not observed lengths.
+Table~\ref{tab:rebatch-correctness} compares all methods' arithmetic correctness
+changes. The native/fixed-20 counts are three/one under each rearrangement,
+with different unresolved coverage. String changes greatly outnumber confirmed
+correctness changes; neither metric establishes an average accuracy loss.
+First-token differences also occur, which the controlled study excludes.
+\input{tables/reviewer_rebatch_correctness}
+
+\paragraph{Test-set replication across shuffle seeds.}
+We reuse the frozen 128 arithmetic and 64 QA test questions per model,
+batching four questions within each task with natural left padding and
+stock scaled dot-product attention (SDPA). BF16, native HQQ and fixed 20 run source order, length sorting
+and six hash-derived shuffles: 9,216 answers. Prompts, model revisions,
+BF16 weights, HQQ groups and the 512/64-token caps are unchanged. The inputs,
+seeds, methods and primary contrast are fixed before these runs. Fixed 20
+retains the original maximum budget without fitting a smaller count.
+Every question appears once per model, method and layout. Each worker's
+longest-input controls require repeated outputs and first-logit agreement
+across methods; common controls also agree across workers.
+\input{tables/reviewer_test_rebatch}
+
+Each method is compared with its own source-order answers. The sole primary
+contrast is the seed-level native-minus-fixed-20 text-change fraction, pooling
+the two models and all 192 questions. Its mean is 8.38 percentage points
+(range 5.73 to 13.02); a two-sided enumeration of all 64 sign assignments
+gives $p=0.03125$ under symmetric seed-level differences. This is conditional
+on the fixed questions and models, not a question-independent test or an
+isolated causal effect of stopping. Length sorting, task/quality breakdowns
+and all other metrics are descriptive. Source questions are reused across
+seeds; this is a new batching comparison, not an untouched accuracy holdout.
+
+Table~\ref{tab:test-rebatch} also reports confirmed arithmetic correctness
+changes, retaining unresolved pairs. Table~\ref{tab:test-quality} separates text changes by model/task and compares
+answer quality over all eight layouts. These repetitions do not establish
+quality superiority. Per-model/task changes, output lengths, capped answers,
+first-token differences and all individual results accompany the artifact.
+\input{tables/reviewer_test_quality}
+
+\paragraph{Additional repair studies with negative outcomes.}
+We also tested key/value-specific budgets and optimizing only appended cache
+entries, with uniform budgets 0/2/4/8/20 and reference methods. This separate
+study collected 6,912 answers across two models on 256 arithmetic and 128 QA
+questions. The prespecified primary contrast was Qwen arithmetic correctness
+with four key updates and no value updates versus no optimization. Its
+2.73-point increase did not meet the 0.05 criterion ($p=0.05868$), and its
+uncertainty bounds included losses when unresolved answers were retained.
+The artifact retains all
+40 contrasts, including the 39 descriptive secondary comparisons. It does
+not establish a practical advantage for an adaptive repair.
+A separate 864-call implementation study compares six execution paths under
+natural and fixed-token replay generation, including warmups. Its 24 plans
+reuse 48 questions across two models, with only two measured calls per
+plan/method/mode. Neither study supports a general quality or latency ranking;
+their recorded paired endpoints, timings and analysis procedures are supplied.
+
+\section{Weight-Compression Invocation Partition}
+\label{app:weights}
+TorchAO's released Llama example can concatenate query/key/value projection
+weights before applying HQQ \citep{torchao2026qkv}. Its inspected HQQ
+weight-only path invokes the same quantizer \citep{torchao2026hqq}.
+We compare that function on concatenated or separate Q/K/V matrices, preserving
+their values and every 64-element group. Concatenation is along output rows
+with axis-1 quantization, so groups are not mixed. The relevant quantization
+functions are unchanged between the inspected revision and version 0.13.
+This is source and numerical-function evidence, not a complete
+TorchAO deployment test. Some public kernels instead concatenate already
+quantized packets; they are not counted as affected paths.
+
+For whole-model evaluation, we quantize the seven Transformer linear weights
+per block, retaining embeddings, normalization, and output-head weights.
+We reconstruct every method with the same FP32 affine expression followed
+by a BF16 cast and run the same unfused BF16 model and cache. Neither int4
+kernel speed nor physical memory savings are measured.
+
+\paragraph{Three-model weight-compression evaluation.}
+We sample 256 GSM8K test and 128 HotpotQA validation questions before generation,
+excluding all prior source IDs and normalized-question hashes found in the
+recorded exposure scan. Hash ranking with seed 922451 selects from 679 eligible
+arithmetic and 4,790 eligible QA questions. These exclusions are at the question
+level, not the document or pretraining level. All three models answer the same
+384 questions: Llama-3.1-8B-Instruct, Qwen3-8B with thinking disabled, and
+Mistral-7B-Instruct-v0.3, at the revisions in Appendix~\ref{app:settings}.
+The 1,152 native model--question comparisons are not independent questions.
+
+Each model runs BF16, native separate, native joint, no optimization, and fixed
+2/4/8/20, giving 9,216 answers in 2,304 four-question generation calls. The
+paired native methods use identical tokenized batches, prompts, greedy decoding,
+and output caps of 512 arithmetic or 64 QA tokens. No input exceeds the
+8,192-token cap; no input is truncated. All quantized methods use four bits,
+group size 64, the unchanged HQQ update ordering and FP16 fitting defaults,
+and identical BF16 reconstructed-weight inference with an unquantized cache.
+The fixed method order, generated with seed 922452, is BF16, native separate,
+native joint, fixed 8, 2, 4, 20, and no optimization.
+
+Generation uses three RTX A6000 GPUs, PyTorch 2.14.0+cu126, Transformers 5.17.0,
+and scaled dot-product attention. The later weight study uses a separately
+pinned runtime; the completed cache study retains PyTorch 2.7.0. Each paired
+comparison uses one runtime, and results are not a cross-version comparison. This study measures answer dependence,
+not deployment speed or memory savings. Generation resumed after an
+interruption only after matching original and compressed weight hashes and
+runtime metadata and reproducing a continuity check. Previously completed
+outputs were unchanged, and duplicate control outputs were excluded.
+
+\paragraph{Results and controls.}
+\input{tables/weight_fresh_consistency}
+Joint versus separate compression changes 55/96, 77/108, and 64/96 reconstructed
+Q/K/V matrices for Llama, Qwen, and Mistral, respectively. Non-QKV weights agree.
+All 300 matrix-level bidirectional count interventions reproduce the opposite
+packets. All 500 fixed-method layer checks (100 layers, five budgets including
+zero) preserve partition invariance. These checks establish the numerical
+compression mechanism; they are not another answer-level causal replay study.
+
+Arithmetic texts change in 162/256, 184/256, and 208/256 pairs; QA texts change
+in 7/128, 6/128, and 14/128. QA exact-match judgments change in zero, three,
+and three pairs. Confirmed arithmetic correctness changes total seven, three,
+and seven, with both correct-to-wrong and wrong-to-correct transitions
+(Table~\ref{tab:weight-fresh} shows all numerical transitions). Token-sequence and text-change counts
+coincide in this study. Larger text-change counts do not imply that every
+changed answer is a content error.
+
+The unchanged final-number extractor leaves 20, 15, and 200 arithmetic pairs
+with an unresolved side. Mistral has 181 unresolved answers in each native
+condition: 169 of these in separate compression and 165 in joint compression
+reach EOS, so missing recognized final-number assertions are not mainly a
+length-cap effect. In each condition, 166 of the 181 unresolved outputs
+contain the requested answer marker but fail the extractor's accepted syntax.
+For example, a marked number followed by ``miles per hour'' exceeds its
+single-unit grammar; an empty marker supplies no number. Of the remaining
+outputs, separate compression has 13 without recognized answer syntax and
+two with unparsed answer clauses; joint compression has 15 without recognized
+syntax. These automatic syntax categories explain extraction coverage without
+assigning semantic correctness. The frozen extractor and scores are unchanged.
+Unresolved answers are neither counted as wrong nor discarded. The coverage deficit prevents a general accuracy ranking; in
+particular, Mistral's BF16 count of 21 verified correct answers with 218
+unresolved is not an estimate that only 21 answers are correct.
+Table~\ref{tab:weight-fresh-quality} reports all eight methods. The study does
+not establish superiority of adaptive stopping or a universally best fixed
+budget.
+
+Descriptive 95\% percentile intervals use 10,000 bootstrap samples of whole
+four-question batches, with seed 922453 and 64 arithmetic or 32 QA batches
+per model. Resampling is separate by model and task; models sharing questions
+are not pooled as independent samples. The artifact reports all nine registered endpoints and their intervals
+for every model, without multiplicity adjustment.
+Confirmed-correctness intervals describe the observed count only; they do not
+resolve unknown answers. A zero-event interval is not a population upper bound.
+\input{tables/weight_fresh_quality}
+
+\section{Artifact and Verification Scope}
+\label{app:artifact}
+The central cache-study code and verification records are available at \ArtifactURL.
+The accompanying source archive contains all 384 cache test-set pairs, with
+complete output text and token IDs for seven methods, references, scores,
+and count-replay records with cache fingerprints and controls. It also
+contains all 9,216 answers from the three-model weight-compression evaluation,
+including inputs, references, token IDs, scores, batch plans, and quantization
+manifests. Exploratory task-analysis records accompany the verification scripts.
+
+The portable audits check file integrity, allocation completeness, arithmetic
+scores, recorded count transfer, and matrix controls. Original cache/weight QA
+scores are supplied; the new test-rebatch QA answers are rescored with the
+pinned answer EM/F1 functions. These audits operate on saved records; they do
+not regenerate model outputs or hidden states. Cache fingerprints are not
+complete tensors.
+
+The archive supplies executable subset reproduction with pinned inputs,
+model revisions, dependency instructions and explicit-mask/count-replay adapters;
+model checkpoints are obtained separately. Historical source excerpts are
+also retained for inspection. The archive additionally includes
+all development and test natural-rebatching outputs, full arithmetic FP32
+records, measured initial/rolling norms, fixed-budget error curves, padding
+controls and raw complete-compression timing samples, with portable verification. Native two- and four-bit output records for all 960 five-model development
+pairs are also included, allowing the 404/960 and 227/960 text-change totals
+to be recomputed. Other development methods remain outside this extract. New GPU execution
+uses the supplied prompts and requires licensed checkpoints and the recorded runtime. The archive documentation
+provides verification commands and maps each result to its records.
+
+\section{Exploratory Analysis of Task Differences}
+\label{app:task-difference}
+We conduct an exploratory post hoc analysis of the recorded native cache
+and weight outputs to compare math and document-QA sensitivity.
+Table~\ref{tab:task-difference} reports each model and task separately;
+questions are shared across models and are not pooled as independent samples.
+\input{tables/task_difference}
+
+QA prompts supply documents and request only the shortest answer without
+explanation. Math prompts request reasoning followed by a final number.
+Generated lengths include EOS, and medians combine both native conditions
+within a model/task. For each pair we locate the first differing generated
+token, including EOS. Comparing prefixes of 10, 32 and 64 tokens leaves early
+EOS intact; it neither regenerates answers nor equalizes their realized
+lengths. The accompanying records and analysis code supply all thresholds
+and model/task summaries.
+
+In the cache study, QA median length is 5 tokens for both models, while math
+medians are 202 and 266.5. All QA outputs terminate by EOS before the 64-token
+cap; their maximum lengths are 28 and 42. Of the 169 changed math pairs, 94
+first diverge after token 64. A common 64-token comparison still gives 39/128
+and 36/128 changed math pairs versus 0/64 and 1/64 QA pairs. Thus a larger
+output cap alone does not establish the task difference's cause: QA usually
+ends much earlier even inside that common window.
+
+All 128 QA pairs have different initial reconstructed target-cache hashes,
+with identical raw initial target inputs. In 127 of them the complete text
+nevertheless stays unchanged. The low QA text-change count therefore does
+not mean the compressor was unaffected. QA has one initial compression step
+before the target ends and no later recompression. Math includes later
+recompression in 240/256 Llama and 253/256 Qwen native answers. These counts
+exclude compression events after the target has ended. They describe greater
+exposure during longer generation, not an independent intervention on length.
+
+The weight study shows the same length contrast with an unquantized cache:
+math medians are 216, 278 and 249 tokens for Llama, Qwen and Mistral; QA
+medians are 5, 4.5 and 7. Math changes remain more frequent within the first
+64 tokens (80/256, 99/256, 114/256) than QA changes (7/128, 6/128, 14/128).
+Rolling cache recompression therefore cannot by itself explain the pattern
+across both studies. Three Mistral QA answers reach the cap; all other native
+QA answers in the weight study reach EOS. Prompts, task content, answer format,
+length and model behavior remain confounded. More generation offers more
+positions at which changed numerical states can affect the next token, but
+these records do not identify how much of the task difference is caused by
+length or establish that document grounding itself protects consistency.

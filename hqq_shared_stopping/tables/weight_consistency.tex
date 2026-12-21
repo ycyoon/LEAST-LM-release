@@ -1,0 +1,16 @@
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{lrrr}
+\toprule
+Model & Q/K/V weights & Math text & QA text \\
+\midrule
+Llama & 55/96 & 13/24 & 0/24 \\
+Qwen & 77/108 & 18/24 & 0/24 \\
+\bottomrule
+\end{tabular}
+\caption{Changes under joint versus separate four-bit HQQ weight compression.
+Weights counts changed reconstructed matrices; text counts changed answers
+on reused questions. The inference path is identical in both conditions.}
+\label{tab:weight-consistency}
+\end{table}

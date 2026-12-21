@@ -1,0 +1,71 @@
+{
+  "seed": 310909,
+  "output_root": "artifacts/phase31/rolling",
+  "upstream_root": "artifacts/phase31/upstream/kivi",
+  "upstream_manifest": "artifacts/phase31/upstream/manifest.json",
+  "extension_dir": "/tmp/least-phase31-native",
+  "group_size": 32,
+  "residual_length": 128,
+  "num_heads": 32,
+  "model": {
+    "name": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659"
+  },
+  "dtype": "float16",
+  "attention": "sdpa",
+  "torch_threads": 2,
+  "date_string": "08 Sep 2026",
+  "qa_config": "configs/phase31_qa.yaml",
+  "qa_document_ids": [
+    "holdout-0001",
+    "holdout-0002"
+  ],
+  "target_lengths": [
+    4093,
+    8191
+  ],
+  "decode_steps": 384,
+  "ordinary_max_new_tokens": 384,
+  "methods": {
+    "full": {
+      "policy": "full",
+      "bits": 0
+    },
+    "deletion": {
+      "policy": "delete",
+      "bits": 0
+    },
+    "mixed4": {
+      "policy": "mixed",
+      "bits": 4
+    },
+    "split4": {
+      "policy": "split",
+      "bits": 4
+    },
+    "deletion4": {
+      "policy": "delete",
+      "bits": 4
+    }
+  },
+  "fixed_continuation": " This public continuation discusses the evaluation procedure and summarizes the available research evidence.",
+  "length_filler": " Additional public background follows. The research studies language models, compares controlled conditions, and reports measured performance.",
+  "test": {
+    "initial_length": 157,
+    "updates": 272,
+    "kv_heads": 8,
+    "head_dim": 128,
+    "gemv_atol": 0.03,
+    "gemv_rtol": 0.02
+  },
+  "pilot_decode_steps": 16,
+  "minimum_key_flushes": 3,
+  "frozen_manifest": "provenance/phase31_audit/rolling_core.sha256",
+  "reproduction_case_ids": [
+    "holdout-0001-n4093"
+  ],
+  "runtime_files": [
+    "scripts/phase31_lifecycle.py",
+    "scripts/phase31_rolling.py"
+  ]
+}

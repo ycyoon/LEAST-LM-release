@@ -1,0 +1,42 @@
+{
+  "llama8b:native_separate": {
+    "no_recognized_answer_syntax": 11,
+    "total": 12,
+    "ends_at_eos": 1,
+    "marker_present_but_not_parsed": 1
+  },
+  "llama8b:native_fused": {
+    "no_recognized_answer_syntax": 11,
+    "total": 13,
+    "ends_at_eos": 3,
+    "answer_clause_present_but_not_parsed": 1,
+    "marker_present_but_not_parsed": 1
+  },
+  "qwen8b:native_separate": {
+    "no_recognized_answer_syntax": 5,
+    "total": 11,
+    "ends_at_eos": 4,
+    "marker_present_but_not_parsed": 6
+  },
+  "qwen8b:native_fused": {
+    "no_recognized_answer_syntax": 6,
+    "total": 13,
+    "ends_at_eos": 5,
+    "marker_present_but_not_parsed": 5,
+    "conflicting_recognized_values": 1,
+    "answer_clause_present_but_not_parsed": 1
+  },
+  "mistral7b:native_separate": {
+    "marker_present_but_not_parsed": 166,
+    "total": 181,
+    "ends_at_eos": 169,
+    "no_recognized_answer_syntax": 13,
+    "answer_clause_present_but_not_parsed": 2
+  },
+  "mistral7b:native_fused": {
+    "marker_present_but_not_parsed": 166,
+    "total": 181,
+    "ends_at_eos": 165,
+    "no_recognized_answer_syntax": 15
+  }
+}

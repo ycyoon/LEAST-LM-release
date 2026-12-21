@@ -1,0 +1,20 @@
+\begin{table*}[t]
+\centering
+\small
+\begin{tabular}{lrllrl}
+\toprule
+Model & GSM8K test ID & Assertion A & Assertion B & Reference & A to B \\
+\midrule
+Llama & 439 & \texttt{\#\#\#\# 17} & \texttt{\#\#\#\# 7} & 17 & correct $\to$ wrong \\
+Llama & 1310 & \texttt{\#\#\#\# 64} & \texttt{\#\#\#\# 32} & 64 & correct $\to$ wrong \\
+Llama & 1092 & \texttt{\#\#\#\# 2160} & \texttt{\#\#\#\# 1080} & 1080 & wrong $\to$ correct \\
+Llama & 406 & \texttt{\#\#\#\# 200} & \texttt{\#\#\#\# 120} & 200 & correct $\to$ wrong \\
+Llama & 532 & \texttt{\#\#\#\# 25} & \texttt{\#\#\#\# 35} & 25 & correct $\to$ wrong \\
+Llama & 648 & \texttt{\#\#\#\# 56} & \texttt{\#\#\#\# 54} & 54 & wrong $\to$ correct \\
+Qwen & 769 & \texttt{\#\#\#\# 365} & $\boxed{110}$ & 110 & wrong $\to$ correct \\
+Qwen & 373 & $\boxed{240000}$ & $\boxed{320000}$ & 240000 & correct $\to$ wrong \\
+\bottomrule
+\end{tabular}
+\caption{All eight confirmed cache-test numerical correctness changes. Assertions display the recognized marker or box and normalized number, not the entire answer or its exact currency formatting. Full raw outputs and extraction anchors are included in the artifact. Companion labels A and B are arbitrary; five changes lose correctness and three gain it.}
+\label{tab:correctness-cases}
+\end{table*}

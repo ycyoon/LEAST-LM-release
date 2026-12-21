@@ -1,0 +1,19 @@
+\begin{table*}[t]
+\centering\small
+\begin{tabular}{llrrr}
+\toprule
+Model/task & Measure & BF16 & Native & Fixed 20 \\
+\midrule
+Llama/math & Text $\Delta$ & 50.91 & 79.69 & 69.27 \\
+ & Numeric bounds & 88.18--88.87 & 87.79--89.65 & 87.21--89.45 \\
+Llama/QA & Text $\Delta$ & 1.30 & 5.47 & 4.69 \\
+ & EM/F1 & 55.47/70.24 & 52.54/68.94 & 52.34/69.08 \\
+Qwen/math & Text $\Delta$ & 54.95 & 79.69 & 65.62 \\
+ & Numeric bounds & 90.92--96.48 & 93.65--96.09 & 94.24--96.09 \\
+Qwen/QA & Text $\Delta$ & 3.39 & 5.47 & 4.95 \\
+ & EM/F1 & 48.44/64.89 & 47.85/63.50 & 48.24/63.68 \\
+\bottomrule
+\end{tabular}
+\caption{Test rebatching by model and task (\%). Text $\Delta$ averages changes over six shuffles, with 128 math or 64 QA pairs per model. Quality averages the same questions over all eight layouts. Numeric bounds treat unresolved answers first as wrong, then as correct; they are not confidence intervals. QA gives answer exact match / F1. Repetitions are not independent accuracy samples; no quality superiority is established.}
+\label{tab:test-quality}
+\end{table*}

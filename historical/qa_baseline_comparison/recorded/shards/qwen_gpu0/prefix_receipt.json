@@ -1,0 +1,6 @@
+{
+  "n": 32,
+  "sha256": "d129a597c5f42953636fe91148ae73ddb324608074eaab31a6bfaba4c20f90b4",
+  "status": "Planned stop after 32 complete records; these records form the first canonical test shard.",
+  "next_shard_config": "provenance/qa_baseline_followup_2026-09-10/qwen_gpu7_test_tail.yaml"
+}

@@ -1,0 +1,73 @@
+base_config: configs/base.yaml
+output_root: reproduced
+datasets:
+  development: data/development.jsonl
+  test: data/test.jsonl
+models:
+- qwen
+- llama3b
+device: cpu
+torch_threads: 8
+worlds:
+- 0
+- 1
+max_new_tokens: 32
+methods:
+  fp32:
+    kind: full
+  shared_kivi32:
+    kind: kivi
+    policy: mixed
+    bits: 4
+    group_size: 32
+  partitioned_kivi16:
+    kind: kivi
+    policy: split
+    bits: 4
+    group_size: 16
+  per_token_kivi16:
+    kind: kivi
+    policy: token
+    bits: 4
+    group_size: 16
+  quanto_per_token16:
+    kind: quanto
+    bits: 4
+    group_size: 16
+    residual_length: 128
+  partitioned_kivi32:
+    kind: kivi
+    policy: split
+    bits: 4
+    group_size: 32
+  per_token_kivi32:
+    kind: kivi
+    policy: token
+    bits: 4
+    group_size: 32
+  quanto_per_token32:
+    kind: quanto
+    bits: 4
+    group_size: 32
+    residual_length: 128
+  partitioned_kivi64:
+    kind: kivi
+    policy: split
+    bits: 4
+    group_size: 64
+  per_token_kivi64:
+    kind: kivi
+    policy: token
+    bits: 4
+    group_size: 64
+  quanto_per_token64:
+    kind: quanto
+    bits: 4
+    group_size: 64
+    residual_length: 128
+cuda_memory_fraction: 0.3
+bootstrap_seed: 340913
+bootstrap_draws: 10000
+primary_contrast:
+- partitioned_kivi32
+- quanto_per_token64

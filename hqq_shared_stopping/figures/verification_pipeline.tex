@@ -1,0 +1,12 @@
+\begin{figure*}[t]
+\centering
+\input{figures/verification_pipeline_diagram}
+\caption{Causal verification on the test set for target $q$ with companions $a,b$.
+$\mathbf J_A,\mathbf J_B$ record update counts for each layer and key/value
+compression call.
+Tracing, own-count replay and restoration must reproduce native execution.
+Cross-run replay changes only counts, recomputing caches and answers.
+Full transfer requires all raw/reconstructed cache hashes and output tokens
+to match the opposite run through EOS or the cap, with no missing counts.}
+\label{fig:verification-pipeline}
+\end{figure*}

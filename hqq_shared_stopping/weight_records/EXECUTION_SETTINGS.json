@@ -1,0 +1,108 @@
+{
+  "generation_order": {
+    "llama8b": [
+      "full",
+      "native_separate",
+      "native_fused",
+      "fixed8",
+      "fixed2",
+      "fixed4",
+      "fixed20",
+      "fixed0"
+    ],
+    "qwen8b": [
+      "full",
+      "native_separate",
+      "native_fused",
+      "fixed8",
+      "fixed2",
+      "fixed4",
+      "fixed20",
+      "fixed0"
+    ],
+    "mistral7b": [
+      "full",
+      "native_separate",
+      "native_fused",
+      "fixed8",
+      "fixed2",
+      "fixed4",
+      "fixed20",
+      "fixed0"
+    ]
+  },
+  "method_order_seed": 922452,
+  "generation_runtime": {
+    "torch": "2.14.0+cu126",
+    "transformers": "5.17.0",
+    "GPU": "NVIDIA RTX A6000",
+    "GPUs": 3,
+    "workers_per_GPU": 1
+  },
+  "compression": {
+    "function": "_choose_qparams_and_quantize_affine_hqq",
+    "source_sha256": "ad8a7aec7f5b775a3ac41d54426d3264a81a7d5e7ad140db5a78474785e04d44",
+    "bits": 4,
+    "group_size": 64,
+    "axis": 1,
+    "QKV_partition": "concatenate original weights along output rows before compression, or compress each matrix separately; same original groups",
+    "inference": "split reconstructed joint QKV weights back into the original unfused modules",
+    "internal_solver_dtype": "Original CUDA float16 default; unchanged between methods",
+    "compute_dtype": "bfloat16",
+    "reconstruction": "float32((codes-8)*BF16_scale+BF16_zero) cast to BF16",
+    "unquantized_modules": [
+      "embedding",
+      "normalization",
+      "output_head"
+    ],
+    "quantized_linear_weights_per_block": 7
+  },
+  "allocation": {
+    "seed": 922451,
+    "pool_counts": {
+      "gsm8k": 679,
+      "hotpotqa": 4790
+    },
+    "source_revisions": {
+      "gsm8k": "3101c7d5072418e28b9008a6636bde82a006892c",
+      "hotpotqa": "1908d6afbbead072334abe2965f91bd2709910ab"
+    },
+    "sampling": "SHA256(seed:dataset:source_id:normalized_question_hash), after scanned prior source-ID/question-hash exclusions; deduplicated normalized questions",
+    "batch_order": "source row order within task, batches of four",
+    "maximum_prefill_by_model": {
+      "llama8b": {
+        "layers": 32,
+        "max_prefill": 2452,
+        "truncated": 0
+      },
+      "qwen8b": {
+        "layers": 36,
+        "max_prefill": 2609,
+        "truncated": 0
+      },
+      "mistral7b": {
+        "layers": 32,
+        "max_prefill": 2784,
+        "truncated": 0
+      }
+    },
+    "document_disjoint": false,
+    "prior_exposure_audit_scope": "author-local project records, not pretraining exposure"
+  },
+  "fixed_budget_controls": [
+    0,
+    2,
+    4,
+    8,
+    20
+  ],
+  "statistics": {
+    "seed": 922453,
+    "draws": 10000,
+    "unit": "whole B4 batch by model and dataset",
+    "interval": "95% percentile descriptive bootstrap",
+    "models_share_questions": true,
+    "no_pooled_independence_assumption": true
+  },
+  "scope": "Numerical compressor evaluation and BF16 reconstructed-weight inference; no int4 GEMM, deployment prevalence, speed or physical memory advantage."
+}

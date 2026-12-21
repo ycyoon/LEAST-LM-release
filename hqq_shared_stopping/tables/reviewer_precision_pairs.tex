@@ -1,0 +1,14 @@
+\begin{table}[t]
+\centering\small
+\begin{tabular}{lrr}
+\toprule
+Different initial caches & Llama & Qwen \\
+\midrule
+0 & 1/13 & 22/54 \\
+1--4 & 57/107 & 45/74 \\
+5--16 & 4/8 & -- \\
+\bottomrule
+\end{tabular}
+\caption{FP32 shared stopping in all 256 test math pairs: changed full answers / pairs, grouped by the number of initial cache calls with different target reconstructions. A dash denotes an empty group. Bands are descriptive; initial cache agreement does not exclude later recompression differences.}
+\label{tab:precision-pairs}
+\end{table}

@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{lrrr}
+\toprule
+Numerical outcome & Llama & Qwen & Mistral \\
+\midrule
+Same correct & 202 & 224 & 29 \\
+Correct $\to$ wrong & 4 & 2 & 2 \\
+Wrong $\to$ correct & 3 & 1 & 5 \\
+Different wrong & 5 & 1 & 12 \\
+Same wrong & 22 & 13 & 8 \\
+Unresolved & 20 & 15 & 200 \\
+\bottomrule
+\end{tabular}
+\caption{Final-number outcomes under four-bit HQQ weight compression. Direction is separate to joint; each column partitions all 256 math pairs. Unresolved pairs have at least one unextracted final number. Text-change counts appear in the accompanying results.}
+\label{tab:weight-fresh}
+\end{table}

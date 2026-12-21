@@ -1,0 +1,56 @@
+{
+  "exports": {
+    "src/least_lm/enforcement/visibility_plan.py": {
+      "sha256": "a3e34eb538c454fab91838beeb4a3001965bbaddcff580d7e2c5dccdab65e434",
+      "definitions": [
+        "_sha",
+        "VisibilityPlan",
+        "POLICY_VERSION"
+      ]
+    },
+    "src/least_lm/enforcement/segmented_plan.py": {
+      "sha256": "d74879bb1ce8a59a5735b343789afb561adf2034929661beaa7c154abb1e8bac",
+      "definitions": [
+        "SegmentedPromptCompiler"
+      ]
+    },
+    "scripts/phase26_holdout_data.py": {
+      "sha256": "568e8b5e132411bc07f5b8defd0755f12eaa36560354011e6393a204641f04de",
+      "definitions": [
+        "digest",
+        "fingerprint",
+        "public_policy",
+        "paragraphs",
+        "candidate",
+        "materialize",
+        "compile_prompt"
+      ]
+    },
+    "scripts/phase26_holdout_evaluate.py": {
+      "sha256": "d3fe620d5a9e9a8836af96cdb5513f5b7d23ec06df3ef817767904d23bf7e51b",
+      "definitions": [
+        "counterfactual"
+      ]
+    },
+    "scripts/phase28_date_bound_run.py": {
+      "sha256": "75cd5c9caae021fd61dd8cdf702c98d3e31fa39402b3d5cf22bee8e2f07aee19",
+      "definitions": [
+        "bind_date"
+      ]
+    },
+    "src/least_lm/realdata.py": {
+      "sha256": "c50d9a37fbb4163c76bda77606a7297b03e514613d276805eba0cdc4100c3e52",
+      "definitions": [
+        "normalize_answer",
+        "contains_answer",
+        "token_f1"
+      ]
+    }
+  },
+  "evaluated_runner_sha256": "085d156dffe3a3d21d2b67b4bd4576d5b0fa6dd441b353997cd851ac84aae86b",
+  "runner_changes": "Dependency imports only; original function/class bodies are unchanged.",
+  "test_changes": "Dependency imports and portable config path only.",
+  "data_changes": "Data JSONL files are byte-identical. Recipe prior-source paths are replaced by their hashes.",
+  "matrix_config_sha256": "be2ba1e63eb08315f0cd9e0b3d4f61351fc37f422f22123b64dfb1063c143774",
+  "full_results_included": true
+}

@@ -1,0 +1,59 @@
+{
+  "gpu": "NVIDIA RTX A6000",
+  "memory_mib": 49140,
+  "driver": "535.216.01",
+  "torch": "2.7.0+cu126",
+  "torch_cuda_build": "12.6",
+  "triton": "3.3.0",
+  "compiler_target": {
+    "backend": "cuda",
+    "arch": 86,
+    "warp_size": 32
+  },
+  "configured_cuda_toolkit": "12.1",
+  "runtime_evidence": "PyTorch version asserted in completed worker; Triton version and SM86 target in its configured compiled-kernel cache; CUDA_HOME 12.1 in frozen runtime config.",
+  "topology": "Both models sequentially use the same single GPU; no model sharding or simultaneous model workers.",
+  "telemetry_scope": "No other GPU compute process observed at admission, per-call checks or nominal 2-second polling (4780 samples); polling is not continuous exclusion. CPU/server remain shared.",
+  "order_seed": 920223,
+  "methods": [
+    "full",
+    "uniform4",
+    "matched4",
+    "torch_read4",
+    "compiled_read4",
+    "fused_read4"
+  ],
+  "order_rule": "Per model sort plans by descending padded width then plan ID. For zero-based plan index i use Python random.Random(920223+i); for each of three rounds shuffle the 12 method/mode pairs, advancing the same stream.",
+  "cuda_memory_fraction_by_model": {
+    "llama8b": 0.65,
+    "qwen8b": 0.88
+  },
+  "runs": [
+    {
+      "model": "llama8b",
+      "gpu": "NVIDIA RTX A6000",
+      "memory": "49140 MiB",
+      "driver": "535.216.01",
+      "one_device_per_run": true,
+      "device_alias": "device-A",
+      "admission_empty": true,
+      "telemetry_samples": 2179,
+      "foreign_process_observations": 0,
+      "telemetry_errors": 0,
+      "calls": 432
+    },
+    {
+      "model": "qwen8b",
+      "gpu": "NVIDIA RTX A6000",
+      "memory": "49140 MiB",
+      "driver": "535.216.01",
+      "one_device_per_run": true,
+      "device_alias": "device-A",
+      "admission_empty": true,
+      "telemetry_samples": 2601,
+      "foreign_process_observations": 0,
+      "telemetry_errors": 0,
+      "calls": 432
+    }
+  ]
+}

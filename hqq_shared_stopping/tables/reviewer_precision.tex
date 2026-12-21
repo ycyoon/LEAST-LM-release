@@ -1,0 +1,16 @@
+\begin{table*}[t]
+\centering\small
+\begin{tabular}{lrrrrrrrr}
+\toprule
+ & Initial pairs & Initial calls & \multicolumn{2}{c}{Different counts} & \multicolumn{2}{c}{Different caches} & \multicolumn{2}{c}{Changed answers / generated pairs} \\
+Model/task & & & FP16 & FP32 & FP16 & FP32 & FP16 & FP32 \\
+\midrule
+Llama/math & 128 & 8,192 & 3,900 & 1,872 & 3,900 & 272 & 80/128 & 62/128 \\
+Llama/QA & 64 & 4,096 & 1,473 & 316 & 1,473 & 160 & 0/16 & 0/16 \\
+Qwen/math & 128 & 9,216 & 3,430 & 806 & 3,430 & 101 & 89/128 & 67/128 \\
+Qwen/QA & 64 & 4,608 & 1,740 & 147 & 1,740 & 81 & 0/16 & 0/16 \\
+\bottomrule
+\end{tabular}
+\caption{Decision precision with unchanged FP16 local updates. Initial calls cover all 384 test pairs (128 math and 64 QA per model), including unchanged answers. Each call pairs the same layer and key/value tensor across companions. Full arithmetic answers cover all 128 questions per model; QA retains the earlier input-selected 16-question subset per model. FP32 denotes the shared stopping mean, not model or update precision.}
+\label{tab:precision}
+\end{table*}

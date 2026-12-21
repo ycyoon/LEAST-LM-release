@@ -1,0 +1,87 @@
+{
+  "passed": true,
+  "source_hashes": {
+    "artifacts/integrity_strengthening_2026-09-17/analysis_complete/COMPLETE.json": "f5b90b521b055e81a501e12d3cd675881359443b6977022f886575b9a896692e",
+    "artifacts/integrity_strengthening_2026-09-17/analysis_complete/PAIRS.jsonl": "db487902309eeb0591ae7f95518ac5bf8243fe7810b48a2176c9509c34034c16",
+    "artifacts/integrity_strengthening_2026-09-17/analysis_complete/SCORED_ANSWERS.jsonl": "cf344c5bcd4062b312ed84cb5e40c4f91b48de2761c3fe6f861c772f878edd1b",
+    "artifacts/integrity_strengthening_2026-09-17/analysis_complete/CAUSAL.jsonl": "861dbf964c601f9f0f4f99b3d5f67405d10babf666eba0c2d794aa1163a0a9c0",
+    "artifacts/hqq_practical_fresh_scoring_v3_2026-09-19/analysis/SUMMARY.json": "1de589f958679806163100e5d20b856fa6bf8d7189790e61a3fa2518f4aeea28",
+    "artifacts/hqq_practical_fresh_scoring_v3_2026-09-19/qwen8b/CALLS.jsonl": "e7bbead451808972dbd0151199c9545c8633b914c3cf8d37b35058223cbb8ce5"
+  },
+  "controls": [
+    [
+      "BF16",
+      "0/384"
+    ],
+    [
+      "Native HQQ",
+      "170/384"
+    ],
+    [
+      "No optimization",
+      "0/384"
+    ],
+    [
+      "Fixed 4",
+      "0/384"
+    ],
+    [
+      "Fixed 20",
+      "0/384"
+    ],
+    [
+      "Request-local",
+      "0/384"
+    ],
+    [
+      "Quanto",
+      "0/384"
+    ]
+  ],
+  "prospective_cross": {
+    "True": {
+      "Same": 5,
+      "Different": 6,
+      "Unresolved": 5
+    },
+    "False": {
+      "Same": 232,
+      "Different": 3,
+      "Unresolved": 5
+    }
+  },
+  "different_value_correctness_detail": {
+    "(True, True)": 6,
+    "(False, False)": 1,
+    "(False, True)": 2
+  },
+  "practical_states": [
+    "Correct",
+    "Wrong",
+    "Unresolved"
+  ],
+  "practical_transition_matrix": [
+    [
+      228,
+      3,
+      1
+    ],
+    [
+      7,
+      10,
+      1
+    ],
+    [
+      4,
+      0,
+      2
+    ]
+  ],
+  "prospective_transfer_pairs": 170,
+  "scope": "Existing saved outputs and labels; no new sampling, scoring policy, or model execution.",
+  "tables": {
+    "repair_controls.tex": "489cae152a5855d79ec2e127b6c1c768ae23fd6406b5e232f92f668c37aee212",
+    "pass_value_transitions.tex": "fe3976fdb4e0265eb951604f407aca6a5a625e01c75444cc1bdf254b793ac96b",
+    "practical_transitions.tex": "35cbce41c6d6435b60f1121c0f5f06a0a2bd015c3035f386866f76fee0500a9e"
+  }
+}

@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{llrr}
+\toprule
+Model & Task & Text $\Delta$ & \shortstack{Numerical correctness\\$\Delta$/resolved} \\
+\midrule
+Llama & Math & 80/128 & 6/122 \\
+Qwen & Math & 89/128 & 2/124 \\
+Both & Math & 169/256 & 8/246 \\
+\midrule
+Llama & QA & 0/64 & -- \\
+Qwen & QA & 1/64 & -- \\
+\bottomrule
+\end{tabular}
+\caption{Test-set answer changes under four-bit HQQ companion replacement. Text $\Delta$ counts changed strings. Numerical correctness $\Delta$/resolved counts correct-to-incorrect or reverse changes over pairs where both final numbers can be extracted, without requiring an answer marker. Both sums the two math rows; the models reuse questions.}
+\label{tab:prospective}
+\end{table}

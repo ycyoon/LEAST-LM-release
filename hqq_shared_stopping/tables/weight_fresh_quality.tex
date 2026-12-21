@@ -1,0 +1,38 @@
+\begin{table*}[htbp]
+\centering
+\small
+\begin{tabular}{llrrrrr}
+\toprule
+Model & Method & Final math numbers & Math official & QA EM & QA F1 & Length limit \\
+\midrule
+Llama & BF16 & 221/28/7 & 174 & 55.47 & 71.02 & 5 \\
+ & Native separate & 208/36/12 & 160 & 56.25 & 71.06 & 11 \\
+ & Native joint & 208/35/13 & 161 & 56.25 & 71.06 & 10 \\
+ & No optimization & 209/36/11 & 165 & 56.25 & 70.38 & 10 \\
+ & Fixed 2 & 209/35/12 & 161 & 57.03 & 70.10 & 11 \\
+ & Fixed 4 & 219/27/10 & 169 & 55.47 & 69.47 & 8 \\
+ & Fixed 8 & 208/35/13 & 162 & 56.25 & 69.98 & 12 \\
+ & Fixed 20 & 209/33/14 & 159 & 55.47 & 69.87 & 14 \\
+\midrule
+Qwen & BF16 & 238/10/8 & 143 & 62.50 & 75.73 & 3 \\
+ & Native separate & 230/15/11 & 98 & 55.47 & 68.90 & 7 \\
+ & Native joint & 227/16/13 & 91 & 54.69 & 68.60 & 8 \\
+ & No optimization & 235/9/12 & 144 & 54.69 & 68.05 & 4 \\
+ & Fixed 2 & 224/11/21 & 134 & 57.81 & 70.97 & 7 \\
+ & Fixed 4 & 228/15/13 & 109 & 54.69 & 67.94 & 4 \\
+ & Fixed 8 & 228/14/14 & 99 & 57.03 & 69.81 & 10 \\
+ & Fixed 20 & 230/15/11 & 85 & 55.47 & 68.81 & 7 \\
+\midrule
+Mistral & BF16 & 21/17/218 & 7 & 33.59 & 55.48 & 12 \\
+ & Native separate & 40/35/181 & 27 & 36.72 & 56.97 & 13 \\
+ & Native joint & 43/32/181 & 28 & 37.50 & 57.55 & 18 \\
+ & No optimization & 60/24/172 & 42 & 35.16 & 55.07 & 11 \\
+ & Fixed 2 & 53/23/180 & 39 & 33.59 & 54.44 & 15 \\
+ & Fixed 4 & 53/38/165 & 30 & 33.59 & 54.61 & 10 \\
+ & Fixed 8 & 49/27/180 & 33 & 35.16 & 55.62 & 12 \\
+ & Fixed 20 & 41/32/183 & 33 & 36.72 & 56.60 & 13 \\
+\bottomrule
+\end{tabular}
+\caption{All eight methods in the three-model weight-compression evaluation. Each method answers 256 math and 128 QA questions per model. Final math numbers count correct/wrong/unresolved outcomes; official math counts passes under the strict marker parser. QA EM and F1 are percentages. Length limit counts capped outputs across both tasks. Identical BF16 inference on reconstructed weights and an unquantized cache isolates the numerical compression choices; it does not measure int4 deployment speed or memory.}
+\label{tab:weight-fresh-quality}
+\end{table*}

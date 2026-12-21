@@ -1,0 +1,15 @@
+{
+  "utc": "2026-10-03T05:15:45.053298+00:00",
+  "files": {
+    "configs/hqq_review4_actual_cost_2026-10-03.json": "0c4a601885c92d74b5ad1120267d7d7b96a500fe6538473e561acbdd2e8c5339",
+    "scripts/hqq_review4_actual_cost_20261003.py": "01638cd74d823cf4e36884204b3eeaac4c0e7d5c968f8a7adc52024c921d51fc",
+    "configs/hqq_stop_precision_review_2026-10-02.json": "a56a10924c1b73d0e72df4299d45a230eb7b06267b934decbbc92e8af6bf1761",
+    "configs/general_integrity_development_explicit_mask_2026-09-15.yaml": "aa75b9cc36039fe80af68004213bb509e1fb5783f593fee6f7ce539b768da874",
+    "paper/short_2026-09-20/record_summaries/second_review/precision_initial.jsonl.gz": "676d34a5cc804313b1952d873e53683329f57153b4a5d275b5a91705ea28927c",
+    "scripts/hqq_active_request_20260915.py": "2f5df965448ec3ff679e72e59643b0be48256dccc7a85f1cde1c6438ffbc977e",
+    "scripts/general_integrity_legacy_count_20260915.py": "5c6a4cbca307a5d194539f760f8b2bf33573ee89dd8c8fdc7940655dd2e69009",
+    "scripts/hqq_stop_precision_review_20261002.py": "2c1439b4b12e83e67d6a930a12b4092e6d6f328bab82124e186775b347ba2b21",
+    "scripts/kv_hqq_scoped_cache_v2.py": "2712b718157d6e2aaaf9fb1fbdd422a60d8b9cc31f6ab435f723593e6e336eec",
+    "scripts/general_integrity_collect_v2_20260915.py": "6e8868af77687085cfa043106451747273582a7fd857ee87542049b4d8660f78"
+  }
+}

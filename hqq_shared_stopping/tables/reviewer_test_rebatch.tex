@@ -1,0 +1,20 @@
+\begin{table*}[t]
+\centering\small
+\begin{tabular}{lrrrrrr}
+\toprule
+ & \multicolumn{3}{c}{Changed text / 384 pairs} & \multicolumn{3}{c}{Math correctness changes / resolved pairs} \\
+Shuffle seed & BF16 & Native & Fixed 20 & BF16 & Native & Fixed 20 \\
+\midrule
+1 & 136 & 218 & 168 & 3/248 & 12/248 & 9/249 \\
+2 & 130 & 218 & 184 & 3/248 & 12/250 & 9/247 \\
+3 & 144 & 215 & 190 & 3/247 & 10/251 & 11/249 \\
+4 & 141 & 205 & 183 & 3/247 & 11/252 & 9/250 \\
+5 & 138 & 197 & 175 & 3/248 & 10/249 & 11/251 \\
+6 & 142 & 213 & 173 & 2/246 & 9/251 & 13/250 \\
+\midrule
+Length-sorted & 147 & 213 & 194 & 5/246 & 12/250 & 11/250 \\
+\bottomrule
+\end{tabular}
+\caption{Natural rebatching of the frozen test set: two models and 192 questions, compared with each method's source order. Six shuffle seeds are the paired units of the sole primary descriptive contrast; length sorting is outside that test. Numerical correctness uses the unchanged final-number extractor. Padding and kernels may change, so these differences do not isolate stopping.}
+\label{tab:test-rebatch}
+\end{table*}

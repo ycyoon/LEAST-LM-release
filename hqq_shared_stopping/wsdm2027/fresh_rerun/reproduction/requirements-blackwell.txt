@@ -1,0 +1,11 @@
+# Install torch==2.11.0+cu130 from the PyTorch CUDA 13.0 wheel index first.
+transformers==5.17.0
+optimum-quanto==0.2.7
+hqq==0.2.8.post1
+numpy==2.1.3
+PyYAML==6.0.2
+accelerate==1.13.0
+tokenizers==0.23.3
+huggingface-hub==1.13.0
+safetensors==0.8.0
+# evaluate_policies.py uses the verified vendored Git snapshot of HQQ.

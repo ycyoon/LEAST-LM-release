@@ -1,0 +1,1449 @@
+{
+  "changes": [
+    {
+      "model": "llama8b",
+      "method": "full",
+      "layout": "seeded_shuffle",
+      "n": 192,
+      "changed": 37
+    },
+    {
+      "model": "llama8b",
+      "method": "native4",
+      "layout": "seeded_shuffle",
+      "n": 192,
+      "changed": 61
+    },
+    {
+      "model": "llama8b",
+      "method": "none4",
+      "layout": "seeded_shuffle",
+      "n": 192,
+      "changed": 53
+    },
+    {
+      "model": "llama8b",
+      "method": "fixed2_steps",
+      "layout": "seeded_shuffle",
+      "n": 192,
+      "changed": 48
+    },
+    {
+      "model": "llama8b",
+      "method": "fixed4_steps",
+      "layout": "seeded_shuffle",
+      "n": 192,
+      "changed": 51
+    },
+    {
+      "model": "llama8b",
+      "method": "fixed8_steps",
+      "layout": "seeded_shuffle",
+      "n": 192,
+      "changed": 54
+    },
+    {
+      "model": "llama8b",
+      "method": "fixed20_steps",
+      "layout": "seeded_shuffle",
+      "n": 192,
+      "changed": 51
+    },
+    {
+      "model": "llama8b",
+      "method": "request_stop4",
+      "layout": "seeded_shuffle",
+      "n": 192,
+      "changed": 52
+    },
+    {
+      "model": "llama8b",
+      "method": "quanto4",
+      "layout": "seeded_shuffle",
+      "n": 192,
+      "changed": 51
+    },
+    {
+      "model": "llama8b",
+      "method": "full",
+      "layout": "length_sorted",
+      "n": 192,
+      "changed": 45
+    },
+    {
+      "model": "llama8b",
+      "method": "native4",
+      "layout": "length_sorted",
+      "n": 192,
+      "changed": 59
+    },
+    {
+      "model": "llama8b",
+      "method": "none4",
+      "layout": "length_sorted",
+      "n": 192,
+      "changed": 53
+    },
+    {
+      "model": "llama8b",
+      "method": "fixed2_steps",
+      "layout": "length_sorted",
+      "n": 192,
+      "changed": 50
+    },
+    {
+      "model": "llama8b",
+      "method": "fixed4_steps",
+      "layout": "length_sorted",
+      "n": 192,
+      "changed": 51
+    },
+    {
+      "model": "llama8b",
+      "method": "fixed8_steps",
+      "layout": "length_sorted",
+      "n": 192,
+      "changed": 57
+    },
+    {
+      "model": "llama8b",
+      "method": "fixed20_steps",
+      "layout": "length_sorted",
+      "n": 192,
+      "changed": 55
+    },
+    {
+      "model": "llama8b",
+      "method": "request_stop4",
+      "layout": "length_sorted",
+      "n": 192,
+      "changed": 56
+    },
+    {
+      "model": "llama8b",
+      "method": "quanto4",
+      "layout": "length_sorted",
+      "n": 192,
+      "changed": 54
+    },
+    {
+      "model": "qwen8b",
+      "method": "full",
+      "layout": "seeded_shuffle",
+      "n": 192,
+      "changed": 38
+    },
+    {
+      "model": "qwen8b",
+      "method": "native4",
+      "layout": "seeded_shuffle",
+      "n": 192,
+      "changed": 59
+    },
+    {
+      "model": "qwen8b",
+      "method": "none4",
+      "layout": "seeded_shuffle",
+      "n": 192,
+      "changed": 50
+    },
+    {
+      "model": "qwen8b",
+      "method": "fixed2_steps",
+      "layout": "seeded_shuffle",
+      "n": 192,
+      "changed": 49
+    },
+    {
+      "model": "qwen8b",
+      "method": "fixed4_steps",
+      "layout": "seeded_shuffle",
+      "n": 192,
+      "changed": 50
+    },
+    {
+      "model": "qwen8b",
+      "method": "fixed8_steps",
+      "layout": "seeded_shuffle",
+      "n": 192,
+      "changed": 52
+    },
+    {
+      "model": "qwen8b",
+      "method": "fixed20_steps",
+      "layout": "seeded_shuffle",
+      "n": 192,
+      "changed": 54
+    },
+    {
+      "model": "qwen8b",
+      "method": "request_stop4",
+      "layout": "seeded_shuffle",
+      "n": 192,
+      "changed": 51
+    },
+    {
+      "model": "qwen8b",
+      "method": "quanto4",
+      "layout": "seeded_shuffle",
+      "n": 192,
+      "changed": 48
+    },
+    {
+      "model": "qwen8b",
+      "method": "full",
+      "layout": "length_sorted",
+      "n": 192,
+      "changed": 40
+    },
+    {
+      "model": "qwen8b",
+      "method": "native4",
+      "layout": "length_sorted",
+      "n": 192,
+      "changed": 63
+    },
+    {
+      "model": "qwen8b",
+      "method": "none4",
+      "layout": "length_sorted",
+      "n": 192,
+      "changed": 48
+    },
+    {
+      "model": "qwen8b",
+      "method": "fixed2_steps",
+      "layout": "length_sorted",
+      "n": 192,
+      "changed": 53
+    },
+    {
+      "model": "qwen8b",
+      "method": "fixed4_steps",
+      "layout": "length_sorted",
+      "n": 192,
+      "changed": 58
+    },
+    {
+      "model": "qwen8b",
+      "method": "fixed8_steps",
+      "layout": "length_sorted",
+      "n": 192,
+      "changed": 60
+    },
+    {
+      "model": "qwen8b",
+      "method": "fixed20_steps",
+      "layout": "length_sorted",
+      "n": 192,
+      "changed": 61
+    },
+    {
+      "model": "qwen8b",
+      "method": "request_stop4",
+      "layout": "length_sorted",
+      "n": 192,
+      "changed": 60
+    },
+    {
+      "model": "qwen8b",
+      "method": "quanto4",
+      "layout": "length_sorted",
+      "n": 192,
+      "changed": 56
+    }
+  ],
+  "paired": [
+    {
+      "model": "llama8b",
+      "method": "full",
+      "layout": "seeded_shuffle",
+      "both_stable": 130,
+      "both_changed": 36,
+      "native_only": 25,
+      "alternative_only": 1
+    },
+    {
+      "model": "llama8b",
+      "method": "native4",
+      "layout": "seeded_shuffle",
+      "both_stable": 131,
+      "both_changed": 61,
+      "native_only": 0,
+      "alternative_only": 0
+    },
+    {
+      "model": "llama8b",
+      "method": "none4",
+      "layout": "seeded_shuffle",
+      "both_stable": 127,
+      "both_changed": 49,
+      "native_only": 12,
+      "alternative_only": 4
+    },
+    {
+      "model": "llama8b",
+      "method": "fixed2_steps",
+      "layout": "seeded_shuffle",
+      "both_stable": 129,
+      "both_changed": 46,
+      "native_only": 15,
+      "alternative_only": 2
+    },
+    {
+      "model": "llama8b",
+      "method": "fixed4_steps",
+      "layout": "seeded_shuffle",
+      "both_stable": 128,
+      "both_changed": 48,
+      "native_only": 13,
+      "alternative_only": 3
+    },
+    {
+      "model": "llama8b",
+      "method": "fixed8_steps",
+      "layout": "seeded_shuffle",
+      "both_stable": 129,
+      "both_changed": 52,
+      "native_only": 9,
+      "alternative_only": 2
+    },
+    {
+      "model": "llama8b",
+      "method": "fixed20_steps",
+      "layout": "seeded_shuffle",
+      "both_stable": 130,
+      "both_changed": 50,
+      "native_only": 11,
+      "alternative_only": 1
+    },
+    {
+      "model": "llama8b",
+      "method": "request_stop4",
+      "layout": "seeded_shuffle",
+      "both_stable": 129,
+      "both_changed": 50,
+      "native_only": 11,
+      "alternative_only": 2
+    },
+    {
+      "model": "llama8b",
+      "method": "quanto4",
+      "layout": "seeded_shuffle",
+      "both_stable": 127,
+      "both_changed": 47,
+      "native_only": 14,
+      "alternative_only": 4
+    },
+    {
+      "model": "llama8b",
+      "method": "full",
+      "layout": "length_sorted",
+      "both_stable": 131,
+      "both_changed": 43,
+      "native_only": 16,
+      "alternative_only": 2
+    },
+    {
+      "model": "llama8b",
+      "method": "native4",
+      "layout": "length_sorted",
+      "both_stable": 133,
+      "both_changed": 59,
+      "native_only": 0,
+      "alternative_only": 0
+    },
+    {
+      "model": "llama8b",
+      "method": "none4",
+      "layout": "length_sorted",
+      "both_stable": 128,
+      "both_changed": 48,
+      "native_only": 11,
+      "alternative_only": 5
+    },
+    {
+      "model": "llama8b",
+      "method": "fixed2_steps",
+      "layout": "length_sorted",
+      "both_stable": 129,
+      "both_changed": 46,
+      "native_only": 13,
+      "alternative_only": 4
+    },
+    {
+      "model": "llama8b",
+      "method": "fixed4_steps",
+      "layout": "length_sorted",
+      "both_stable": 131,
+      "both_changed": 49,
+      "native_only": 10,
+      "alternative_only": 2
+    },
+    {
+      "model": "llama8b",
+      "method": "fixed8_steps",
+      "layout": "length_sorted",
+      "both_stable": 129,
+      "both_changed": 53,
+      "native_only": 6,
+      "alternative_only": 4
+    },
+    {
+      "model": "llama8b",
+      "method": "fixed20_steps",
+      "layout": "length_sorted",
+      "both_stable": 131,
+      "both_changed": 53,
+      "native_only": 6,
+      "alternative_only": 2
+    },
+    {
+      "model": "llama8b",
+      "method": "request_stop4",
+      "layout": "length_sorted",
+      "both_stable": 130,
+      "both_changed": 53,
+      "native_only": 6,
+      "alternative_only": 3
+    },
+    {
+      "model": "llama8b",
+      "method": "quanto4",
+      "layout": "length_sorted",
+      "both_stable": 126,
+      "both_changed": 47,
+      "native_only": 12,
+      "alternative_only": 7
+    },
+    {
+      "model": "qwen8b",
+      "method": "full",
+      "layout": "seeded_shuffle",
+      "both_stable": 130,
+      "both_changed": 35,
+      "native_only": 24,
+      "alternative_only": 3
+    },
+    {
+      "model": "qwen8b",
+      "method": "native4",
+      "layout": "seeded_shuffle",
+      "both_stable": 133,
+      "both_changed": 59,
+      "native_only": 0,
+      "alternative_only": 0
+    },
+    {
+      "model": "qwen8b",
+      "method": "none4",
+      "layout": "seeded_shuffle",
+      "both_stable": 127,
+      "both_changed": 44,
+      "native_only": 15,
+      "alternative_only": 6
+    },
+    {
+      "model": "qwen8b",
+      "method": "fixed2_steps",
+      "layout": "seeded_shuffle",
+      "both_stable": 128,
+      "both_changed": 44,
+      "native_only": 15,
+      "alternative_only": 5
+    },
+    {
+      "model": "qwen8b",
+      "method": "fixed4_steps",
+      "layout": "seeded_shuffle",
+      "both_stable": 130,
+      "both_changed": 47,
+      "native_only": 12,
+      "alternative_only": 3
+    },
+    {
+      "model": "qwen8b",
+      "method": "fixed8_steps",
+      "layout": "seeded_shuffle",
+      "both_stable": 128,
+      "both_changed": 47,
+      "native_only": 12,
+      "alternative_only": 5
+    },
+    {
+      "model": "qwen8b",
+      "method": "fixed20_steps",
+      "layout": "seeded_shuffle",
+      "both_stable": 130,
+      "both_changed": 51,
+      "native_only": 8,
+      "alternative_only": 3
+    },
+    {
+      "model": "qwen8b",
+      "method": "request_stop4",
+      "layout": "seeded_shuffle",
+      "both_stable": 129,
+      "both_changed": 47,
+      "native_only": 12,
+      "alternative_only": 4
+    },
+    {
+      "model": "qwen8b",
+      "method": "quanto4",
+      "layout": "seeded_shuffle",
+      "both_stable": 129,
+      "both_changed": 44,
+      "native_only": 15,
+      "alternative_only": 4
+    },
+    {
+      "model": "qwen8b",
+      "method": "full",
+      "layout": "length_sorted",
+      "both_stable": 127,
+      "both_changed": 38,
+      "native_only": 25,
+      "alternative_only": 2
+    },
+    {
+      "model": "qwen8b",
+      "method": "native4",
+      "layout": "length_sorted",
+      "both_stable": 129,
+      "both_changed": 63,
+      "native_only": 0,
+      "alternative_only": 0
+    },
+    {
+      "model": "qwen8b",
+      "method": "none4",
+      "layout": "length_sorted",
+      "both_stable": 125,
+      "both_changed": 44,
+      "native_only": 19,
+      "alternative_only": 4
+    },
+    {
+      "model": "qwen8b",
+      "method": "fixed2_steps",
+      "layout": "length_sorted",
+      "both_stable": 123,
+      "both_changed": 47,
+      "native_only": 16,
+      "alternative_only": 6
+    },
+    {
+      "model": "qwen8b",
+      "method": "fixed4_steps",
+      "layout": "length_sorted",
+      "both_stable": 123,
+      "both_changed": 52,
+      "native_only": 11,
+      "alternative_only": 6
+    },
+    {
+      "model": "qwen8b",
+      "method": "fixed8_steps",
+      "layout": "length_sorted",
+      "both_stable": 122,
+      "both_changed": 53,
+      "native_only": 10,
+      "alternative_only": 7
+    },
+    {
+      "model": "qwen8b",
+      "method": "fixed20_steps",
+      "layout": "length_sorted",
+      "both_stable": 123,
+      "both_changed": 55,
+      "native_only": 8,
+      "alternative_only": 6
+    },
+    {
+      "model": "qwen8b",
+      "method": "request_stop4",
+      "layout": "length_sorted",
+      "both_stable": 122,
+      "both_changed": 53,
+      "native_only": 10,
+      "alternative_only": 7
+    },
+    {
+      "model": "qwen8b",
+      "method": "quanto4",
+      "layout": "length_sorted",
+      "both_stable": 122,
+      "both_changed": 49,
+      "native_only": 14,
+      "alternative_only": 7
+    }
+  ],
+  "quality": [
+    {
+      "model": "llama8b",
+      "dataset": "gsm8k",
+      "method": "full",
+      "answers": 96,
+      "primary_percent": 73.95833333333333,
+      "official_correct_percent": 73.95833333333333
+    },
+    {
+      "model": "llama8b",
+      "dataset": "gsm8k",
+      "method": "native4",
+      "answers": 96,
+      "primary_percent": 66.66666666666667,
+      "official_correct_percent": 66.66666666666667
+    },
+    {
+      "model": "llama8b",
+      "dataset": "gsm8k",
+      "method": "none4",
+      "answers": 96,
+      "primary_percent": 67.70833333333333,
+      "official_correct_percent": 67.70833333333333
+    },
+    {
+      "model": "llama8b",
+      "dataset": "gsm8k",
+      "method": "fixed2_steps",
+      "answers": 96,
+      "primary_percent": 68.75,
+      "official_correct_percent": 68.75
+    },
+    {
+      "model": "llama8b",
+      "dataset": "gsm8k",
+      "method": "fixed4_steps",
+      "answers": 96,
+      "primary_percent": 65.625,
+      "official_correct_percent": 65.625
+    },
+    {
+      "model": "llama8b",
+      "dataset": "gsm8k",
+      "method": "fixed8_steps",
+      "answers": 96,
+      "primary_percent": 67.70833333333333,
+      "official_correct_percent": 67.70833333333333
+    },
+    {
+      "model": "llama8b",
+      "dataset": "gsm8k",
+      "method": "fixed20_steps",
+      "answers": 96,
+      "primary_percent": 66.66666666666667,
+      "official_correct_percent": 66.66666666666667
+    },
+    {
+      "model": "llama8b",
+      "dataset": "gsm8k",
+      "method": "request_stop4",
+      "answers": 96,
+      "primary_percent": 67.70833333333333,
+      "official_correct_percent": 67.70833333333333
+    },
+    {
+      "model": "llama8b",
+      "dataset": "gsm8k",
+      "method": "quanto4",
+      "answers": 96,
+      "primary_percent": 68.75,
+      "official_correct_percent": 68.75
+    },
+    {
+      "model": "llama8b",
+      "dataset": "hotpotqa",
+      "method": "full",
+      "answers": 96,
+      "primary_percent": 87.91666666666667,
+      "official_correct_percent": 81.25
+    },
+    {
+      "model": "llama8b",
+      "dataset": "hotpotqa",
+      "method": "native4",
+      "answers": 96,
+      "primary_percent": 87.91666666666667,
+      "official_correct_percent": 81.25
+    },
+    {
+      "model": "llama8b",
+      "dataset": "hotpotqa",
+      "method": "none4",
+      "answers": 96,
+      "primary_percent": 87.91666666666667,
+      "official_correct_percent": 81.25
+    },
+    {
+      "model": "llama8b",
+      "dataset": "hotpotqa",
+      "method": "fixed2_steps",
+      "answers": 96,
+      "primary_percent": 87.91666666666667,
+      "official_correct_percent": 81.25
+    },
+    {
+      "model": "llama8b",
+      "dataset": "hotpotqa",
+      "method": "fixed4_steps",
+      "answers": 96,
+      "primary_percent": 87.91666666666667,
+      "official_correct_percent": 81.25
+    },
+    {
+      "model": "llama8b",
+      "dataset": "hotpotqa",
+      "method": "fixed8_steps",
+      "answers": 96,
+      "primary_percent": 87.91666666666667,
+      "official_correct_percent": 81.25
+    },
+    {
+      "model": "llama8b",
+      "dataset": "hotpotqa",
+      "method": "fixed20_steps",
+      "answers": 96,
+      "primary_percent": 87.91666666666667,
+      "official_correct_percent": 81.25
+    },
+    {
+      "model": "llama8b",
+      "dataset": "hotpotqa",
+      "method": "request_stop4",
+      "answers": 96,
+      "primary_percent": 87.91666666666667,
+      "official_correct_percent": 81.25
+    },
+    {
+      "model": "llama8b",
+      "dataset": "hotpotqa",
+      "method": "quanto4",
+      "answers": 96,
+      "primary_percent": 87.91666666666667,
+      "official_correct_percent": 81.25
+    },
+    {
+      "model": "llama8b",
+      "dataset": "ifeval",
+      "method": "full",
+      "answers": 96,
+      "primary_percent": 83.33333333333333,
+      "official_correct_percent": 83.33333333333333
+    },
+    {
+      "model": "llama8b",
+      "dataset": "ifeval",
+      "method": "native4",
+      "answers": 96,
+      "primary_percent": 81.25,
+      "official_correct_percent": 81.25
+    },
+    {
+      "model": "llama8b",
+      "dataset": "ifeval",
+      "method": "none4",
+      "answers": 96,
+      "primary_percent": 82.29166666666667,
+      "official_correct_percent": 82.29166666666667
+    },
+    {
+      "model": "llama8b",
+      "dataset": "ifeval",
+      "method": "fixed2_steps",
+      "answers": 96,
+      "primary_percent": 83.33333333333333,
+      "official_correct_percent": 83.33333333333333
+    },
+    {
+      "model": "llama8b",
+      "dataset": "ifeval",
+      "method": "fixed4_steps",
+      "answers": 96,
+      "primary_percent": 81.25,
+      "official_correct_percent": 81.25
+    },
+    {
+      "model": "llama8b",
+      "dataset": "ifeval",
+      "method": "fixed8_steps",
+      "answers": 96,
+      "primary_percent": 83.33333333333333,
+      "official_correct_percent": 83.33333333333333
+    },
+    {
+      "model": "llama8b",
+      "dataset": "ifeval",
+      "method": "fixed20_steps",
+      "answers": 96,
+      "primary_percent": 79.16666666666667,
+      "official_correct_percent": 79.16666666666667
+    },
+    {
+      "model": "llama8b",
+      "dataset": "ifeval",
+      "method": "request_stop4",
+      "answers": 96,
+      "primary_percent": 78.125,
+      "official_correct_percent": 78.125
+    },
+    {
+      "model": "llama8b",
+      "dataset": "ifeval",
+      "method": "quanto4",
+      "answers": 96,
+      "primary_percent": 80.20833333333333,
+      "official_correct_percent": 80.20833333333333
+    },
+    {
+      "model": "llama8b",
+      "dataset": "musique",
+      "method": "full",
+      "answers": 96,
+      "primary_percent": 34.32291666666667,
+      "official_correct_percent": 26.041666666666668
+    },
+    {
+      "model": "llama8b",
+      "dataset": "musique",
+      "method": "native4",
+      "answers": 96,
+      "primary_percent": 34.32291666666667,
+      "official_correct_percent": 26.041666666666668
+    },
+    {
+      "model": "llama8b",
+      "dataset": "musique",
+      "method": "none4",
+      "answers": 96,
+      "primary_percent": 34.32291666666667,
+      "official_correct_percent": 26.041666666666668
+    },
+    {
+      "model": "llama8b",
+      "dataset": "musique",
+      "method": "fixed2_steps",
+      "answers": 96,
+      "primary_percent": 33.97569444444444,
+      "official_correct_percent": 25.0
+    },
+    {
+      "model": "llama8b",
+      "dataset": "musique",
+      "method": "fixed4_steps",
+      "answers": 96,
+      "primary_percent": 33.97569444444444,
+      "official_correct_percent": 25.0
+    },
+    {
+      "model": "llama8b",
+      "dataset": "musique",
+      "method": "fixed8_steps",
+      "answers": 96,
+      "primary_percent": 33.97569444444444,
+      "official_correct_percent": 25.0
+    },
+    {
+      "model": "llama8b",
+      "dataset": "musique",
+      "method": "fixed20_steps",
+      "answers": 96,
+      "primary_percent": 33.97569444444444,
+      "official_correct_percent": 25.0
+    },
+    {
+      "model": "llama8b",
+      "dataset": "musique",
+      "method": "request_stop4",
+      "answers": 96,
+      "primary_percent": 33.97569444444444,
+      "official_correct_percent": 25.0
+    },
+    {
+      "model": "llama8b",
+      "dataset": "musique",
+      "method": "quanto4",
+      "answers": 96,
+      "primary_percent": 34.32291666666667,
+      "official_correct_percent": 26.041666666666668
+    },
+    {
+      "model": "llama8b",
+      "dataset": "squad",
+      "method": "full",
+      "answers": 96,
+      "primary_percent": 85.71676587301586,
+      "official_correct_percent": 65.625
+    },
+    {
+      "model": "llama8b",
+      "dataset": "squad",
+      "method": "native4",
+      "answers": 96,
+      "primary_percent": 85.71676587301586,
+      "official_correct_percent": 65.625
+    },
+    {
+      "model": "llama8b",
+      "dataset": "squad",
+      "method": "none4",
+      "answers": 96,
+      "primary_percent": 85.71676587301586,
+      "official_correct_percent": 65.625
+    },
+    {
+      "model": "llama8b",
+      "dataset": "squad",
+      "method": "fixed2_steps",
+      "answers": 96,
+      "primary_percent": 85.71676587301586,
+      "official_correct_percent": 65.625
+    },
+    {
+      "model": "llama8b",
+      "dataset": "squad",
+      "method": "fixed4_steps",
+      "answers": 96,
+      "primary_percent": 85.71676587301586,
+      "official_correct_percent": 65.625
+    },
+    {
+      "model": "llama8b",
+      "dataset": "squad",
+      "method": "fixed8_steps",
+      "answers": 96,
+      "primary_percent": 85.71676587301586,
+      "official_correct_percent": 65.625
+    },
+    {
+      "model": "llama8b",
+      "dataset": "squad",
+      "method": "fixed20_steps",
+      "answers": 96,
+      "primary_percent": 85.71676587301586,
+      "official_correct_percent": 65.625
+    },
+    {
+      "model": "llama8b",
+      "dataset": "squad",
+      "method": "request_stop4",
+      "answers": 96,
+      "primary_percent": 85.71676587301586,
+      "official_correct_percent": 65.625
+    },
+    {
+      "model": "llama8b",
+      "dataset": "squad",
+      "method": "quanto4",
+      "answers": 96,
+      "primary_percent": 85.71676587301586,
+      "official_correct_percent": 65.625
+    },
+    {
+      "model": "llama8b",
+      "dataset": "triviaqa",
+      "method": "full",
+      "answers": 96,
+      "primary_percent": 91.52777777777777,
+      "official_correct_percent": 87.5
+    },
+    {
+      "model": "llama8b",
+      "dataset": "triviaqa",
+      "method": "native4",
+      "answers": 96,
+      "primary_percent": 91.52777777777777,
+      "official_correct_percent": 87.5
+    },
+    {
+      "model": "llama8b",
+      "dataset": "triviaqa",
+      "method": "none4",
+      "answers": 96,
+      "primary_percent": 91.52777777777777,
+      "official_correct_percent": 87.5
+    },
+    {
+      "model": "llama8b",
+      "dataset": "triviaqa",
+      "method": "fixed2_steps",
+      "answers": 96,
+      "primary_percent": 91.52777777777777,
+      "official_correct_percent": 87.5
+    },
+    {
+      "model": "llama8b",
+      "dataset": "triviaqa",
+      "method": "fixed4_steps",
+      "answers": 96,
+      "primary_percent": 91.52777777777777,
+      "official_correct_percent": 87.5
+    },
+    {
+      "model": "llama8b",
+      "dataset": "triviaqa",
+      "method": "fixed8_steps",
+      "answers": 96,
+      "primary_percent": 91.52777777777777,
+      "official_correct_percent": 87.5
+    },
+    {
+      "model": "llama8b",
+      "dataset": "triviaqa",
+      "method": "fixed20_steps",
+      "answers": 96,
+      "primary_percent": 91.52777777777777,
+      "official_correct_percent": 87.5
+    },
+    {
+      "model": "llama8b",
+      "dataset": "triviaqa",
+      "method": "request_stop4",
+      "answers": 96,
+      "primary_percent": 91.52777777777777,
+      "official_correct_percent": 87.5
+    },
+    {
+      "model": "llama8b",
+      "dataset": "triviaqa",
+      "method": "quanto4",
+      "answers": 96,
+      "primary_percent": 91.52777777777777,
+      "official_correct_percent": 87.5
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "gsm8k",
+      "method": "full",
+      "answers": 96,
+      "primary_percent": 52.083333333333336,
+      "official_correct_percent": 52.083333333333336
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "gsm8k",
+      "method": "native4",
+      "answers": 96,
+      "primary_percent": 54.166666666666664,
+      "official_correct_percent": 54.166666666666664
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "gsm8k",
+      "method": "none4",
+      "answers": 96,
+      "primary_percent": 55.208333333333336,
+      "official_correct_percent": 55.208333333333336
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "gsm8k",
+      "method": "fixed2_steps",
+      "answers": 96,
+      "primary_percent": 53.125,
+      "official_correct_percent": 53.125
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "gsm8k",
+      "method": "fixed4_steps",
+      "answers": 96,
+      "primary_percent": 55.208333333333336,
+      "official_correct_percent": 55.208333333333336
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "gsm8k",
+      "method": "fixed8_steps",
+      "answers": 96,
+      "primary_percent": 52.083333333333336,
+      "official_correct_percent": 52.083333333333336
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "gsm8k",
+      "method": "fixed20_steps",
+      "answers": 96,
+      "primary_percent": 53.125,
+      "official_correct_percent": 53.125
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "gsm8k",
+      "method": "request_stop4",
+      "answers": 96,
+      "primary_percent": 54.166666666666664,
+      "official_correct_percent": 54.166666666666664
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "gsm8k",
+      "method": "quanto4",
+      "answers": 96,
+      "primary_percent": 52.083333333333336,
+      "official_correct_percent": 52.083333333333336
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "hotpotqa",
+      "method": "full",
+      "answers": 96,
+      "primary_percent": 86.875,
+      "official_correct_percent": 84.375
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "hotpotqa",
+      "method": "native4",
+      "answers": 96,
+      "primary_percent": 86.875,
+      "official_correct_percent": 84.375
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "hotpotqa",
+      "method": "none4",
+      "answers": 96,
+      "primary_percent": 86.875,
+      "official_correct_percent": 84.375
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "hotpotqa",
+      "method": "fixed2_steps",
+      "answers": 96,
+      "primary_percent": 86.875,
+      "official_correct_percent": 84.375
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "hotpotqa",
+      "method": "fixed4_steps",
+      "answers": 96,
+      "primary_percent": 86.875,
+      "official_correct_percent": 84.375
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "hotpotqa",
+      "method": "fixed8_steps",
+      "answers": 96,
+      "primary_percent": 86.875,
+      "official_correct_percent": 84.375
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "hotpotqa",
+      "method": "fixed20_steps",
+      "answers": 96,
+      "primary_percent": 86.875,
+      "official_correct_percent": 84.375
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "hotpotqa",
+      "method": "request_stop4",
+      "answers": 96,
+      "primary_percent": 86.875,
+      "official_correct_percent": 84.375
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "hotpotqa",
+      "method": "quanto4",
+      "answers": 96,
+      "primary_percent": 86.875,
+      "official_correct_percent": 84.375
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "ifeval",
+      "method": "full",
+      "answers": 96,
+      "primary_percent": 89.58333333333333,
+      "official_correct_percent": 89.58333333333333
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "ifeval",
+      "method": "native4",
+      "answers": 96,
+      "primary_percent": 90.625,
+      "official_correct_percent": 90.625
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "ifeval",
+      "method": "none4",
+      "answers": 96,
+      "primary_percent": 89.58333333333333,
+      "official_correct_percent": 89.58333333333333
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "ifeval",
+      "method": "fixed2_steps",
+      "answers": 96,
+      "primary_percent": 89.58333333333333,
+      "official_correct_percent": 89.58333333333333
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "ifeval",
+      "method": "fixed4_steps",
+      "answers": 96,
+      "primary_percent": 92.70833333333333,
+      "official_correct_percent": 92.70833333333333
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "ifeval",
+      "method": "fixed8_steps",
+      "answers": 96,
+      "primary_percent": 87.5,
+      "official_correct_percent": 87.5
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "ifeval",
+      "method": "fixed20_steps",
+      "answers": 96,
+      "primary_percent": 91.66666666666667,
+      "official_correct_percent": 91.66666666666667
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "ifeval",
+      "method": "request_stop4",
+      "answers": 96,
+      "primary_percent": 87.5,
+      "official_correct_percent": 87.5
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "ifeval",
+      "method": "quanto4",
+      "answers": 96,
+      "primary_percent": 89.58333333333333,
+      "official_correct_percent": 89.58333333333333
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "musique",
+      "method": "full",
+      "answers": 96,
+      "primary_percent": 47.457074175824175,
+      "official_correct_percent": 34.375
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "musique",
+      "method": "native4",
+      "answers": 96,
+      "primary_percent": 45.31364468864469,
+      "official_correct_percent": 33.333333333333336
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "musique",
+      "method": "none4",
+      "answers": 96,
+      "primary_percent": 45.54315476190476,
+      "official_correct_percent": 32.291666666666664
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "musique",
+      "method": "fixed2_steps",
+      "answers": 96,
+      "primary_percent": 44.501488095238095,
+      "official_correct_percent": 31.25
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "musique",
+      "method": "fixed4_steps",
+      "answers": 96,
+      "primary_percent": 45.600077429345724,
+      "official_correct_percent": 32.291666666666664
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "musique",
+      "method": "fixed8_steps",
+      "answers": 96,
+      "primary_percent": 43.75057234432234,
+      "official_correct_percent": 31.25
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "musique",
+      "method": "fixed20_steps",
+      "answers": 96,
+      "primary_percent": 45.782967032967036,
+      "official_correct_percent": 34.375
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "musique",
+      "method": "request_stop4",
+      "answers": 96,
+      "primary_percent": 44.74130036630037,
+      "official_correct_percent": 33.333333333333336
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "musique",
+      "method": "quanto4",
+      "answers": 96,
+      "primary_percent": 44.70982142857142,
+      "official_correct_percent": 32.291666666666664
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "squad",
+      "method": "full",
+      "answers": 96,
+      "primary_percent": 86.49553571428572,
+      "official_correct_percent": 75.0
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "squad",
+      "method": "native4",
+      "answers": 96,
+      "primary_percent": 85.45386904761905,
+      "official_correct_percent": 73.95833333333333
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "squad",
+      "method": "none4",
+      "answers": 96,
+      "primary_percent": 85.80109126984127,
+      "official_correct_percent": 73.95833333333333
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "squad",
+      "method": "fixed2_steps",
+      "answers": 96,
+      "primary_percent": 85.80109126984127,
+      "official_correct_percent": 75.0
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "squad",
+      "method": "fixed4_steps",
+      "answers": 96,
+      "primary_percent": 85.80109126984127,
+      "official_correct_percent": 75.0
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "squad",
+      "method": "fixed8_steps",
+      "answers": 96,
+      "primary_percent": 85.80109126984127,
+      "official_correct_percent": 75.0
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "squad",
+      "method": "fixed20_steps",
+      "answers": 96,
+      "primary_percent": 85.45386904761905,
+      "official_correct_percent": 73.95833333333333
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "squad",
+      "method": "request_stop4",
+      "answers": 96,
+      "primary_percent": 85.45386904761905,
+      "official_correct_percent": 73.95833333333333
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "squad",
+      "method": "quanto4",
+      "answers": 96,
+      "primary_percent": 85.10664682539682,
+      "official_correct_percent": 72.91666666666667
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "triviaqa",
+      "method": "full",
+      "answers": 96,
+      "primary_percent": 90.83333333333333,
+      "official_correct_percent": 87.5
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "triviaqa",
+      "method": "native4",
+      "answers": 96,
+      "primary_percent": 90.83333333333333,
+      "official_correct_percent": 87.5
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "triviaqa",
+      "method": "none4",
+      "answers": 96,
+      "primary_percent": 89.58333333333333,
+      "official_correct_percent": 87.5
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "triviaqa",
+      "method": "fixed2_steps",
+      "answers": 96,
+      "primary_percent": 90.83333333333333,
+      "official_correct_percent": 87.5
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "triviaqa",
+      "method": "fixed4_steps",
+      "answers": 96,
+      "primary_percent": 90.83333333333333,
+      "official_correct_percent": 87.5
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "triviaqa",
+      "method": "fixed8_steps",
+      "answers": 96,
+      "primary_percent": 90.83333333333333,
+      "official_correct_percent": 87.5
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "triviaqa",
+      "method": "fixed20_steps",
+      "answers": 96,
+      "primary_percent": 90.83333333333333,
+      "official_correct_percent": 87.5
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "triviaqa",
+      "method": "request_stop4",
+      "answers": 96,
+      "primary_percent": 90.83333333333333,
+      "official_correct_percent": 87.5
+    },
+    {
+      "model": "qwen8b",
+      "dataset": "triviaqa",
+      "method": "quanto4",
+      "answers": 96,
+      "primary_percent": 90.83333333333333,
+      "official_correct_percent": 87.5
+    }
+  ],
+  "inference": "Descriptive only: questions share batches/document clusters; no independent-pair McNemar p-value."
+}

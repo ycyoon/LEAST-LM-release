@@ -1,0 +1,1 @@
+{"shape": [2, 8, 128, 128], "group_size": 64, "axis0_cross_request_groups": 4096, "axis0_groups": 4096, "axis1_cross_request_groups": 0, "axis1_groups": 4096}

@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{lrrrr}
+\toprule
+Dataset & 2b text & 2b pass & 4b text & 4b pass \\
+\midrule
+GSM8K & 142 & 6 & 92 & 12 \\
+HotpotQA & 32 & 2 & 2 & 0 \\
+IFEval & 146 & 22 & 121 & 4 \\
+MuSiQue & 44 & 0 & 7 & 0 \\
+SQuAD & 20 & 2 & 2 & 0 \\
+TriviaQA & 20 & 2 & 3 & 0 \\
+\bottomrule
+\end{tabular}
+\caption{Controlled native-HQQ changes by dataset on the development set, pooling five models over 32 shared targets (160 model--question pairs per row). Four-bit pass changes occur only in GSM8K and IFEval; text changes alone do not establish answer errors.}
+\label{tab:datasets}
+\end{table}

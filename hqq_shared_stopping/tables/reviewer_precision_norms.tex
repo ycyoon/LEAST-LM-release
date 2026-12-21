@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering\small
+\begin{tabular}{lrrrr}
+\toprule
+ & \multicolumn{2}{c}{$d>0$ median (\%)} & \multicolumn{2}{c}{$e_w$ median (\%)} \\
+Model/task & FP16 & FP32 & FP16 & FP32 \\
+\midrule
+Llama/math & 0.687 & 0.108 & 10.34 & 10.34 \\
+Llama/QA & 0.576 & 0.035 & 10.48 & 10.48 \\
+Qwen/math & 1.084 & 0.167 & 11.45 & 11.43 \\
+Qwen/QA & 1.018 & 0.036 & 11.02 & 11.02 \\
+\bottomrule
+\end{tabular}
+\caption{Actual initial-cache relative $L_2$ differences. The companion difference $d$ is summarized over nonzero calls only (counts in Table~\ref{tab:precision}); quantization error $e_w$ uses both conditions of every call. Calls and models sharing questions are not independent samples. These norms do not measure answer accuracy.}
+\label{tab:precision-norms}
+\end{table}

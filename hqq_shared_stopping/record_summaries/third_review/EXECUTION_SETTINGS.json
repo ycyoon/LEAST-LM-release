@@ -1,0 +1,123 @@
+{
+  "precision": {
+    "original_config_sha256": "ebd2775b57a5878d7b71deea8dfbf216f3c6b74b3a9445000cf1b11428c3acc0",
+    "settings": {
+      "original_config": "configs/hqq_stop_precision_review_2026-10-02.json",
+      "output": "artifacts/hqq_review3_precision_2026-10-02",
+      "freeze": "provenance/hqq_review3_2026-10-02/PRECISION_FREEZE.json",
+      "minimum_free_mib": 33000,
+      "memory_fraction": 0.88,
+      "prior_generation": "paper/short_2026-09-20/record_summaries/second_review/precision_generation.jsonl.gz",
+      "core_manifest": "paper/short_2026-09-20/core_records/MANIFEST.json",
+      "core_archive": "paper/short_2026-09-20/core_records/records.zip"
+    }
+  },
+  "rebatch": {
+    "original_config_sha256": "af4de1d0640c54dc6df1ed0705fb595801c32a0c1c72848fc9e54c841e59c5e0",
+    "settings": {
+      "output_root": "artifacts/hqq_review3_rebatch_2026-10-02",
+      "freeze": "provenance/hqq_review3_2026-10-02/REBATCH_FREEZE.json",
+      "base_config": "configs/general_integrity_development_explicit_mask_2026-09-15.yaml",
+      "minimum_free_mib": 44000,
+      "maximum_peak_mib": 44000,
+      "cuda_memory_fraction": 0.88,
+      "batch_size": 4,
+      "attention": "sdpa",
+      "datasets": [
+        "gsm8k",
+        "hotpotqa"
+      ],
+      "models": [
+        "llama8b",
+        "qwen8b"
+      ],
+      "methods": {
+        "full": {
+          "kind": "full",
+          "bits": 16
+        },
+        "native4": {
+          "kind": "native",
+          "bits": 4
+        },
+        "fixed20_steps": {
+          "kind": "fixed_budget",
+          "bits": 4,
+          "steps": 20
+        }
+      },
+      "optimizer": {
+        "lp_norm": 0.7,
+        "beta": 10.0,
+        "kappa": 1.01,
+        "iters": 20
+      },
+      "shuffle_seeds": [
+        3978887442,
+        2217411076,
+        2641939404,
+        2180796664,
+        2383175074,
+        147210072
+      ],
+      "job_order_seed": 1002031,
+      "method_order_seed": 1002032
+    }
+  },
+  "endpoints": {
+    "original_config_sha256": "45161b2a436b4a0c9a0aafa584afc6f4e53c061196dee5354aef2d516b035bf1",
+    "settings": {
+      "original_config": "configs/hqq_stop_precision_review_2026-10-02.json",
+      "output": "artifacts/hqq_review3_endpoints_2026-10-02",
+      "freeze": "provenance/hqq_review3_2026-10-02/ENDPOINT_FREEZE.json",
+      "initial_records": "paper/short_2026-09-20/record_summaries/second_review/precision_initial.jsonl.gz",
+      "minimum_free_mib": 33000,
+      "k_zero": "Zero legacy updates after native FP16 optimizer initialization; not the separately evaluated optimize=False backend."
+    }
+  },
+  "padding": {
+    "original_config_sha256": "6e03854124dfbfd01542ca5182ed61b600d150f394728f90617877b0abf79233",
+    "settings": {
+      "output": "artifacts/hqq_review3_padding_2026-10-02",
+      "freeze": "provenance/hqq_review3_2026-10-02/PADDING_FREEZE.json",
+      "local_source": "scripts/kv_hqq_request_schedule.py",
+      "seeds": [
+        3291784452,
+        921441570,
+        1019460276,
+        1402634702,
+        162194474,
+        1854029216,
+        276045663,
+        1240176493,
+        3728139657,
+        1085162531,
+        1964299261,
+        3812494486,
+        2933841925,
+        1954323785,
+        309483631,
+        2998000171
+      ],
+      "padding_patterns": [
+        "zero",
+        "repeated_vector"
+      ],
+      "padding_lengths": [
+        0,
+        32,
+        128,
+        512
+      ],
+      "attended_shape": [
+        2,
+        8,
+        128,
+        128
+      ],
+      "memory_fraction": 0.08,
+      "minimum_free_mib": 8192,
+      "maximum_peak_mib": 1024
+    }
+  }
+}

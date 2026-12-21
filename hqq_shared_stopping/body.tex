@@ -1,0 +1,253 @@
+\begin{abstract}
+Language-model systems batch questions for throughput, but unrelated questions
+should not change a target's answer when its input and numerical execution
+are fixed. We study compression of the key and value cache, which stores
+attention representations reused during generation. With request-local groups,
+Transformers' Half-Quadratic Quantization (HQQ) backend updates compression
+parameters separately but uses a shared average error to decide when all updates stop.
+Replacing only the question batched with the target changes four-bit HQQ
+answers in \FreshText/384 test comparisons across two models. Replaying the
+other execution's update counts reproduces its complete answer and cache
+fingerprints in every changed pair, in both directions. Computing the stopping
+mean in FP32 reduces cache differences but leaves answer changes.
+Native HQQ also changes confirmed numerical correctness in eight arithmetic pairs.
+Fixed iterations and request-local stopping remove observed companion
+dependence under matched controls. Request-local stopping remains sensitive to synthetic
+padding changes at the tensor level. Fixing the original iteration budget removes this decision path
+without tuning. Neither repair has an established
+quality advantage, and natural rebatching still changes answers.
+Request-independence audits must cover stopping decisions as well as
+quantization groups.
+\end{abstract}
+
+\section{Introduction}
+Serving systems batch unrelated questions for efficiency, but a target's answer
+should not depend on other questions in its batch, called companions. Beyond
+known floating-point effects \citep{yuan2025numerical,vllm2026batch}, we test for dependence from cache
+compression with target input, positions, attention mask, and padded batch shape fixed.
+
+The key and value (KV) cache stores attention representations reused during
+generation. Quantization stores them as low-bit codes with reconstruction
+parameters. Half-Quadratic Quantization (HQQ) iteratively fits these parameters
+\citep{badri2023hqq} and is a cache backend in the Transformers model execution
+library \citep{wolf2020transformers,hf2026cacheguide}. Although quantization
+groups and updates stay within each request, HQQ averages reconstruction error
+across requests to decide when all updates stop. Companions can change the target's update count.
+
+Development observations inform the repair baselines; a separate test set
+evaluates their behavior and the causal role of stopping counts.
+Replacing only the companion changes four-bit HQQ answers in \FreshText/384
+comparisons of 192 test questions across two models. To test whether update
+counts cause these changes, we replay each compression step's recorded count.
+Under matched computation, all \FreshText{} changed pairs reproduce the
+corresponding complete answer and cache fingerprints in both directions.
+
+Text changes need not change correctness. We compare final numerical answers with references, separately from
+output-format scores.
+
+To remove companion dependence, we compare fixed iterations, initialization
+without optimization, and request-local stopping. All restore consistency
+under matched controls. We also measure their effects on answer quality and compression cost.\footnote{\href{\ArtifactAddress}{Code and verification records} (Appendix~\ref{app:artifact}).}
+
+\section{Related Work}
+Greedy decoding alone does not ensure repeatability
+\citep{atil-etal-2025-non}. Batch-dependent numerical execution can change
+answers \citep{yuan2025numerical,he2025determinism}; we match target computation
+to isolate a separate decision shared across requests.
+
+KIVI and KVQuant compress KV caches while preserving answer quality
+\citep{liu2024kivi,hooper2024kvquant}. We test whether answers also remain
+consistent when companions change.
+
+Requests can interfere through shared expert capacity
+\citep{hayes2024buffer} or dynamic quantization statistics, as Quantamination
+shows \citep{foerster2026quantamination}.
+Shared scales across token positions can also let future tokens affect
+earlier attention outputs \citep{mishra2026leaky}. We test whether separating
+quantization parameters and updates suffices for request independence.
+
+HQQ iteratively fits compression parameters without calibration data
+\citep{badri2023hqq}. In Transformers' HQQ cache integration, groups and
+updates remain request-local, but the legacy optimizer averages errors across
+requests to decide when all updates stop \citep{hqq2026source}.
+Companions can thus change update counts. We reproduce changed answers by
+replaying counts under matched computation and verify fixed or per-request
+stopping as repairs. We check independence of termination as well as quantization parameters.
+
+\section{Local Updates with a Shared Stop}
+\label{sec:mechanism}
+Our cache interventions change compression during inference while keeping
+model weights and greedy decoding fixed. Let $X_r$ be request $r$'s cache
+tensor and $z_g(j)$ the parameters of a group $g$ within that request after
+$j$ updates. With initialization $I_g$ and update $F_{g,j}$,
+\begin{equation}
+ z_g(0)=I_g(X_r),\quad z_g(j+1)=F_{g,j}(X_r,z_g(j)).
+\end{equation}
+The predetermined penalty schedule is indexed by $j$ in $F_{g,j}$.
+If a call with $b$ requests stops at $J(X_1,\ldots,X_b)$, reconstruction $R_g$
+returns $\widehat X_g=R_g(X_r,z_g(J))$.
+Fixing $X_r$ fixes the trajectory, but another request can change $J$.
+Figure~\ref{fig:mechanism} shows this endpoint selection. Different counts affect the cache only if their reconstructions differ.
+\input{figures/mechanism}
+
+The pinned legacy optimizer reconstructs with the current parameters, then
+updates zero points using group-local means. It tests the earlier
+reconstruction's tensor-wide mean absolute error for strict improvement,
+retaining the updated parameters even when the test fails
+\citep{hqq2026source}. We preserve this ordering, the 20-update cap, and FP16
+optimization of BF16 inputs. Fixed $k$ updates remove the shared test;
+disabling optimization keeps initialization. Request-local stopping applies
+the native test per request and freezes finished requests with masks.
+Appendix~\ref{app:preservation} gives the update and test order.
+
+These repairs require local grouping, updates, reconstruction, and consistent
+numerical execution at every cache update. HQQ repeatedly recompresses
+reconstructed history with newly accumulated tokens. The first answer token
+precedes any compressed-cache read, so we check subsequent decoding and rolling
+recompression. Appendix~\ref{app:preservation} states the preservation condition.
+
+\section{Experiments}
+\label{sec:experiments}
+Figure~\ref{fig:verification-pipeline} summarizes the controlled comparison
+and causal checks.
+\input{figures/verification_pipeline}
+\paragraph{Controlled comparison.}
+We test whether replacing a companion changes the target's answer through
+shared stopping. Each pair fixes the model and target $q$ in batches $(q,a)$
+and $(q,b)$. Target token IDs, positions, attention mask, and padded batch
+shape are identical, with greedy decoding. Both runs use the same explicit
+mask implementation. Target first logits and raw cache inputs at initial
+compression must agree. With request separation, target continuations should match through their
+end-of-sequence (EOS) token or output cap.
+
+We use development questions to investigate dependence and choose baselines;
+a separate test set evaluates repairs and the causal role of stopping counts. The development set contains 32 questions
+from each of six public QA, arithmetic, and instruction datasets, totaling 192
+questions. Five models give 960 model/question pairs. The test set contains 128
+arithmetic questions from GSM8K's official test split \citep{cobbe2021gsm8k}
+and 64 document-QA questions from HotpotQA's official validation split with
+distractor documents \citep{yang2018hotpotqa}.
+Llama-3.1-8B-Instruct \citep{grattafiori2024llama3} and Qwen3-8B with thinking
+disabled \citep{yang2025qwen3} each answer all 192 test targets with two fixed
+companions, giving 384 pairs.
+The test set excludes earlier source IDs and normalized questions, including
+those in the development set. HotpotQA also excludes document-title overlap
+within the test set and with development inputs.
+Appendix~\ref{app:settings} gives models, prompts, companion selection,
+revisions, and sampling restrictions.
+
+For the test-set comparison, model weights remain BF16. HQQ is opt-in;
+we select recommended key/value axes 1/1, versus constructor defaults 0/0
+\citep{hf2026cacheguide}. Shared stopping couples requests within the same
+compression call. Four-bit groups span 64 channels within tokens;
+residual capacity is 128 tokens. QA and arithmetic output caps
+are 64 and 512 tokens. Seven methods yield 5,376 baseline answers: BF16,
+native HQQ, no optimization, fixed 4, fixed 20, request-local stopping, and
+Optimum Quanto, an external affine cache-quantization baseline
+\citep{huggingface2025quanto}. Favorable Qwen development observations motivated
+including fixed 4 before test generation, without a prespecified optimality
+criterion (Appendix~\ref{app:budget-choice}).
+
+\paragraph{Intervention and checks.}
+We test whether the changed answer follows the compression update counts.
+For all \FreshText{} changed test pairs, we keep the questions fixed and
+replay the other run's recorded counts at each layer and key/value compression
+call. Replay should then reproduce that run's answer. Both directions are tested.
+Tracing, replay of each run's own counts, and restored native execution must
+preserve its original outputs. Full transfer requires the
+opposite recorded raw and reconstructed target cache fingerprints and complete
+token/EOS sequence in both directions, with a recorded count available for
+every compression call before the target ends. Later target inputs can diverge once cache differences affect
+generation; replay must transfer those events too. Replaying recorded counts is diagnostic, not an online compression policy.
+
+\paragraph{Outcome definitions.}
+Text changes compare decoded strings after removing special tokens and outer
+whitespace; token changes compare complete generated token-ID sequences,
+including EOS. Official pass uses the pinned GSM8K marker parser, HotpotQA
+answer exact match, or the development task's scorer (Appendix~\ref{app:scoring}).
+A separate extractor, frozen before generation, reads explicit final numbers
+without consulting the reference. Missing or conflicting assertions remain
+unresolved. We distinguish changed numerical values from changed correctness
+against the reference; neither verifies the reasoning steps.
+
+\section{Results and Repair Boundaries}
+\label{sec:results}
+\paragraph{Development and test results.}
+On the development set, the five-model comparison tests dependence across models
+and tasks: native HQQ
+changes \DevTwoText/960 texts at two bits and \DevFourText/960 at four bits.
+Four-bit official-score changes occur only in math and instruction following
+(Tables~\ref{tab:models}--\ref{tab:datasets}). On the separate test set of 128 GSM8K math and 64 HotpotQA
+document-QA questions, two models evaluate the causal role of stopping counts
+and compare repairs. Native HQQ changes \FreshText/384 texts;
+BF16, no optimization, fixed 4/20, request-local stopping and Quanto each
+give 0/384 text or token changes under matched controls.
+\input{tables/prospective}
+
+Across the two models, 169/256 math pairs change text
+(Table~\ref{tab:prospective}). Both final numbers can be extracted in
+\FreshResolved{} pairs; five change from correct to incorrect and three
+from incorrect to correct. Appendix~\ref{app:quality} lists all eight pairs
+and their asserted numbers. Numerical correctness
+compares the extracted final number with the reference without requiring an
+answer marker. In ten pairs, at least one final number remains unresolved; these are not
+counted as known numerical errors.
+
+\paragraph{Reproducible changes under count intervention.}
+In Figure~\ref{fig:verification-pipeline}, questions stay fixed while each
+compression uses the other run's recorded update count. All \FreshText{}
+changed pairs then reproduce that run's complete tokens and cache hashes,
+in both directions. Under matched computation, the answer change is
+reproducibly linked to the per-compression count sequence.
+Across all 384 pairs, an FP32 stopping mean reduces initial cache changes
+from 10,543 to 614 of 26,112 calls. Across all 256 math pairs, answers still
+change in 129 (native 169), including 23 with initially identical caches
+that diverge during recompression. Updates remain FP16 and stopping remains
+shared (Appendix~\ref{app:stop-statistics}).
+
+\paragraph{Why fewer QA answers change.}
+QA requests short document-based answers; math requests reasoning.
+Exploratory median lengths are 5 tokens for QA in both models, versus 202
+and 266.5 for math. Of 169 math changes, 94 begin after token 64; 75/256
+math pairs still differ within 64 tokens, versus 1/128 QA pairs.
+All 128 QA pairs have different initial reconstructed caches.
+Longer outputs offer more opportunities for divergence, but prompts, tasks
+and EOS also differ; length is not isolated as the cause
+(Appendix~\ref{app:task-difference}).
+
+\paragraph{Repairs and their scope.}
+To retain iterative fitting without tuning, use the original fixed
+20-update budget. On 96 actual initial-KV tensors, geometric-mean compression
+time is 6.22 ms versus 6.35 for native HQQ; fixed 20 is slower for Llama QA.
+No optimization costs 0.52 ms and also restores matched consistency.
+No quality advantage is established.
+In a synthetic padding control, request-local stopping changes attended
+reconstructions in 58/96 comparisons,
+versus 0/96 for fixed 20 (Appendices~\ref{app:stop-statistics}--\ref{app:cost}).
+
+\paragraph{Natural batch configurations.}
+We also rebatch all 192 test questions in groups of four using natural
+padding and scaled dot-product attention (SDPA). Six shuffles are compared
+with each method's source-order answers (Table~\ref{tab:natural-summary}).
+Fixed 20 reduces text changes by 8.4 percentage points on average,
+but numerical-correctness changes remain similar to native HQQ and more
+frequent than BF16. This comparison changes both stopping and update counts,
+and mixes their effects with padding and numerical execution; it does not
+isolate a shared-stopping effect or establish improved answer correctness.
+All nine development methods and the seed-level test results are in
+Appendix~\ref{app:rebatch-tasks}.
+\input{tables/reviewer_natural_summary}
+
+\paragraph{Extension to weight compression.}
+Joint versus separate Q/K/V weight compression also changes answers across
+three models. All 300 matrix count interventions reproduce the opposite
+compressed values and metadata; 500 fixed-budget checks preserve them across
+partitions. This extends the mechanism within HQQ (Appendix~\ref{app:weights}).
+
+\section{Conclusion}
+Local quantization groups do not ensure request separation when termination
+is shared. Count replay under matched computation connects shared stopping
+to complete answers with HQQ caches. Fixed iterations repair this dependence.
+Request-local stopping preserves independent compression's stopping behavior
+on the same padded input, with no established practical advantage over fixed
+iterations.

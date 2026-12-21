@@ -1,0 +1,19 @@
+\begin{table*}[t]
+\centering\small
+\begin{tabular}{llrrrrr}
+\toprule
+Model/task & Error & $k=0$ & $k=2$ & $k=4$ & $k=8$ & $k=20$ \\
+\midrule
+Llama/math & $L_2$ (\%) & 10.7628 & 10.5295 & 10.4160 & 10.3455 & 10.3371 \\
+Llama/math & MAE ($10^{-3}$) & 55.1617 & 54.0878 & 53.5362 & 53.0082 & 52.7284 \\
+Llama/QA & $L_2$ (\%) & 10.9478 & 10.7150 & 10.5895 & 10.5285 & 10.5193 \\
+Llama/QA & MAE ($10^{-3}$) & 57.6475 & 56.5702 & 55.9558 & 55.4022 & 55.1108 \\
+Qwen/math & $L_2$ (\%) & 12.0867 & 11.8574 & 11.7241 & 11.6003 & 11.4400 \\
+Qwen/math & MAE ($10^{-3}$) & 188.9711 & 184.7405 & 181.8135 & 178.8776 & 176.2468 \\
+Qwen/QA & $L_2$ (\%) & 11.5697 & 11.3644 & 11.2323 & 11.0925 & 11.0026 \\
+Qwen/QA & MAE ($10^{-3}$) & 185.7925 & 182.8034 & 180.7499 & 178.2636 & 175.9828 \\
+\bottomrule
+\end{tabular}
+\caption{Median error of actual stored BF16 initial-cache reconstructions against the raw target. Each stratum uses 16 input-selected question pairs (1,024 Llama or 1,152 Qwen matched calls). Fixed-budget reconstructions agree across companions; shared questions/layers are not independent samples. $L_2$ is divided by the raw target norm. $k=0$ means legacy FP16 initialization with no updates, not the optimize=False baseline. These reconstruction errors do not measure answer quality.}
+\label{tab:endpoints}
+\end{table*}

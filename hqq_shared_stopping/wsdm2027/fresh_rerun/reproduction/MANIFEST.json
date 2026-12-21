@@ -1,0 +1,22 @@
+{
+  "requirements.txt": "24b1bdc758f76c7a16b0aecedbfac38ef93c1d611c9449440206ce70c11df7fb",
+  "models.json": "7ae6c09adb23f0dd8c7cf48a3e03131749a96ed784e59fa1caf36ca25cf40f01",
+  "README.md": "2c5eb3147452f7d377f77741b556cf3ef8f7932b115c379bb3bff95fb3a0c2a3",
+  "inputs.json": "b3b580602fca5273817db24a492d013a3a04cab7c8b6f23c2e3027f663efe5da",
+  "base.json": "125aa560c7485362b7e352930a8cc1b23b71562fa6864b209118fa3495d51918",
+  "run.py": "282fd2d262349210cd48dc4eec4364e6785258e8b2fbffdc44f5a558aa5958b8",
+  "scripts/hqq_active_request_20260915.py": "2f5df965448ec3ff679e72e59643b0be48256dccc7a85f1cde1c6438ffbc977e",
+  "scripts/integrity_strengthening_collect_v3_20260917.py": "b84965b6c2d3fce2a9d28d236d262f75d776444ea483e40eee567f62e253bd9c",
+  "scripts/kv_hqq_qa_cache.py": "faf3a04c096f25889beb2b78203255ae1aee1f11dcc788cc64061f5b0cea68bc",
+  "scripts/phase30_codec.py": "f98024857b2b0f32ea7451ad6006c8e8f43151d48600096967d41991f7a105c4",
+  "scripts/check_kv_hqq_current.py": "1946b28adba04687d83fcc60ac4dd13b0680afc702831662ba07151b2ad196a1",
+  "scripts/general_integrity_public_qa_causal_20260915.py": "0c53372fe2f2d3e31af266ed33598fc2bbc3fc2cb000895e0232d9202779fc33",
+  "scripts/hqq_stop_precision_review_20261002.py": "2c1439b4b12e83e67d6a930a12b4092e6d6f328bab82124e186775b347ba2b21",
+  "scripts/kv_hqq_cache.py": "9c41a1e09ae7f5b5923a025e1190c946f172822792604462beb9a133e085f806",
+  "scripts/general_integrity_legacy_count_20260915.py": "5c6a4cbca307a5d194539f760f8b2bf33573ee89dd8c8fdc7940655dd2e69009",
+  "scripts/general_integrity_explicit_mask_20260915.py": "b8e01561527e1a967a4249e2ea1509a45330587ce680a8a4c679cf81496ff83c",
+  "scripts/kv_hqq_request_schedule.py": "fd556f71f3105d01db1b868e4f67373210db592598f37110c75339ddc0a30161",
+  "scripts/general_integrity_collect_v2_20260915.py": "6e8868af77687085cfa043106451747273582a7fd857ee87542049b4d8660f78",
+  "scripts/kv_hqq_scoped_cache_v2.py": "2712b718157d6e2aaaf9fb1fbdd422a60d8b9cc31f6ab435f723593e6e336eec",
+  "scripts/kv_hqq_qa_extended_cache.py": "41dd1fd5f6aeb730931c858f6fb70b823f500d71a48444a863b5d4fc5e9965a0"
+}

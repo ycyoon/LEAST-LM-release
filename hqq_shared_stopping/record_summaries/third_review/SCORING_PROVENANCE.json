@@ -1,0 +1,13 @@
+{
+  "hotpot": {
+    "source": "https://github.com/hotpotqa/hotpot/blob/3635853403a8735609ee997664e1528f4480762a/hotpot_evaluate_v1.py",
+    "sha256": "d35fc91a6db21d791dbdda11daf3856e9359f5701d54e3eefba20d88fecc02c0",
+    "functions": [
+      "normalize_answer",
+      "f1_score",
+      "exact_match_score"
+    ],
+    "usage": "AST-loaded unchanged functions; answers scored independently before pairing"
+  },
+  "arithmetic": "Original core_records scorer and reference-blind numeric extractor, unchanged."
+}

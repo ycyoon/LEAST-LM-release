@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "counts": {
+    "arithmetic_targets": 512,
+    "arithmetic_auxiliary_companions": 512,
+    "precision_control_outputs": 16,
+    "rebatch_scientific_answers": 9216,
+    "rebatch_control_answers": 240
+  },
+  "models": {
+    "llama8b": {
+      "name": "meta-llama/Llama-3.1-8B-Instruct",
+      "revision": "0e9e39f249a16976918f6564b8830bc894c89659"
+    },
+    "qwen8b": {
+      "name": "Qwen/Qwen3-8B",
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+      "chat_kwargs": {
+        "enable_thinking": false
+      }
+    }
+  },
+  "files": {
+    "precision_records.jsonl.gz": "beb44acf02cd78d57afb1beb1bd48bc600a64c390040d11ede8e50293108e0f1",
+    "rebatch_records.jsonl.gz": "79c9c5f1e56fac71869ad6122e097298f249c5cfa75b6bd68feda36c69b6fcc1",
+    "rebatch_controls.jsonl.gz": "1bda3c51c74e8496f77f27abb4a256ace91b2ea49bfc090f445cdf703cbd3f22"
+  },
+  "scope": "CPU re-decoding with pinned tokenizers and generation EOS IDs; no fresh GPU generation or hidden-state audit."
+}

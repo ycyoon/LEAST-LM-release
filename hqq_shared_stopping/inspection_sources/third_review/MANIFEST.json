@@ -1,0 +1,37 @@
+{
+  "hqq_review3_precision_20261002.py": {
+    "sha256": "989cb7dc9a632ddbac32f4b61b1c6d660bf39dd6f7004edee822b8318c6e7e99",
+    "repository_source": "scripts/hqq_review3_precision_20261002.py"
+  },
+  "hqq_review3_rebatch_20261002.py": {
+    "sha256": "dfac88c9e2f6b89075aa6323f54b42b867ca5264535d00f42d2347bba95f11c5",
+    "repository_source": "scripts/hqq_review3_rebatch_20261002.py"
+  },
+  "hqq_review3_endpoints_20261002.py": {
+    "sha256": "7771d3715bf0632b94f6ff32a308fdf3b57de7ea7eee5e24b2f571ba0a204436",
+    "repository_source": "scripts/hqq_review3_endpoints_20261002.py"
+  },
+  "hqq_review3_padding_20261002.py": {
+    "sha256": "99e561d20106e9fc76e54d9fa1fd37efc474115ab2a88613137c9fde192317b2",
+    "repository_source": "scripts/hqq_review3_padding_20261002.py"
+  },
+  "hqq_stop_precision_review_20261002.py": {
+    "sha256": "2c1439b4b12e83e67d6a930a12b4092e6d6f328bab82124e186775b347ba2b21",
+    "repository_source": "scripts/hqq_stop_precision_review_20261002.py"
+  },
+  "general_integrity_rebatch_20260915.py": {
+    "sha256": "bbd89b9ed59c395ac846b1b02050d02f1e948b8a1cce57db5502d7d174f215d3",
+    "repository_source": "scripts/general_integrity_rebatch_20260915.py"
+  },
+  "general_integrity_explicit_mask_20260915.py": {
+    "sha256": "b8e01561527e1a967a4249e2ea1509a45330587ce680a8a4c679cf81496ff83c",
+    "repository_source": "scripts/general_integrity_explicit_mask_20260915.py"
+  },
+  "hqq_quantize.py": {
+    "sha256": "a76a054ba4382d9552f563c468296771cddf53dcd9f4ce6655f94fe18e653daa",
+    "upstream": "mobiusml/hqq",
+    "revision": "d88a488ec8aa2d58362ef2038a52bca862db2e74",
+    "file": "hqq/core/quantize.py",
+    "license": "../upstream/hqq/LICENSE"
+  }
+}

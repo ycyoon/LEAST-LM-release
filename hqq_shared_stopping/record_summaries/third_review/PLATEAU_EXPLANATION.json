@@ -1,0 +1,13 @@
+{
+  "counts": {
+    "ties": 32870,
+    "improves_later": 28798,
+    "improves_same": 4053,
+    "not_improves_same": 19
+  },
+  "examples": [],
+  "improving_but_not_continuing_count_pairs": {
+    "(20, 20)": 4053
+  },
+  "explanation": "All4053 improved but nonextending cases reach the20-update cap under both rules; none stop earlier under FP32."
+}

@@ -1,0 +1,24 @@
+\begin{table*}[tp]
+\centering
+\small
+\begin{tabular}{llrr}
+\toprule
+Model & Method & Lower-bound difference & Upper-bound difference \\
+\midrule
+Llama & Fixed 20 & +0.39 [-3.52, +4.30] & +1.17 [-2.34, +4.69] \\
+Llama & Fixed 4 & -0.39 [-4.69, +3.52] & +0.39 [-3.52, +3.91] \\
+Llama & BF16 & +1.95 [-3.12, +6.64] & +0.39 [-3.52, +4.30] \\
+Llama & Unoptimized & -3.52 [-10.16, +2.73] & -2.73 [-8.59, +2.73] \\
+Llama & Quanto & -1.95 [-7.42, +3.12] & -1.17 [-5.47, +2.73] \\
+Llama & Request-local & -2.73 [-6.26, +0.78] & -1.17 [-5.08, +2.73] \\
+Qwen & Fixed 20 & +0.39 [-2.73, +3.52] & +0.39 [-2.73, +3.52] \\
+Qwen & Fixed 4 & -0.39 [-3.52, +2.73] & +0.39 [-0.78, +1.95] \\
+Qwen & BF16 & -2.73 [-7.03, +1.17] & +0.39 [-2.34, +3.12] \\
+Qwen & Unoptimized & -1.95 [-5.47, +1.17] & -0.39 [-2.73, +1.95] \\
+Qwen & Quanto & +1.17 [-1.17, +3.91] & +1.95 [+0.39, +4.30] \\
+Qwen & Request-local & -0.39 [-3.12, +1.95] & -0.39 [-3.12, +1.95] \\
+\bottomrule
+\end{tabular}
+\caption{Differences from native HQQ in test-set final-number accuracy bounds, in percentage points, with descriptive 95\% paired question-cluster bootstrap intervals. The lower bound counts unresolved assertions as incorrect; the upper bound counts them as correct. Each column compares the same bound across methods. These are sampling intervals for the separate bound differences, not an identified difference or confidence interval for unknown true accuracy. All 128 targets per model and both companions are retained; intervals are unadjusted. BF16 uses an unquantized cache.}
+\label{tab:prospective-number-intervals}
+\end{table*}

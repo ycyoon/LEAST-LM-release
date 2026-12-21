@@ -1,0 +1,9 @@
+[
+  "core_records/PARTS.json",
+  "weight_records/PARTS.json",
+  "record_summaries/second_review/precision_generation.jsonl.gz.PARTS.json",
+  "record_summaries/second_review/precision_initial.jsonl.gz.PARTS.json",
+  "record_summaries/third_review/endpoint_records.jsonl.gz.PARTS.json",
+  "record_summaries/third_review/precision_records.jsonl.gz.PARTS.json",
+  "record_summaries/third_review/rebatch_records.jsonl.gz.PARTS.json"
+]

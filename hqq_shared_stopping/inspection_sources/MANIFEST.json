@@ -1,0 +1,205 @@
+{
+  "scope": "Byte-exact source inspection copies, with original repository locations. Dependencies and raw evidence are separate; do not run these scripts in this archive as a fresh-execution kit.",
+  "files": {
+    "inspection_sources/scripts/general_integrity_score_20260915.py": {
+      "repository_source": "scripts/general_integrity_score_20260915.py",
+      "sha256": "e7b6447318bbf4b08668bb8b339d867d3c357309fc9b8646fd99ed935b91a059",
+      "bytes": 11438
+    },
+    "inspection_sources/scripts/integrity_final_value_20260917.py": {
+      "repository_source": "scripts/integrity_final_value_20260917.py",
+      "sha256": "68ab7f4082c0b471c2b861895096f31574a42d6f1e1d6107846376eb33d1ee51",
+      "bytes": 3312
+    },
+    "inspection_sources/scripts/integrity_strengthening_prepare_20260917.py": {
+      "repository_source": "scripts/integrity_strengthening_prepare_20260917.py",
+      "sha256": "c8965026eb3811bd686131f7772f6ad21844a3e13fe85d9395e2c6af2029f100",
+      "bytes": 4647
+    },
+    "inspection_sources/scripts/general_integrity_collect_v2_20260915.py": {
+      "repository_source": "scripts/general_integrity_collect_v2_20260915.py",
+      "sha256": "6e8868af77687085cfa043106451747273582a7fd857ee87542049b4d8660f78",
+      "bytes": 12730
+    },
+    "inspection_sources/scripts/integrity_strengthening_collect_v3_20260917.py": {
+      "repository_source": "scripts/integrity_strengthening_collect_v3_20260917.py",
+      "sha256": "b84965b6c2d3fce2a9d28d236d262f75d776444ea483e40eee567f62e253bd9c",
+      "bytes": 12873
+    },
+    "inspection_sources/scripts/general_integrity_public_qa_causal_20260915.py": {
+      "repository_source": "scripts/general_integrity_public_qa_causal_20260915.py",
+      "sha256": "0c53372fe2f2d3e31af266ed33598fc2bbc3fc2cb000895e0232d9202779fc33",
+      "bytes": 20823
+    },
+    "inspection_sources/scripts/general_integrity_legacy_count_20260915.py": {
+      "repository_source": "scripts/general_integrity_legacy_count_20260915.py",
+      "sha256": "5c6a4cbca307a5d194539f760f8b2bf33573ee89dd8c8fdc7940655dd2e69009",
+      "bytes": 3814
+    },
+    "inspection_sources/scripts/general_integrity_explicit_mask_20260915.py": {
+      "repository_source": "scripts/general_integrity_explicit_mask_20260915.py",
+      "sha256": "b8e01561527e1a967a4249e2ea1509a45330587ce680a8a4c679cf81496ff83c",
+      "bytes": 1122
+    },
+    "inspection_sources/scripts/kv_hqq_scoped_cache_v2.py": {
+      "repository_source": "scripts/kv_hqq_scoped_cache_v2.py",
+      "sha256": "2712b718157d6e2aaaf9fb1fbdd422a60d8b9cc31f6ab435f723593e6e336eec",
+      "bytes": 1984
+    },
+    "inspection_sources/scripts/hqq_active_request_20260915.py": {
+      "repository_source": "scripts/hqq_active_request_20260915.py",
+      "sha256": "2f5df965448ec3ff679e72e59643b0be48256dccc7a85f1cde1c6438ffbc977e",
+      "bytes": 20650
+    },
+    "inspection_sources/scripts/verify_integrity_strengthening_raw_20260917.py": {
+      "repository_source": "scripts/verify_integrity_strengthening_raw_20260917.py",
+      "sha256": "73428f3bfd00fc4ee1920abf0175cb14c7a4714c425af2b4f2240525a510a6b0",
+      "bytes": 8085
+    },
+    "inspection_sources/revision/reaggregate.py": {
+      "repository_source": "provenance/manuscript_review_revision_2026-09-22/reaggregate.py",
+      "sha256": "eef21fd8cd14ba02831e13dc8b15266311c6331f681ffec9178c02e452e28910",
+      "bytes": 6608
+    },
+    "inspection_sources/upstream/hqq/optimize.py": {
+      "repository_source": "provenance/general_integrity_development_2026-09-15/analysis_freeze_v3/sources/0019_optimize.py",
+      "sha256": "c3cadc3332d0c0ae172f347cb244ccc126ebae861160ad0dcab8e76dd4915a64",
+      "bytes": 14990
+    },
+    "inspection_sources/upstream/hqq/LICENSE": {
+      "repository_source": "provenance/naacl_hqq_review_2026-09-12/supplement/vendor/LICENSE-HQQ",
+      "sha256": "2d0157263453efd7eb4c4f996a8ed8051ea72ddce9057c2520a0e45d776dde35",
+      "bytes": 11360
+    },
+    "inspection_sources/upstream/gsm8k/dataset.py": {
+      "repository_source": "provenance/general_integrity_development_2026-09-15/data_sources/gsm8k/grade_school_math/dataset.py",
+      "sha256": "c22b81bccaaebfd1123be296e8b3c3dca3ddc704c46b70bf4a50603bb627e197",
+      "bytes": 2246
+    },
+    "inspection_sources/upstream/gsm8k/LICENSE.md": {
+      "repository_source": "provenance/general_integrity_development_2026-09-15/gsm_scoring_review/upstream/LICENSE.md",
+      "sha256": "a806e42547620dffbc2ec0333322c8b3523b4af11e059be14ef81aa5b1ae021f",
+      "bytes": 1067
+    },
+    "inspection_sources/scripts/kv_hqq_request_schedule.py": {
+      "repository_source": "scripts/kv_hqq_request_schedule.py",
+      "sha256": "fd556f71f3105d01db1b868e4f67373210db592598f37110c75339ddc0a30161",
+      "bytes": 3522
+    },
+    "inspection_sources/scripts/a6000_chunked_active_20260917.py": {
+      "repository_source": "scripts/a6000_chunked_active_20260917.py",
+      "sha256": "b176be80b4e984c9ee3ecc5305a7cf1d2f6a3137302743f6cdf9d7f9cd795afb",
+      "bytes": 24947
+    },
+    "inspection_sources/scripts/a6000_rebatch_cost_20260917.py": {
+      "repository_source": "scripts/a6000_rebatch_cost_20260917.py",
+      "sha256": "42759ab6d1c2da849ef312586d42a9f8001674a992eb41e7ba83b74b575b93f1",
+      "bytes": 15412
+    },
+    "inspection_sources/scripts/a6000_tensor_inputs_20260917.py": {
+      "repository_source": "scripts/a6000_tensor_inputs_20260917.py",
+      "sha256": "6ac535c13027fb2d5594027b19598d58e72dfc01b21f0d27cc49417a7210bf28",
+      "bytes": 3898
+    },
+    "inspection_sources/scripts/kv_hqq_qa_cache.py": {
+      "repository_source": "scripts/kv_hqq_qa_cache.py",
+      "sha256": "faf3a04c096f25889beb2b78203255ae1aee1f11dcc788cc64061f5b0cea68bc",
+      "bytes": 2903
+    },
+    "inspection_sources/scripts/hqq_layer_budget_cache_20260919.py": {
+      "repository_source": "scripts/hqq_layer_budget_cache_20260919.py",
+      "sha256": "f79c88442c32019364191564fc3b98eea2ff1e28952b4f3c4c8b2e4b6660863d",
+      "bytes": 1058
+    },
+    "inspection_sources/scripts/hqq_fixed_point_cache_v3_20260920.py": {
+      "repository_source": "scripts/hqq_fixed_point_cache_v3_20260920.py",
+      "sha256": "ee131ba660cd93d537b38d1454d99e6093b8de03ccb31cefe5b8d4e5d0496982",
+      "bytes": 1807
+    },
+    "inspection_sources/scripts/hqq_fixed_point_fused_v3_20260920.py": {
+      "repository_source": "scripts/hqq_fixed_point_fused_v3_20260920.py",
+      "sha256": "cc166dde9023e21787a2e2ef5585e4b95ba17c98a51c0b7eca25e3c7d3e2b6a5",
+      "bytes": 7405
+    },
+    "inspection_sources/scripts/hqq_decode_update_20260920.py": {
+      "repository_source": "scripts/hqq_decode_update_20260920.py",
+      "sha256": "cd71fc4df697dc594d6c86e7c5d61d4064749611083239ef98bdd79f817cae44",
+      "bytes": 7171
+    },
+    "inspection_sources/scripts/hqq_decode_practical_timing_v2_20260920.py": {
+      "repository_source": "scripts/hqq_decode_practical_timing_v2_20260920.py",
+      "sha256": "577e293a0bf6997faeaaf55effc21b9fb9d76e2be7d22b250c6c74dc36a9d3c8",
+      "bytes": 13937
+    },
+    "inspection_sources/scripts/analyze_hqq_decode_practical_timing_20260920.py": {
+      "repository_source": "scripts/analyze_hqq_decode_practical_timing_20260920.py",
+      "sha256": "f2facc39db691ab737703d8b5f9847724362a6b8f47427462b147a3960c1cec5",
+      "bytes": 6599
+    },
+    "inspection_sources/scripts/analyze_hqq_practical_fresh_20260919.py": {
+      "repository_source": "scripts/analyze_hqq_practical_fresh_20260919.py",
+      "sha256": "54f0ea1bda627bd94bd15f3c59b737045f872b525c7e34686e1bc1abed294151",
+      "bytes": 7997
+    },
+    "inspection_sources/revision/audit_methods.py": {
+      "repository_source": "provenance/manuscript_methods_revision_2026-09-22/audit_methods.py",
+      "sha256": "15e24977d5a98ee37a58d3258f98b809c06d87f1d3350a77cb5d22d6bbf4a50d",
+      "bytes": 8335
+    },
+    "inspection_sources/scripts/hqq_weight_partition_fresh_20260922.py": {
+      "repository_source": "scripts/hqq_weight_partition_fresh_20260922.py",
+      "sha256": "6730af6300858f5b52966d34272b00b7899bd9d5874e45b37783efd41947132c",
+      "bytes": 17059
+    },
+    "inspection_sources/scripts/prepare_hqq_weight_partition_fresh_20260922.py": {
+      "repository_source": "scripts/prepare_hqq_weight_partition_fresh_20260922.py",
+      "sha256": "7569017e05f4530e987e6d37fe0c8766b0c02c92e7fd355912ec8b1595b9140c",
+      "bytes": 9240
+    },
+    "inspection_sources/scripts/analyze_hqq_weight_partition_fresh_20260922.py": {
+      "repository_source": "scripts/analyze_hqq_weight_partition_fresh_20260922.py",
+      "sha256": "631805d340d739b823b496a86cf6b282e06675d3cba48886379cf9e2b45b42b8",
+      "bytes": 15534
+    },
+    "inspection_sources/scripts/verify_hqq_weight_partition_fresh_tokens_20260922.py": {
+      "repository_source": "scripts/verify_hqq_weight_partition_fresh_tokens_20260922.py",
+      "sha256": "9bb78f1d40944a759a4263adf51f4495f1a8c04b18a4225268a160917fd6989a",
+      "bytes": 4170
+    },
+    "inspection_sources/scripts/hqq_weight_partition_probe_20260920.py": {
+      "repository_source": "scripts/hqq_weight_partition_probe_20260920.py",
+      "sha256": "0d97bd34cc24f045e7d2f33f02c1bd8c12ea8732fd51e4c25fc7e8ccb91468ee",
+      "bytes": 9433
+    },
+    "inspection_sources/upstream/torchao/quant_primitives.py": {
+      "repository_source": "provenance/hqq_weight_partition_2026-09-20/source_audit/pytorch_ao/torchao/quantization/quant_primitives.py",
+      "sha256": "ad8a7aec7f5b775a3ac41d54426d3264a81a7d5e7ad140db5a78474785e04d44",
+      "bytes": 91285
+    },
+    "inspection_sources/upstream/torchao/LICENSE": {
+      "repository_source": "provenance/hqq_weight_partition_2026-09-20/source_audit/pytorch_ao/LICENSE",
+      "sha256": "67901e351baeaa5aef967cccd0886ba679f085df8673d1ecd49592bf284115af",
+      "bytes": 1537
+    },
+    "inspection_sources/scripts/hqq_weight_partition_resume_v2_20260923.py": {
+      "repository_source": "scripts/hqq_weight_partition_resume_v2_20260923.py",
+      "sha256": "9c2a6c3df0d13a337974f1871c2525ec01b37ca1f83cc9c0756535ea60b8af08",
+      "bytes": 18812
+    },
+    "inspection_sources/scripts/weight_recovery_records_20260923.py": {
+      "repository_source": "scripts/weight_recovery_records_20260923.py",
+      "sha256": "556789c511a1b97bb1e86063a418abfe6a9dde674daa022618489d8efefa9174",
+      "bytes": 1172
+    },
+    "inspection_sources/scripts/analyze_hqq_weight_partition_recovered_20260923.py": {
+      "repository_source": "scripts/analyze_hqq_weight_partition_recovered_20260923.py",
+      "sha256": "d50b962972ebb3fca19d0c314c356de386252bb291adefeb5b95c89e72cca31b",
+      "bytes": 16175
+    },
+    "inspection_sources/scripts/verify_hqq_weight_partition_recovered_tokens_20260923.py": {
+      "repository_source": "scripts/verify_hqq_weight_partition_recovered_tokens_20260923.py",
+      "sha256": "135d4d177b139b390a17b204d3f65442c527968c163d1d878981c0553a961315",
+      "bytes": 4386
+    }
+  }
+}

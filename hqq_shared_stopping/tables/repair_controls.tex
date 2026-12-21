@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{lr}
+\toprule
+Method & Text changes \\
+\midrule
+BF16 & 0/384 \\
+Native HQQ & 170/384 \\
+No optimization & 0/384 \\
+Fixed 4 & 0/384 \\
+Fixed 20 & 0/384 \\
+Request-local & 0/384 \\
+Quanto & 0/384 \\
+\bottomrule
+\end{tabular}
+\caption{Test-set method comparison under companion replacement over 384 model--question pairs per method. All compressed paths use four bits.}
+\label{tab:repair-controls}
+\end{table}

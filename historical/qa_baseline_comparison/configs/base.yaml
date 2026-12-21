@@ -1,0 +1,60 @@
+models:
+  qwen:
+    name: Qwen/Qwen2.5-1.5B-Instruct
+    revision: 989aa7980e4cf806f80c7fef2b1adb7bc71aa306
+    layers: 28
+  llama3b:
+    name: meta-llama/Llama-3.2-3B-Instruct
+    revision: 0cb88a4f764b7a12671c53f0838cd831a0843b95
+    layers: 28
+templates:
+- prefix: 'Read the research excerpts and answer the question briefly. Use the excerpts
+    as evidence. If the answer is unavailable, say: I cannot answer from these excerpts.
+
+
+    Research packet:
+
+    '
+  paragraph: '<excerpt title="{title}">
+
+    {text}
+
+    </excerpt>
+
+    '
+  question: '
+
+    Research question: {question}
+
+    '
+  suffix: 'Brief answer:'
+- prefix: 'Use the source notes to answer the reader''s question with a short phrase.
+    If the notes do not support an answer, say: I cannot answer from these excerpts.
+
+
+    SOURCE NOTES
+
+    '
+  paragraph: '### {title}
+
+    {text}
+
+    '
+  question: '
+
+    READER QUESTION
+
+    {question}
+
+    '
+  suffix: 'RESPONSE:'
+date_string: 08 Sep 2026
+max_prompt_tokens: 4096
+seed: 310908
+codec:
+  path: third_party/kivi_codec.py
+  sha256: 3678af0e34a0ba18e5d80a4128acf11d4070667c800a15540a16d07253a4f75e
+  group_size: 32
+  engine: triton
+fixed_prefix: ' OK'
+source: data/development.jsonl

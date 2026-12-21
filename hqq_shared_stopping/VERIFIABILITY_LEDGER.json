@@ -1,0 +1,170 @@
+{
+  "passed": true,
+  "source_hashes": {
+    "artifacts/hqq_practical_fresh_scoring_v3_2026-09-19/analysis/SUMMARY.json": "1de589f958679806163100e5d20b856fa6bf8d7189790e61a3fa2518f4aeea28",
+    "configs/hqq_practical_fresh_generation_scoring_v3_2026-09-19.json": "435a85f017486477926906ababad31a07afd33e5790123a6f9f66a1275901026",
+    "configs/hqq_practical_fresh_inputs_scoring_v3_2026-09-19.json": "ae681647e44a5dba3b56a0516c68e4a5e8634943eb5658329d00db51c36d7cd2",
+    "artifacts/hqq_practical_fresh_scoring_v3_2026-09-19/llama8b/CALLS.jsonl": "e8d991998a0dd15ef6897d8c2023f5a4635997f0b00dee3469ed009425b97e8a",
+    "artifacts/hqq_practical_fresh_scoring_v3_2026-09-19/qwen8b/CALLS.jsonl": "e7bbead451808972dbd0151199c9545c8633b914c3cf8d37b35058223cbb8ce5",
+    "configs/hqq_decode_practical_timing_v4_2026-09-20.json": "f367f45ca1c3fe49f6cba210a50e5e5502cc0caecc6257904e9d041b9fc5ccf0",
+    "provenance/hqq_decode_practical_timing_2026-09-20/generation_v4/FREEZE.json": "1c26642de5b978aa3afc687ab57730349b0dd05460f444fff52c959a50f7698f",
+    "provenance/hqq_decode_practical_timing_2026-09-20/generation_v4/PLAN.json": "800ff5ddb604c7536e46fb114a78a71d246748479c278794ecd0c84587a1476f",
+    "artifacts/hqq_decode_practical_timing_v4_2026-09-20/llama8b/START.json": "15102d18e403d9f66bcb3108317e7c3d00d52320d415459f911910aedd10d244",
+    "artifacts/hqq_decode_practical_timing_v4_2026-09-20/llama8b/CALLS.jsonl": "b7b4cfae2a09fa44aa3eb4c39deced662beebe5ce5501dd4b3a9fbbd54e8ded4",
+    "artifacts/hqq_decode_practical_timing_v4_2026-09-20/llama8b/COMPLETE.json": "aded6768025d08e103221691a546dd6279f3af2913d808a12ff6dbb64fab6fa4",
+    "artifacts/hqq_decode_practical_timing_v4_2026-09-20/llama8b/TELEMETRY.jsonl": "ec3dbf99b5149ce0538664be12d5cb9eae30a0379f424615cb15b8d2ab2b2602",
+    "artifacts/hqq_decode_practical_timing_v4_2026-09-20/qwen8b/START.json": "37429ec3c66de91ac69a9c634d60dfe5913b7cf3bc482a5a0d8d4eeb71bc249a",
+    "artifacts/hqq_decode_practical_timing_v4_2026-09-20/qwen8b/CALLS.jsonl": "405eda62c450df67323197ce1bed393b6abcde3315791ac162ef02ae35c2b964",
+    "artifacts/hqq_decode_practical_timing_v4_2026-09-20/qwen8b/COMPLETE.json": "3c4c709881b3144d704d4a50d4dad2fdbf5c069789ab1a7b77b25df4c1f4cb7f",
+    "artifacts/hqq_decode_practical_timing_v4_2026-09-20/qwen8b/TELEMETRY.jsonl": "8818c290d97fea489599101315ca96f1128add9c79d46dbef7d5bcb0ca0c889d",
+    "artifacts/hqq_decode_practical_timing_v2_2026-09-20/triton_cache/2IXYPESS2NMQ4WFAGMXA5CFVWWYAOZIAGZ45XGN7XTG7AIPH3SKQ/_read_update.json": "af4f97fbfbd87ac6c136be9e16289bfa122ea22eb8476b2a671b29548106e421",
+    "configs/general_integrity_development_explicit_mask_2026-09-15.yaml": "aa75b9cc36039fe80af68004213bb509e1fb5783f593fee6f7ce539b768da874",
+    "configs/a6000_compression_cost_2026-09-17.yaml": "45e5abda963d2ded4a5e8b88a30efa0103fb913eacad4ff84abd92c8edd6ea56",
+    "configs/hqq_active_request_development_2026-09-15.yaml": "6867d760793d41cb04a602dd1b74f17c4850dc2530de7dbda67185d5c902333f",
+    "configs/a6000_rebatch_2026-09-17.yaml": "b9b668bb1c2c55ba03b74129de862cf9fd3b4c670f09d2ab76b19425ec171cda",
+    "scripts/kv_hqq_request_schedule.py": "fd556f71f3105d01db1b868e4f67373210db592598f37110c75339ddc0a30161",
+    "scripts/general_integrity_collect_v2_20260915.py": "6e8868af77687085cfa043106451747273582a7fd857ee87542049b4d8660f78",
+    "scripts/integrity_strengthening_collect_v3_20260917.py": "b84965b6c2d3fce2a9d28d236d262f75d776444ea483e40eee567f62e253bd9c",
+    "scripts/a6000_rebatch_cost_20260917.py": "42759ab6d1c2da849ef312586d42a9f8001674a992eb41e7ba83b74b575b93f1",
+    "scripts/hqq_decode_practical_timing_v2_20260920.py": "577e293a0bf6997faeaaf55effc21b9fb9d76e2be7d22b250c6c74dc36a9d3c8",
+    "scripts/analyze_hqq_practical_fresh_20260919.py": "54f0ea1bda627bd94bd15f3c59b737045f872b525c7e34686e1bc1abed294151",
+    "artifacts/integrity_strengthening_2026-09-17/analysis_complete/COMPLETE.json": "f5b90b521b055e81a501e12d3cd675881359443b6977022f886575b9a896692e"
+  },
+  "exports": {
+    "core_records/README.md": "2d23566c19b751974f02fcfb76a75ffb573b2111adc49404f3b56e425e93a663",
+    "core_records/records.zip": "85425593045d7021901cc90cc43ece5ddbaaecf44f6c5ff07b3be8c1efd610ad",
+    "core_records/verify.py": "91c431a2cb198d8709fad678633d9d3778466787f5971cc0fbe9ba11e4bdf40d",
+    "core_records/MANIFEST.json": "51426881f066f4a2b8936654cd69e8edc809231dbcf8f8611915b6e3e30fca3d",
+    "record_summaries/verify_statistics.py": "f1a4decfc6bc68094a7e7fa12f4c7397e242745be9bb612e9ca9d3ad55f57446",
+    "record_summaries/README.md": "5b35f676aca5e105618309e4c3cb823a1ae6b41f8d948309370cdc0ef1c12373",
+    "record_summaries/implementation_order.csv": "20e9f491f5bc52409452fa82da39990a358499846070da708b11d5cf1a1b9afa",
+    "record_summaries/REQUEST_LOCAL_MAPPING.json": "e2cb0e8957d8be7bddcdd24d52c46d88a54093c1a6036d24708c87a09728840d",
+    "record_summaries/practical_pairs.json": "c2a825541fc47c2c2db595ab6986175c3a0aa3d761bac54efa02710edd6002d3",
+    "record_summaries/practical_contrasts.json": "f6586b4f8086d0b73b0bea81038e72d5dd5c0e993daa8f88c6574cb11a7afccd",
+    "record_summaries/prospective_coverage.csv": "de36c274b2cbc556ffcb3dcd346ed1c54043db8b2f0a95bd7509c47181808ab4",
+    "record_summaries/IMPLEMENTATION_ENVIRONMENT.json": "3651a2c390cee6150b627be59c16add7ba7850004f32e915814554d220ec360f",
+    "record_summaries/STATISTICS.json": "8e039363fa746f102c01102f7392a26c1054e885719c94a66a141d920709a54d",
+    "record_summaries/implementation_calls.csv": "a7f37a0605662826c819bb997cd909153ab77b5d2688a7b3553b0969704cfed8",
+    "record_summaries/implementation_plans.csv": "25dfe3bc10b266f169eee467b3e36cc5a27a0cda1823df4832947b42c00e80ca"
+  },
+  "core": {
+    "passed": true,
+    "pairs": 384,
+    "baseline_answers": 5376,
+    "controls": {
+      "full": {
+        "pairs": 384,
+        "text": 0,
+        "tokens": 0
+      },
+      "native4": {
+        "pairs": 384,
+        "text": 170,
+        "tokens": 170
+      },
+      "none4": {
+        "pairs": 384,
+        "text": 0,
+        "tokens": 0
+      },
+      "fixed4_steps": {
+        "pairs": 384,
+        "text": 0,
+        "tokens": 0
+      },
+      "fixed20": {
+        "pairs": 384,
+        "text": 0,
+        "tokens": 0
+      },
+      "scheduled4": {
+        "pairs": 384,
+        "text": 0,
+        "tokens": 0
+      },
+      "quanto4": {
+        "pairs": 384,
+        "text": 0,
+        "tokens": 0
+      }
+    },
+    "arithmetic_answers_rescored": 4936,
+    "native_arithmetic_cross": [
+      {
+        "official_change": false,
+        "number_relation": "different",
+        "count": 3
+      },
+      {
+        "official_change": false,
+        "number_relation": "same",
+        "count": 232
+      },
+      {
+        "official_change": false,
+        "number_relation": "unresolved",
+        "count": 5
+      },
+      {
+        "official_change": true,
+        "number_relation": "different",
+        "count": 6
+      },
+      {
+        "official_change": true,
+        "number_relation": "same",
+        "count": 5
+      },
+      {
+        "official_change": true,
+        "number_relation": "unresolved",
+        "count": 5
+      }
+    ],
+    "native_final_number_correctness_changes": 8,
+    "intervention_pairs": 170,
+    "bidirectional_transfers": 170,
+    "transferred_target_events": 60408,
+    "scope": "Saved-record consistency and arithmetic rescoring only. QA scores are retained, not rescored. No token re-decoding, GPU regeneration, human assessment or external replication."
+  },
+  "statistics": {
+    "passed": true,
+    "numpy_version": "2.1.3",
+    "contrasts": 40,
+    "primary": {
+      "delta_pp": 2.734375,
+      "paired_batch_percentile95_pp": [
+        0.0,
+        5.46875
+      ],
+      "unresolved_adversarial_delta_bounds_pp": [
+        0.390625,
+        4.296875
+      ],
+      "unresolved_adversarial_bootstrap95_envelope_pp": [
+        -2.34375,
+        7.421875
+      ],
+      "batch_clusters": 64,
+      "extreme_draws": 5867,
+      "signflip_p": 0.05867941320586794,
+      "passes_0p05": false
+    },
+    "scope": "Recalculation of the original analysis from saved paired deltas; no new test or inference policy."
+  },
+  "negative_controls": {
+    "passed": true,
+    "detected_in_memory_corruptions": [
+      "used_count",
+      "raw_cache_hash",
+      "reconstructed_cache_hash",
+      "cross_token",
+      "restored_output",
+      "score"
+    ],
+    "original_files_modified": false
+  },
+  "timing_order_verified": true,
+  "telemetry_samples": 4780,
+  "scope": "Offline saved-record verification, arithmetic rescoring and recalculation of existing statistics; no new inference or timing."
+}

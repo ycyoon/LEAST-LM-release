@@ -1,0 +1,237 @@
+{
+  "passed": true,
+  "scope": "Exploratory descriptive analysis of stored pairs. Length includes EOS; first differing token is 1-based and may be EOS. Prefixes retain original stopping and do not constitute reruns with a new generation limit. No task-effect identification, multiplicity-adjusted test, inference-time or accuracy claim.",
+  "archive_hashes": {
+    "core_records": "85425593045d7021901cc90cc43ece5ddbaaecf44f6c5ff07b3be8c1efd610ad",
+    "weight_records": "ed2d10756eb1bbf14bf756f5da958b6f501883d49b9854d858c6fe3d25045a8b"
+  },
+  "script_sha256": "4baa223cab9649775bbff3538e9fb41f2d60b95eeb619d7c2173a51fea58b1cf",
+  "summaries": [
+    {
+      "cohort": "cache",
+      "model": "llama8b",
+      "dataset": "gsm8k",
+      "pairs": 128,
+      "answers": 256,
+      "length_median": 202.0,
+      "length_min": 112,
+      "length_max": 512,
+      "capped_answers": 6,
+      "text_changes": 80,
+      "token_changes": 80,
+      "first_difference_median": 69.0,
+      "prefix_changes": {
+        "10": 8,
+        "32": 25,
+        "64": 39
+      },
+      "late_only_changes_after_64": 41,
+      "answers_longer_than_64": 256,
+      "initial_cache_changed_pairs": 128,
+      "initial_cache_changed_text_unchanged": 48,
+      "compression_steps_median": 2.0,
+      "answers_with_recompression": 240
+    },
+    {
+      "cohort": "cache",
+      "model": "llama8b",
+      "dataset": "hotpotqa",
+      "pairs": 64,
+      "answers": 128,
+      "length_median": 5.0,
+      "length_min": 2,
+      "length_max": 28,
+      "capped_answers": 0,
+      "text_changes": 0,
+      "token_changes": 0,
+      "first_difference_median": null,
+      "prefix_changes": {
+        "10": 0,
+        "32": 0,
+        "64": 0
+      },
+      "late_only_changes_after_64": 0,
+      "answers_longer_than_64": 0,
+      "initial_cache_changed_pairs": 64,
+      "initial_cache_changed_text_unchanged": 64,
+      "compression_steps_median": 1.0,
+      "answers_with_recompression": 0
+    },
+    {
+      "cohort": "cache",
+      "model": "qwen8b",
+      "dataset": "gsm8k",
+      "pairs": 128,
+      "answers": 256,
+      "length_median": 266.5,
+      "length_min": 120,
+      "length_max": 512,
+      "capped_answers": 7,
+      "text_changes": 89,
+      "token_changes": 89,
+      "first_difference_median": 87,
+      "prefix_changes": {
+        "10": 8,
+        "32": 23,
+        "64": 36
+      },
+      "late_only_changes_after_64": 53,
+      "answers_longer_than_64": 256,
+      "initial_cache_changed_pairs": 128,
+      "initial_cache_changed_text_unchanged": 39,
+      "compression_steps_median": 3.0,
+      "answers_with_recompression": 253
+    },
+    {
+      "cohort": "cache",
+      "model": "qwen8b",
+      "dataset": "hotpotqa",
+      "pairs": 64,
+      "answers": 128,
+      "length_median": 5.0,
+      "length_min": 2,
+      "length_max": 42,
+      "capped_answers": 0,
+      "text_changes": 1,
+      "token_changes": 1,
+      "first_difference_median": 2,
+      "prefix_changes": {
+        "10": 1,
+        "32": 1,
+        "64": 1
+      },
+      "late_only_changes_after_64": 0,
+      "answers_longer_than_64": 0,
+      "initial_cache_changed_pairs": 64,
+      "initial_cache_changed_text_unchanged": 63,
+      "compression_steps_median": 1.0,
+      "answers_with_recompression": 0
+    },
+    {
+      "cohort": "weight",
+      "model": "llama8b",
+      "dataset": "gsm8k",
+      "pairs": 256,
+      "answers": 512,
+      "length_median": 216.0,
+      "length_min": 73,
+      "length_max": 512,
+      "capped_answers": 21,
+      "text_changes": 162,
+      "token_changes": 162,
+      "first_difference_median": 65.0,
+      "prefix_changes": {
+        "10": 17,
+        "32": 49,
+        "64": 80
+      },
+      "late_only_changes_after_64": 82,
+      "answers_longer_than_64": 512
+    },
+    {
+      "cohort": "weight",
+      "model": "llama8b",
+      "dataset": "hotpotqa",
+      "pairs": 128,
+      "answers": 256,
+      "length_median": 5.0,
+      "length_min": 2,
+      "length_max": 31,
+      "capped_answers": 0,
+      "text_changes": 7,
+      "token_changes": 7,
+      "first_difference_median": 4,
+      "prefix_changes": {
+        "10": 7,
+        "32": 7,
+        "64": 7
+      },
+      "late_only_changes_after_64": 0,
+      "answers_longer_than_64": 0
+    },
+    {
+      "cohort": "weight",
+      "model": "mistral7b",
+      "dataset": "gsm8k",
+      "pairs": 256,
+      "answers": 512,
+      "length_median": 249.0,
+      "length_min": 101,
+      "length_max": 512,
+      "capped_answers": 28,
+      "text_changes": 208,
+      "token_changes": 208,
+      "first_difference_median": 58.0,
+      "prefix_changes": {
+        "10": 27,
+        "32": 73,
+        "64": 114
+      },
+      "late_only_changes_after_64": 94,
+      "answers_longer_than_64": 512
+    },
+    {
+      "cohort": "weight",
+      "model": "mistral7b",
+      "dataset": "hotpotqa",
+      "pairs": 128,
+      "answers": 256,
+      "length_median": 7.0,
+      "length_min": 2,
+      "length_max": 64,
+      "capped_answers": 3,
+      "text_changes": 14,
+      "token_changes": 14,
+      "first_difference_median": 6.0,
+      "prefix_changes": {
+        "10": 11,
+        "32": 14,
+        "64": 14
+      },
+      "late_only_changes_after_64": 0,
+      "answers_longer_than_64": 0
+    },
+    {
+      "cohort": "weight",
+      "model": "qwen8b",
+      "dataset": "gsm8k",
+      "pairs": 256,
+      "answers": 512,
+      "length_median": 278.0,
+      "length_min": 85,
+      "length_max": 512,
+      "capped_answers": 15,
+      "text_changes": 184,
+      "token_changes": 184,
+      "first_difference_median": 55.5,
+      "prefix_changes": {
+        "10": 32,
+        "32": 65,
+        "64": 99
+      },
+      "late_only_changes_after_64": 85,
+      "answers_longer_than_64": 512
+    },
+    {
+      "cohort": "weight",
+      "model": "qwen8b",
+      "dataset": "hotpotqa",
+      "pairs": 128,
+      "answers": 256,
+      "length_median": 4.5,
+      "length_min": 2,
+      "length_max": 38,
+      "capped_answers": 0,
+      "text_changes": 6,
+      "token_changes": 6,
+      "first_difference_median": 2.0,
+      "prefix_changes": {
+        "10": 5,
+        "32": 6,
+        "64": 6
+      },
+      "late_only_changes_after_64": 0,
+      "answers_longer_than_64": 0
+    }
+  ]
+}
